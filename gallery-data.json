@@ -19,46 +19,16 @@
       "styleCode": "--sref 3151879059"
     },
     {
-      "id": "g04",
-      "image": "media/gallery/g04.webp",
-      "prompt": "A cinematic wide shot of the same luxury car driving through dense woods on a narrow road, surrounded by towering trees, sunlight filtering through the canopy, golden-hour hues casting long shadows, leaves swirling gently in the air, the car disappearing into the distance, creating a serene and poetic end to the journey. Created using: 8K ultra HD, cinematic photography, drone perspective, vivid details, professional lighting, photorealism, editorial quality, high-contrast visuals",
-      "styleCode": "--sref 1604642655"
-    },
-    {
       "id": "g05",
       "image": "media/gallery/g05.webp",
       "prompt": "A flat hand-painted watercolor illustration in rich colors on textured paper of uncluttered close-up of an uncluttered close-up of a small, beautiful white cat sleeping on a woman’s chest, the woman lying still with a softened expression, warm low indoor light, emotional focus on the cat’s closed eyes and relaxed body, intimate and peaceful composition.",
       "styleCode": "--sref 2928549216"
     },
     {
-      "id": "g06",
-      "image": "media/gallery/g06.webp",
-      "prompt": "A serene indoor spa room with a heated pool, ambient lighting, marble walls, and plants creating a tranquil atmosphere, sunlight filtering in through skylights, soft ripples in the water adding realism and elegance. Created using: ultra-HD rendering, cinematic interior photography, luxury spa ambiance, high-detail design, HDR lighting",
-      "styleCode": "--sref 1604642655"
-    },
-    {
       "id": "g07",
       "image": "media/gallery/g07.webp",
       "prompt": "Majestic eagle soaring through a vivid blue sky, double exposure revealing a mystical mountain landscape with blooming wildflowers inside its silhouette. Soft golden hour lighting enhances every feather, cinematic depth with dramatic shadows and highlights, photorealistic textures, eagle’s head glowing in vibrant blue and red tones. Flying above rugged mountains and a sparkling sea, clouds swirling with fog, nature and animal spirit fused, ultra-realistic, 8k cinematic painting",
       "styleCode": "--sref 3249605102"
-    },
-    {
-      "id": "g08",
-      "image": "media/gallery/g08.webp",
-      "prompt": "A luxury car parked near the mansion’s entrance, with a driver in a formal uniform opening the car door, the grand façade of the house visible in the background, soft evening lighting enhancing the scene. Created using: photorealistic rendering, cinematic composition, HDR lighting, editorial luxury aesthetics, ultra-HD textures",
-      "styleCode": "--sref 1604642655"
-    },
-    {
-      "id": "g09",
-      "image": "media/gallery/g09.webp",
-      "prompt": "A regal dining hall with a long mahogany dining table, surrounded by elegant upholstered chairs, a grand crystal chandelier above, a wall of windows offering views of lush gardens, soft ambient lighting creating a warm and inviting atmosphere. Created using: hyper-realistic design, interior photography, HDR rendering, cinematic angles, editorial aesthetics, luxury decor details, vivid textures",
-      "styleCode": "--sref 1604642655"
-    },
-    {
-      "id": "g10",
-      "image": "media/gallery/g10.webp",
-      "prompt": "An outdoor infinity pool surrounded by manicured gardens and modern lounge furniture, a view of the mansion's grand exterior in the background, soft golden-hour lighting creating a tranquil and luxurious atmosphere. Created using: hyper-realistic rendering, editorial photography, HDR lighting, luxury outdoor design, cinematic elegance",
-      "styleCode": "--sref 1604642655"
     },
     {
       "id": "g11",
@@ -197,12 +167,6 @@
       "image": "media/gallery/g33.webp",
       "prompt": "A stylized, illustrative portrait of Medusa centered against a vibrant turquoise background. The subject has ash gray skin, a nose ring, and an intense, angry expression with wide, piercing eyes and gritted teeth. Her hair is composed of a chaotic, vibrant tangle of snakes in various colors including cyan, indigo, teal, and lavender, featuring diverse patterns like spots and stripes. The art style is bold, graphic, and expressive, utilizing thick brushstrokes and a high-contrast, saturated color palette.",
       "styleCode": "--sref 1100845245 2240832430 3050674342"
-    },
-    {
-      "id": "g34",
-      "image": "media/gallery/g34.webp",
-      "prompt": "Extreme close-up, macro shot of a grotesque, pale teal-skinned monster or alien creature. The subject features heavily textured, wrinkled skin with scattered small, bright pink bumps or warts. It has large, realistic-looking eyes with visible irises, a wide, flat nose, and a gaping mouth with thick, vibrant pink lips and two prominent, rectangular white teeth protruding from the upper jaw. The lighting is soft and even, highlighting the rubbery, organic texture of the creature's face.",
-      "styleCode": "--sref 1469345151 3832295 2125164599"
     },
     {
       "id": "g35",
@@ -391,22 +355,10 @@
       "styleCode": "--sref 3193102811 --sv 6 --sw 500 --stylize 650 --ar 3:4 --style raw --v 8.2"
     },
     {
-      "id": "g76",
-      "image": "https://img.sref-midjourney.com/39b056c6-d56f-46cd-a882-e103bcb2a316-0.webp",
-      "prompt": "A wide pastel fantasy landscape built around a calm river and a secluded tea pavilion, layered hills fading into rose-gold morning haze, willow branches brushing the water, tiny lanterns along a curved stone path, a distant traveler in a muted blue cloak for scale, flowering meadows and smooth weathered rocks in the foreground, soft sunbeams crossing the valley, luminous atmosphere, refined storybook illustration, delicate brush texture, harmonious peach, jade, cream, and indigo palette, strong foreground and distant depth, tranquil cinematic composition, image-only landscape with no lettering, logo, watermark, signature, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
-      "styleCode": "--sref 3193102811 --sv 6 --sw 560 --stylize 620 --ar 16:9 --style raw --v 8.2"
-    },
-    {
       "id": "g80",
       "image": "https://img.sref-midjourney.com/sref--3206153891-3586535464-2036989158-sqjf4k.webp",
       "prompt": "An original anime explorer crossing a bioluminescent jungle at night while a huge gentle fantasy beast watches from behind luminous leaves, broad tropical foliage glowing in electric green and violet, wet stones and shallow streams reflecting saturated color, a handmade lantern in the explorer's raised hand, expressive body language, clear scale relationship, energetic diagonal composition, crisp character linework against painterly atmospheric foliage, rich neon cyan, hot pink, deep indigo, and warm gold accents, tactile rain and mist, adventurous yet nonviolent mood, image-only scene with no text, logos, signatures, watermarks, borders, or graphic overlays. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
       "styleCode": "--sref 3586535464 --sv 6 --sw 650 --stylize 800 --ar 16:9 --style raw --niji 7"
-    },
-    {
-      "id": "g85",
-      "image": "https://img.sref-midjourney.com/95bb5e59-a98e-414e-85a3-fe5294800e44-0.webp",
-      "prompt": "A dramatic anime portrait of an original jungle sentinel with luminous teal eyes, short dark hair threaded with tiny tropical flowers, layered rainproof armor, and a translucent hood resting over the shoulders, dense neon foliage framing the face, soft magenta rim light along the cheek and collar, tiny droplets floating in humid air, bold clean contours, expressive gaze, refined cel shading, painterly color transitions, unusual but believable costume materials, intimate three-quarter composition, energetic yet thoughtful mood, richly detailed background bokeh, image-only portrait with no visible words, logo, author mark, watermark, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
-      "styleCode": "--sref 3586535464 --sv 6 --sw 560 --stylize 760 --ar 3:4 --style raw --niji 7"
     },
     {
       "id": "g89",
@@ -523,24 +475,6 @@
       "styleCode": "--sref 2109081688 --sv 6 --sw 520 --stylize 620 --ar 3:4 --style raw --v 8.2"
     },
     {
-      "id": "g161",
-      "image": "https://img.sref-midjourney.com/sref--2109081688-sqjeqb.webp",
-      "prompt": "a red-haired jazz drummer backstage beside a scuffed kit, black satin shirt, worn gloves, cables and drumsticks, one practical lamp shaping the face. Develop the image as a fully resolved photorealistic cinematic portrait and atmosphere with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 2109081688 --sv 6 --sw 520 --stylize 620 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g162",
-      "image": "https://img.sref-midjourney.com/sref--2109081688-sqjeqg.webp",
-      "prompt": "a black glass terrarium on dark stone, miniature mangrove roots, a moonlit pond, suspended fireflies, and delicate condensation across the glass. Develop the image as a fully resolved photorealistic cinematic portrait and atmosphere with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 2109081688 --sv 6 --sw 520 --stylize 620 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g163",
-      "image": "https://img.sref-midjourney.com/sref--2109081688-sqjeql.webp",
-      "prompt": "a late-night market alley after rain, a noodle vendor closing a steel cart, umbrellas against brick walls, puddles reflecting warm shop lights. Develop the image as a fully resolved photorealistic cinematic portrait and atmosphere with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 2109081688 --sv 6 --sw 520 --stylize 620 --ar 3:4 --style raw --v 8.2"
-    },
-    {
       "id": "g164",
       "image": "https://img.sref-midjourney.com/sref--2289-si2ocw.webp",
       "prompt": "a thoughtful field botanist in a pale linen shirt beside a greenhouse window, pressed leaves, glass jars, loose hair, and a patient natural mood. Develop the image as a fully resolved soft editorial portraiture with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
@@ -553,45 +487,9 @@
       "styleCode": "--sref 3045678901 --sv 6 --sw 480 --stylize 560 --ar 1:1 --style raw --v 8.2"
     },
     {
-      "id": "g166",
-      "image": "https://img.sref-midjourney.com/5ccdf3a7-715f-4946-ac76-8b8c7233fea4-1.webp",
-      "prompt": "a handmade ceramic tea set on reflective cobalt, steam from a dark cup, peeled tangerine, folded linen, and calm tactile surfaces. Develop the image as a fully resolved hyperreal product still life with surreal color with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3045678901 --sv 6 --sw 480 --stylize 560 --ar 1:1 --style raw --v 8.2"
-    },
-    {
-      "id": "g167",
-      "image": "https://img.sref-midjourney.com/5ccdf3a7-715f-4946-ac76-8b8c7233fea4-2.webp",
-      "prompt": "a smoky amber perfume bottle beside crushed mineral stones, dried flowers, a long diagonal highlight, and a playful orange and teal studio field. Develop the image as a fully resolved hyperreal product still life with surreal color with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3045678901 --sv 6 --sw 480 --stylize 560 --ar 1:1 --style raw --v 8.2"
-    },
-    {
-      "id": "g168",
-      "image": "https://img.sref-midjourney.com/5ccdf3a7-715f-4946-ac76-8b8c7233fea4-3.webp",
-      "prompt": "a ripe pear suspended above clear water, concentric ripples, citrus peel, polished chrome spoon, and a precise contemporary composition. Develop the image as a fully resolved hyperreal product still life with surreal color with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3045678901 --sv 6 --sw 480 --stylize 560 --ar 1:1 --style raw --v 8.2"
-    },
-    {
       "id": "g169",
       "image": "https://img.sref-midjourney.com/sref--972314364-sivzlp.webp",
       "prompt": "a subway train entering an underground platform through a rain-streaked window, commuters stretched into silver shadows and strong perspective lines. Develop the image as a fully resolved black-and-white cinematic motion photography with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 972314364 --sv 6 --sw 500 --stylize 580 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g170",
-      "image": "https://img.sref-midjourney.com/sref--972314364-sivznn.webp",
-      "prompt": "a lone cyclist crossing a bridge at dawn, wet asphalt, river lights drawn into monochrome trails, and a low camera emphasizing speed. Develop the image as a fully resolved black-and-white cinematic motion photography with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 972314364 --sv 6 --sw 500 --stylize 580 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g171",
-      "image": "https://img.sref-midjourney.com/sref--972314364-sivzno.webp",
-      "prompt": "a contemporary dancer turning through a rehearsal studio, translucent curtains, fabric caught in one sweeping gesture, and controlled motion blur. Develop the image as a fully resolved black-and-white cinematic motion photography with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 972314364 --sv 6 --sw 500 --stylize 580 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g172",
-      "image": "https://img.sref-midjourney.com/sref--972314364-sivznp.webp",
-      "prompt": "a coastal road seen from a moving car during a storm, guardrails and sea foam smearing into rhythmic streaks beneath a dramatic horizon. Develop the image as a fully resolved black-and-white cinematic motion photography with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 972314364 --sv 6 --sw 500 --stylize 580 --ar 16:9 --style raw --v 8.2"
     },
     {
@@ -601,39 +499,9 @@
       "styleCode": "--sref 280725562 --sv 6 --sw 540 --stylize 640 --ar 4:5 --style raw --v 8.1"
     },
     {
-      "id": "g174",
-      "image": "https://img.sref-midjourney.com/sref--280725562-sivzna.webp",
-      "prompt": "a weathered marble equestrian sculpture in a palace courtyard after rain, dark foliage, pale sky, collected water, and historical memory. Develop the image as a fully resolved baroque painterly realism with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 280725562 --sv 6 --sw 540 --stylize 640 --ar 4:5 --style raw --v 8.1"
-    },
-    {
-      "id": "g175",
-      "image": "https://img.sref-midjourney.com/sref--280725562-sivzni.webp",
-      "prompt": "an elderly astronomer in a decorated study, antique brass instruments, unmarked star charts, blue silk robe, and first light through a window. Develop the image as a fully resolved baroque painterly realism with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 280725562 --sv 6 --sw 540 --stylize 640 --ar 4:5 --style raw --v 8.1"
-    },
-    {
       "id": "g176",
       "image": "https://img.sref-midjourney.com/f3dd9e8f-f6de-45eb-8753-b02aabd34361-0.webp",
       "prompt": "an astronaut on a lunar overlook, transparent visor reflecting a blue planet, regolith drifting around the boots, and a tiny research beacon. Develop the image as a fully resolved cinematic realistic portrait with cosmic atmosphere with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 690325644 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g177",
-      "image": "https://img.sref-midjourney.com/sref-kqafaxxayrbk.webp",
-      "prompt": "an elderly woman on a rooftop observatory watching green aurora above a sleeping city, wool shawl, telescope tripod, and reflective puddles. Develop the image as a fully resolved cinematic realistic portrait with cosmic atmosphere with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 690325644 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g178",
-      "image": "https://img.sref-midjourney.com/sref-qzkhqsakhqtj.webp",
-      "prompt": "a deep-sea diver beside a bioluminescent coral cathedral, helmet glass catching tiny lights, suspended particles, and dark blue depth. Develop the image as a fully resolved cinematic realistic portrait with cosmic atmosphere with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 690325644 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g179",
-      "image": "https://img.sref-midjourney.com/f3dd9e8f-f6de-45eb-8753-b02aabd34361-3.webp",
-      "prompt": "a child in a planetarium aisle looking up as a red nebula moves across the dome, soft jacket, scattered seats, and gentle rim light. Develop the image as a fully resolved cinematic realistic portrait with cosmic atmosphere with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 690325644 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.2"
     },
     {
@@ -643,45 +511,9 @@
       "styleCode": "--sref 1851881805 --sv 6 --sw 500 --stylize 540 --ar 3:4 --style raw --v 7"
     },
     {
-      "id": "g181",
-      "image": "https://img.sref-midjourney.com/a0b53e11-ced8-4000-af7a-ee9d879b8abd-1.webp",
-      "prompt": "a mountain architect before a concrete cabin model, rolled drawings without readable marks, charcoal sweater, broad window, and cool morning light. Develop the image as a fully resolved minimal vintage portrait photography with deep plum, cyan, and smoke gray, volumetric light passing through suspended haze, and a close portrait lens preserving skin, fabric, and material texture; preserve clear foreground, middle-ground, and background separation, use polished reflections balanced by matte surfaces, and make the subject feel physically present within the environment. The visual storytelling should be melancholic yet inviting, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1851881805 --sv 6 --sw 500 --stylize 540 --ar 3:4 --style raw --v 7"
-    },
-    {
-      "id": "g182",
-      "image": "https://img.sref-midjourney.com/a0b53e11-ced8-4000-af7a-ee9d879b8abd-2.webp",
-      "prompt": "a blacksmith resting beside a forge, soot on the cheek, heavy gloves on an anvil, fading sparks, dark shirt, and dignified hands. Develop the image as a fully resolved minimal vintage portrait photography with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1851881805 --sv 6 --sw 500 --stylize 540 --ar 3:4 --style raw --v 7"
-    },
-    {
-      "id": "g183",
-      "image": "https://img.sref-midjourney.com/a0b53e11-ced8-4000-af7a-ee9d879b8abd-3.webp",
-      "prompt": "a violinist seated in an empty rehearsal room, worn wooden chair, soft side light, muted clothing, and a performance about to begin. Develop the image as a fully resolved minimal vintage portrait photography with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1851881805 --sv 6 --sw 500 --stylize 540 --ar 3:4 --style raw --v 7"
-    },
-    {
       "id": "g184",
       "image": "https://img.sref-midjourney.com/sref--1971742192-597000368-smwyl8.webp",
       "prompt": "a fashion model in a misted botanical conservatory wearing a pale-lilac coat, damp leaves, translucent glass, and a poised stance. Develop the image as a fully resolved pastel fashion editorial photography with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1971742192 --sv 6 --sw 520 --stylize 720 --ar 4:5 --style raw --v 8.1"
-    },
-    {
-      "id": "g185",
-      "image": "https://img.sref-midjourney.com/sref--1971742192-597000368-smwyld.webp",
-      "prompt": "a streetwear portrait at first light beneath a concrete underpass, cobalt and coral layers, long shadows, breeze, and wet pavement. Develop the image as a fully resolved pastel fashion editorial photography with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1971742192 --sv 6 --sw 520 --stylize 720 --ar 4:5 --style raw --v 8.1"
-    },
-    {
-      "id": "g186",
-      "image": "https://img.sref-midjourney.com/sref--1971742192-597000368-smwylf.webp",
-      "prompt": "a silk-coated figure walking through a winter garden of pale grasses, flowing hem, distant haze, lavender and cream, and elegant motion. Develop the image as a fully resolved pastel fashion editorial photography with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1971742192 --sv 6 --sw 520 --stylize 720 --ar 4:5 --style raw --v 8.1"
-    },
-    {
-      "id": "g187",
-      "image": "https://img.sref-midjourney.com/sref--1971742192-597000368-smwylh.webp",
-      "prompt": "an editorial portrait on a salt flat beneath a hazy pink sky, tailored ivory suit, mirrored pool, minimal horizon, and soft reflected light. Develop the image as a fully resolved pastel fashion editorial photography with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 1971742192 --sv 6 --sw 520 --stylize 720 --ar 4:5 --style raw --v 8.1"
     },
     {
@@ -691,63 +523,15 @@
       "styleCode": "--sref 2526026113 --sv 6 --sw 500 --stylize 600 --ar 4:5 --style raw --v 8.2"
     },
     {
-      "id": "g189",
-      "image": "https://img.sref-midjourney.com/7e2129c4-c382-4be3-86d6-5c14d41f5bb3-1.webp",
-      "prompt": "a contemporary dancer in a charcoal suit turning into a strong rooftop crosswind, fabric like a wave, distant skyline, and sculptural body language. Develop the image as a fully resolved dynamic monochrome editorial portrait with deep plum, cyan, and smoke gray, volumetric light passing through suspended haze, and a close portrait lens preserving skin, fabric, and material texture; preserve clear foreground, middle-ground, and background separation, use polished reflections balanced by matte surfaces, and make the subject feel physically present within the environment. The visual storytelling should be melancholic yet inviting, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 2526026113 --sv 6 --sw 500 --stylize 600 --ar 4:5 --style raw --v 8.2"
-    },
-    {
-      "id": "g190",
-      "image": "https://img.sref-midjourney.com/7e2129c4-c382-4be3-86d6-5c14d41f5bb3-2.webp",
-      "prompt": "an architect in a sharply cut white jacket holding an unmarked material sample, pale gallery walls, deep chin shadow, and restrained tension. Develop the image as a fully resolved dynamic monochrome editorial portrait with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 2526026113 --sv 6 --sw 500 --stylize 600 --ar 4:5 --style raw --v 8.2"
-    },
-    {
       "id": "g191",
       "image": "https://img.sref-midjourney.com/sref--1338498387-sk7uz9.webp",
       "prompt": "a model wearing a brutalist coat whose shoulders echo a modernist building, pale concrete plaza, chrome accessories, and long afternoon shadows. Develop the image as a fully resolved retro-futuristic fashion and architecture with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 1338498387 --sv 6 --sw 520 --stylize 650 --ar 3:4 --style raw --v 8.1"
     },
     {
-      "id": "g192",
-      "image": "https://img.sref-midjourney.com/sref--1338498387-sk7uzf.webp",
-      "prompt": "a sculptural chrome dress in a quiet transit hall, repeating arches, blush light, polished floor, and a monumental fashion silhouette. Develop the image as a fully resolved retro-futuristic fashion and architecture with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1338498387 --sv 6 --sw 520 --stylize 650 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g193",
-      "image": "https://img.sref-midjourney.com/sref--1903042966-1338498387-sk7uzf.webp",
-      "prompt": "a runway inside an abandoned subway station, geometric garment panels, one warm strip light, distant columns, and reflective floor. Develop the image as a fully resolved retro-futuristic fashion and architecture with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1338498387 --sv 6 --sw 520 --stylize 650 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g194",
-      "image": "https://img.sref-midjourney.com/sref--1903042966-1338498387-sk7uzl.webp",
-      "prompt": "a couture outfit inspired by an antique computer cabinet, graphite fabric, copper fasteners, soft blue light, and clean architectural planes. Develop the image as a fully resolved retro-futuristic fashion and architecture with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1338498387 --sv 6 --sw 520 --stylize 650 --ar 3:4 --style raw --v 8.1"
-    },
-    {
       "id": "g195",
       "image": "https://img.sref-midjourney.com/sref--821961689-sqjeq4.webp",
       "prompt": "a colorful Nordic waterfront with compact houses, bicycles, a small ferry, layered clouds, and tiny pedestrians in playful perspective. Develop the image as a fully resolved colorful illustrated urban scene with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 821961689 --sv 6 --sw 460 --stylize 600 --ar 2:3 --style raw --v 7"
-    },
-    {
-      "id": "g196",
-      "image": "https://img.sref-midjourney.com/sref--821961689-sqjeqc.webp",
-      "prompt": "a rooftop laundry scene between apartment blocks, patterned fabrics in the wind, potted herbs, distant chimneys, and a cat in sunlight. Develop the image as a fully resolved colorful illustrated urban scene with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 821961689 --sv 6 --sw 460 --stylize 600 --ar 2:3 --style raw --v 7"
-    },
-    {
-      "id": "g197",
-      "image": "https://img.sref-midjourney.com/sref--821961689-sqjeqh.webp",
-      "prompt": "an old tram passing painted storefronts on a blue evening, rails reflecting light, bundled commuters, stylized clouds, and no signage. Develop the image as a fully resolved colorful illustrated urban scene with deep plum, cyan, and smoke gray, volumetric light passing through suspended haze, and a close portrait lens preserving skin, fabric, and material texture; preserve clear foreground, middle-ground, and background separation, use polished reflections balanced by matte surfaces, and make the subject feel physically present within the environment. The visual storytelling should be melancholic yet inviting, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 821961689 --sv 6 --sw 460 --stylize 600 --ar 2:3 --style raw --v 7"
-    },
-    {
-      "id": "g198",
-      "image": "https://img.sref-midjourney.com/sref--821961689-sqjeqm.webp",
-      "prompt": "a street market at a northern harbor, wooden crates, umbrellas, bright produce, gulls, layered facades, and lively hand-drawn detail. Develop the image as a fully resolved colorful illustrated urban scene with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 821961689 --sv 6 --sw 460 --stylize 600 --ar 2:3 --style raw --v 7"
     },
     {
@@ -763,45 +547,9 @@
       "styleCode": "--sref 1132832705 --sv 6 --sw 500 --stylize 620 --ar 4:5 --style raw --v 7"
     },
     {
-      "id": "g201",
-      "image": "https://img.sref-midjourney.com/sref--1132832705-sivzmd.webp",
-      "prompt": "a rain-soaked telephone booth beside an industrial district, distant headlights, fogged glass, a waiting figure, and green amber tension. Develop the image as a fully resolved retro urban film still with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1132832705 --sv 6 --sw 500 --stylize 620 --ar 4:5 --style raw --v 7"
-    },
-    {
-      "id": "g202",
-      "image": "https://img.sref-midjourney.com/sref--1132832705-sivzmq.webp",
-      "prompt": "a roadside motel courtyard in the late 1970s, pale swimming pool, station wagon, glowing windows, palm shadows, and a story about to begin. Develop the image as a fully resolved retro urban film still with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1132832705 --sv 6 --sw 500 --stylize 620 --ar 4:5 --style raw --v 7"
-    },
-    {
-      "id": "g203",
-      "image": "https://img.sref-midjourney.com/sref--1132832705-sivzn1.webp",
-      "prompt": "a solitary silhouette walking through a long green corridor, flickering ceiling lights, polished reflections, smoke-like haze, and strong vanishing point. Develop the image as a fully resolved retro urban film still with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1132832705 --sv 6 --sw 500 --stylize 620 --ar 4:5 --style raw --v 7"
-    },
-    {
       "id": "g204",
       "image": "https://img.sref-midjourney.com/5d0a30a6-a660-4db0-8f57-cdd0bef52edd-0.webp",
       "prompt": "a floating orange desert where upholstered chairs drift above a winding road, small trees at impossible angles, turquoise sky, and crisp graphic shadows. Develop the image as a fully resolved surreal orange geometric illustration with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3005315149 --sv 6 --sw 520 --stylize 760 --ar 1:1 --style raw --v 8.1"
-    },
-    {
-      "id": "g205",
-      "image": "https://img.sref-midjourney.com/5d0a30a6-a660-4db0-8f57-cdd0bef52edd-1.webp",
-      "prompt": "a friendly shaggy cryptid driving a tiny convertible through a neon-orange canyon, oversized sunglasses, wind-blown fur, and bold color blocks. Develop the image as a fully resolved surreal orange geometric illustration with deep plum, cyan, and smoke gray, volumetric light passing through suspended haze, and a close portrait lens preserving skin, fabric, and material texture; preserve clear foreground, middle-ground, and background separation, use polished reflections balanced by matte surfaces, and make the subject feel physically present within the environment. The visual storytelling should be melancholic yet inviting, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3005315149 --sv 6 --sw 520 --stylize 760 --ar 1:1 --style raw --v 8.1"
-    },
-    {
-      "id": "g206",
-      "image": "https://img.sref-midjourney.com/5d0a30a6-a660-4db0-8f57-cdd0bef52edd-2.webp",
-      "prompt": "a geometric city of stacked orange staircases and cobalt windows, miniature pedestrians, green moon, and carefully controlled dream logic. Develop the image as a fully resolved surreal orange geometric illustration with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3005315149 --sv 6 --sw 520 --stylize 760 --ar 1:1 --style raw --v 8.1"
-    },
-    {
-      "id": "g207",
-      "image": "https://img.sref-midjourney.com/5d0a30a6-a660-4db0-8f57-cdd0bef52edd-3.webp",
-      "prompt": "an impossible fruit market on a floating plaza, giant citrus architecture, tiny stalls, reflective puddles, coral shadows, and joyful scale. Develop the image as a fully resolved surreal orange geometric illustration with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 3005315149 --sv 6 --sw 520 --stylize 760 --ar 1:1 --style raw --v 8.1"
     },
     {
@@ -811,75 +559,9 @@
       "styleCode": "--sref 3982906704 --sv 6 --sw 540 --stylize 650 --ar 16:9 --style raw --v 7"
     },
     {
-      "id": "g209",
-      "image": "https://img.sref-midjourney.com/sref--3982906704-sl75tb.webp",
-      "prompt": "a fogged train platform before dawn, empty bench, unmarked suitcase, rails fading into darkness, sodium lamps, and departure. Develop the image as a fully resolved vintage cinematic noir environment with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3982906704 --sv 6 --sw 540 --stylize 650 --ar 16:9 --style raw --v 7"
-    },
-    {
-      "id": "g210",
-      "image": "https://img.sref-midjourney.com/sref--3982906704-sl75tv.webp",
-      "prompt": "a woman in a red coat beneath a closed hotel awning, black umbrella, headlights behind her, rain, silhouette, and mystery. Develop the image as a fully resolved vintage cinematic noir environment with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3982906704 --sv 6 --sw 540 --stylize 650 --ar 16:9 --style raw --v 7"
-    },
-    {
-      "id": "g211",
-      "image": "https://img.sref-midjourney.com/sref--3982906704-sl75uq.webp",
-      "prompt": "a late-night jazz club seen from an alley, half-open door, trumpet case, cigarette smoke, red light, and textured urban night. Develop the image as a fully resolved vintage cinematic noir environment with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3982906704 --sv 6 --sw 540 --stylize 650 --ar 16:9 --style raw --v 7"
-    },
-    {
-      "id": "g212",
-      "image": "https://img.sref-midjourney.com/sref--3982906704-sl75t9.webp",
-      "prompt": "an abandoned theater auditorium with torn curtains, projector beam, empty seats, one aisle figure, and melancholy film-still atmosphere. Develop the image as a fully resolved vintage cinematic noir environment with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3982906704 --sv 6 --sw 540 --stylize 650 --ar 16:9 --style raw --v 7"
-    },
-    {
-      "id": "g213",
-      "image": "https://img.sref-midjourney.com/sref--3982906704-sl75tl.webp",
-      "prompt": "a midnight bridge over dark water, lone motorbike, mist, distant industrial lights, strong reflections, and restrained noir color. Develop the image as a fully resolved vintage cinematic noir environment with deep plum, cyan, and smoke gray, volumetric light passing through suspended haze, and a close portrait lens preserving skin, fabric, and material texture; preserve clear foreground, middle-ground, and background separation, use polished reflections balanced by matte surfaces, and make the subject feel physically present within the environment. The visual storytelling should be melancholic yet inviting, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3982906704 --sv 6 --sw 540 --stylize 650 --ar 16:9 --style raw --v 7"
-    },
-    {
       "id": "g214",
       "image": "https://img.sref-midjourney.com/sref--3039841018-su07ge.webp",
       "prompt": "a bicyclist carrying flowers through an old harbor street at blue hour, worn facades, damp pavement, passing pedestrians, and candid light. Develop the image as a fully resolved documentary street photography with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3039841018 --sv 6 --sw 500 --stylize 560 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g215",
-      "image": "https://img.sref-midjourney.com/sref--3039841018-su07gh.webp",
-      "prompt": "a humid city alley after rain, a vendor lifting a metal shutter, food steam, layered balconies, and documentary detail in wet surfaces. Develop the image as a fully resolved documentary street photography with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3039841018 --sv 6 --sw 500 --stylize 560 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g216",
-      "image": "https://img.sref-midjourney.com/sref--3039841018-su07gi.webp",
-      "prompt": "a bus stop at sunset with three strangers beneath a transparent shelter, reflected traffic, child with paper bag, and shared urban space. Develop the image as a fully resolved documentary street photography with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3039841018 --sv 6 --sw 500 --stylize 560 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g217",
-      "image": "https://img.sref-midjourney.com/sref--3039841018-su07gk.webp",
-      "prompt": "a neighborhood barber closing for evening, chair and mirror through an open doorway, warm tungsten light, customer, and ordinary city life. Develop the image as a fully resolved documentary street photography with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3039841018 --sv 6 --sw 500 --stylize 560 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g218",
-      "image": "https://img.sref-midjourney.com/sref--3039841018-su07gm.webp",
-      "prompt": "construction workers taking a break beside unfinished concrete, helmets on a crate, late sunlight through dust, and respectful documentary realism. Develop the image as a fully resolved documentary street photography with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3039841018 --sv 6 --sw 500 --stylize 560 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g219",
-      "image": "https://img.sref-midjourney.com/sref--3039841018-su07gn.webp",
-      "prompt": "a laundromat at night, spinning clothes, tired reader, cool fluorescent light, circular windows, and quiet urban intimacy without labels. Develop the image as a fully resolved documentary street photography with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3039841018 --sv 6 --sw 500 --stylize 560 --ar 3:4 --style raw --v 8.1"
-    },
-    {
-      "id": "g220",
-      "image": "https://img.sref-midjourney.com/sref--3039841018-su07go.webp",
-      "prompt": "a fisherman repairing a net beside a gray sea wall, gulls, weathered hands, low cloud, soft reflected light, and patient coastal mood. Develop the image as a fully resolved documentary street photography with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 3039841018 --sv 6 --sw 500 --stylize 560 --ar 3:4 --style raw --v 8.1"
     },
     {
@@ -901,57 +583,9 @@
       "styleCode": "--sref 3141399347 --sv 6 --sw 560 --stylize 720 --ar 16:9 --style raw --v 8.2"
     },
     {
-      "id": "g224",
-      "image": "https://img.sref-midjourney.com/sref--3141399347-smwyl4.webp",
-      "prompt": "an orbital greenhouse above a blue planet, transparent walkways, edible plants, scientist checking leaves, sun flares, and believable engineering. Develop the image as a fully resolved dynamic science-fiction adventure with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3141399347 --sv 6 --sw 560 --stylize 720 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g225",
-      "image": "https://img.sref-midjourney.com/sref--3141399347-smwyl9.webp",
-      "prompt": "an ice-moon landing site during a violet storm, pilot beside a compact capsule, luminous cracks, cables in wind, and cold light. Develop the image as a fully resolved dynamic science-fiction adventure with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3141399347 --sv 6 --sw 560 --stylize 720 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g226",
-      "image": "https://img.sref-midjourney.com/sref--3141399347-smwyle.webp",
-      "prompt": "a vertical city inside a canyon, layered elevators and sky bridges, aircraft between platforms, warm windows in rock, and immense settlement. Develop the image as a fully resolved dynamic science-fiction adventure with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3141399347 --sv 6 --sw 560 --stylize 720 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g227",
-      "image": "https://img.sref-midjourney.com/sref--3141399347-smwylg.webp",
-      "prompt": "a navigator inside a reactor room during a controlled surge, protective suit, concentric machinery, blue plasma, and human scale within technology. Develop the image as a fully resolved dynamic science-fiction adventure with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3141399347 --sv 6 --sw 560 --stylize 720 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g228",
-      "image": "https://img.sref-midjourney.com/sref--8282024-28082024-2882024-sj5h3n.webp",
-      "prompt": "a Chinese wuxia bandit princess riding across a wind-carved desert at dusk, white silk layers, dark leather belt, streaming scarf, weathered horse, and red cliffs. Develop the image as a fully resolved Chinese wuxia cinematic painting with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 8282024 28082024 2882024 --sv 6 --sw 560 --stylize 700 --ar 2:3 --style raw --v 7"
-    },
-    {
       "id": "g229",
       "image": "https://img.sref-midjourney.com/sref--1903042966-sk7uzp.webp",
       "prompt": "a sculptural ceramic vase on a pale stone plinth, one branch, soft pink wall, precise contact shadow, and quiet product proportion. Develop the image as a fully resolved minimalist monochrome design study with deep plum, cyan, and smoke gray, volumetric light passing through suspended haze, and a close portrait lens preserving skin, fabric, and material texture; preserve clear foreground, middle-ground, and background separation, use polished reflections balanced by matte surfaces, and make the subject feel physically present within the environment. The visual storytelling should be melancholic yet inviting, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1903042966 --sv 6 --sw 480 --stylize 520 --ar 1:1 --style raw --v 8.1"
-    },
-    {
-      "id": "g230",
-      "image": "https://img.sref-midjourney.com/sref--1903042966-sk7uzn.webp",
-      "prompt": "a brutalist pavilion from a low angle, smooth concrete planes, narrow opening, cloudy sky, tiny figure for scale, and elegant geometry. Develop the image as a fully resolved minimalist monochrome design study with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1903042966 --sv 6 --sw 480 --stylize 520 --ar 1:1 --style raw --v 8.1"
-    },
-    {
-      "id": "g231",
-      "image": "https://img.sref-midjourney.com/sref--1903042966-1338498387-sk7uzr.webp",
-      "prompt": "a close portrait reduced to eye, cheekbone, and collar line, neutral background, subtle blush, controlled studio light, and avant-garde form. Develop the image as a fully resolved minimalist monochrome design study with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1903042966 --sv 6 --sw 480 --stylize 520 --ar 1:1 --style raw --v 8.1"
-    },
-    {
-      "id": "g232",
-      "image": "https://img.sref-midjourney.com/sref--1903042966-1338498387-sk7uzs.webp",
-      "prompt": "a silver mechanical watch on folded black fabric, no visible markings, crisp bevels, delicate reflection, shallow depth, and luxury material fidelity. Develop the image as a fully resolved minimalist monochrome design study with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 1903042966 --sv 6 --sw 480 --stylize 520 --ar 1:1 --style raw --v 8.1"
     },
     {
@@ -961,69 +595,9 @@
       "styleCode": "--sref 4172525597 --sv 6 --sw 500 --stylize 680 --ar 4:5 --style raw --v 8.2"
     },
     {
-      "id": "g234",
-      "image": "https://img.sref-midjourney.com/sref--3342654963-1890934837-1428956734-sjuh6f.webp",
-      "prompt": "a floating glass observatory shaped like a curled wave above a calm valley, translucent bridges, blue haze, small trees, and dreamlike architecture. Develop the image as a fully resolved fluid surreal architecture and landscape with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3342654963 1890934837 1428956734 --sv 6 --sw 560 --stylize 740 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g235",
-      "image": "https://img.sref-midjourney.com/sref--3342654963-1890934837-1428956734-sjuh6n.webp",
-      "prompt": "a coral canyon whose walls fold into smooth staircases, narrow river, tiny hikers, warm sky, and fluid natural forms. Develop the image as a fully resolved fluid surreal architecture and landscape with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3342654963 1890934837 1428956734 --sv 6 --sw 560 --stylize 740 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g236",
-      "image": "https://img.sref-midjourney.com/sref--3342654963-1890934837-1428956734-sjuh6w.webp",
-      "prompt": "an abstract human silhouette of translucent stone and tropical leaves in a reflective pool, cobalt shadows, coral highlights, and contemplative surrealism. Develop the image as a fully resolved fluid surreal architecture and landscape with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3342654963 1890934837 1428956734 --sv 6 --sw 560 --stylize 740 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g237",
-      "image": "https://img.sref-midjourney.com/sref--3342654963-1890934837-1428956734-sjuh7a.webp",
-      "prompt": "a small blue planet surrounded by botanical rings, roots and clouds woven together, deep space, luminous edges, and ecological wonder. Develop the image as a fully resolved fluid surreal architecture and landscape with deep plum, cyan, and smoke gray, volumetric light passing through suspended haze, and a close portrait lens preserving skin, fabric, and material texture; preserve clear foreground, middle-ground, and background separation, use polished reflections balanced by matte surfaces, and make the subject feel physically present within the environment. The visual storytelling should be melancholic yet inviting, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3342654963 1890934837 1428956734 --sv 6 --sw 560 --stylize 740 --ar 16:9 --style raw --v 8.2"
-    },
-    {
-      "id": "g238",
-      "image": "https://img.sref-midjourney.com/sref--3342654963-sjuh6x.webp",
-      "prompt": "an impossible stairway descending into a clear lake, doorways beneath water, cloud reflections, and a precise invitation to explore. Develop the image as a fully resolved fluid surreal architecture and landscape with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 3342654963 1890934837 1428956734 --sv 6 --sw 560 --stylize 740 --ar 16:9 --style raw --v 8.2"
-    },
-    {
       "id": "g239",
       "image": "https://img.sref-midjourney.com/sref--295570448-sqjf4h.webp",
       "prompt": "a volcanic valley at sunrise, distant plume behind black ridges, green shrubs in foreground, warm sky, and epic natural detail. Develop the image as a fully resolved dramatic volcanic landscape painting with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 295570448 --sv 6 --sw 540 --stylize 680 --ar 16:9 --style raw --v 8.1"
-    },
-    {
-      "id": "g240",
-      "image": "https://img.sref-midjourney.com/sref--295570448-sqjf4n.webp",
-      "prompt": "a basalt coast under a storm front, red light through clouds, foaming waves, geometric rocks, seabirds, and elemental contrast. Develop the image as a fully resolved dramatic volcanic landscape painting with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 295570448 --sv 6 --sw 540 --stylize 680 --ar 16:9 --style raw --v 8.1"
-    },
-    {
-      "id": "g241",
-      "image": "https://img.sref-midjourney.com/c183e4fd-9c93-42b7-b4bb-d4ca2b76a706-0.webp",
-      "prompt": "a lava lake from a high ridge, molten orange ribbons, charcoal terrain, thin smoke, tiny shelter, and spacious danger. Develop the image as a fully resolved dramatic volcanic landscape painting with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 295570448 --sv 6 --sw 540 --stylize 680 --ar 16:9 --style raw --v 8.1"
-    },
-    {
-      "id": "g242",
-      "image": "https://img.sref-midjourney.com/c183e4fd-9c93-42b7-b4bb-d4ca2b76a706-1.webp",
-      "prompt": "a red canyon during thunderstorm, lightning behind clouds, wet rock, amber light, narrow trail, and rich weather. Develop the image as a fully resolved dramatic volcanic landscape painting with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 295570448 --sv 6 --sw 540 --stylize 680 --ar 16:9 --style raw --v 8.1"
-    },
-    {
-      "id": "g243",
-      "image": "https://img.sref-midjourney.com/c183e4fd-9c93-42b7-b4bb-d4ca2b76a706-2.webp",
-      "prompt": "a mountain village beneath a distant ash cloud, tiled roofs, terraced fields, people gathering safely, muted crimson haze, and emotional landscape. Develop the image as a fully resolved dramatic volcanic landscape painting with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 295570448 --sv 6 --sw 540 --stylize 680 --ar 16:9 --style raw --v 8.1"
-    },
-    {
-      "id": "g244",
-      "image": "https://img.sref-midjourney.com/c183e4fd-9c93-42b7-b4bb-d4ca2b76a706-3.webp",
-      "prompt": "a black sand beach after eruption, steaming stones, silver ocean, driftwood shelter, low sunrise, and newly formed textures. Develop the image as a fully resolved dramatic volcanic landscape painting with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 295570448 --sv 6 --sw 540 --stylize 680 --ar 16:9 --style raw --v 8.1"
     },
     {
@@ -1045,30 +619,6 @@
       "styleCode": "--sref 1435990713 --sv 6 --sw 540 --stylize 700 --ar 3:4 --style raw --v 8.2"
     },
     {
-      "id": "g248",
-      "image": "https://img.sref-midjourney.com/sref--1435990713-si2ofj.webp",
-      "prompt": "a futuristic portrait in a brushed-gold helmet and ivory garment, soft shadows, pale mist, mechanical seams, and quiet presence. Develop the image as a fully resolved gilded futuristic portrait and environment with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1435990713 --sv 6 --sw 540 --stylize 700 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g249",
-      "image": "https://img.sref-midjourney.com/d1617ad6-b805-40e4-aa49-a6da6a3b7099-0.webp",
-      "prompt": "a gold service robot tending a greenhouse beneath a cathedral dome, vines around polished joints, sunrise through glass, and technology with care. Develop the image as a fully resolved gilded futuristic portrait and environment with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1435990713 --sv 6 --sw 540 --stylize 700 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g250",
-      "image": "https://img.sref-midjourney.com/d1617ad6-b805-40e4-aa49-a6da6a3b7099-1.webp",
-      "prompt": "a gilded monorail across a pale salt desert, transparent stations, long shadows, distant mountains, and a functional luxurious future. Develop the image as a fully resolved gilded futuristic portrait and environment with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1435990713 --sv 6 --sw 540 --stylize 700 --ar 3:4 --style raw --v 8.2"
-    },
-    {
-      "id": "g251",
-      "image": "https://img.sref-midjourney.com/d1617ad6-b805-40e4-aa49-a6da6a3b7099-2.webp",
-      "prompt": "a metallic temple floating above clouds at twilight, narrow bridges, one warm chamber, reflective surfaces, deep blue sky, and mystery. Develop the image as a fully resolved gilded futuristic portrait and environment with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1435990713 --sv 6 --sw 540 --stylize 700 --ar 3:4 --style raw --v 8.2"
-    },
-    {
       "id": "g252",
       "image": "https://img.sref-midjourney.com/sref--1016339029-sl75te.webp",
       "prompt": "a cyberpunk courier moving through a neon market in heavy rain, cyan and magenta reflections, elevated walkways, umbrellas, traffic, and no readable advertisements. Develop the image as a fully resolved high-contrast cyberpunk cityscape with pine green, silver, and pale gold, diffused blue-hour glow with small amber accents, and a high viewpoint organizing the scene into readable layers; preserve clear foreground, middle-ground, and background separation, use clean graphic shapes with tactile surface imperfections, and make the subject feel physically present within the environment. The visual storytelling should be optimistic and expansive, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
@@ -1081,39 +631,9 @@
       "styleCode": "--sref 1981793550 --sv 6 --sw 500 --stylize 760 --ar 1:1 --style raw --v 8.1"
     },
     {
-      "id": "g254",
-      "image": "https://img.sref-midjourney.com/sref--1981793550-si2nkf.webp",
-      "prompt": "a portrait made from architectural planes in rust, ultramarine, cream, and charcoal, one expressive eye, fragmented shadow, and abstract identity. Develop the image as a fully resolved contemporary geometric collage with ochre, ink black, and mineral white, quiet candlelike illumination against controlled darkness, and a restrained telephoto view compressing the background into atmospheric planes; preserve clear foreground, middle-ground, and background separation, use delicate atmospheric particles and believable depth cues, and make the subject feel physically present within the environment. The visual storytelling should be energetic but carefully composed, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1981793550 --sv 6 --sw 500 --stylize 760 --ar 1:1 --style raw --v 8.1"
-    },
-    {
-      "id": "g255",
-      "image": "https://img.sref-midjourney.com/sref--416523183-si2ofh.webp",
-      "prompt": "an original vampire botanist in a dark coat holding a pale flower inside a moonlit greenhouse, expressive eyes, lavender background, and clean plant detail. Develop the image as a fully resolved flat-color anime character illustration with coral, teal, and midnight blue, neon reflections softened by rain and glass, and a centered architectural composition with deliberate negative space; preserve clear foreground, middle-ground, and background separation, use rich micro-detail without visual clutter, and make the subject feel physically present within the environment. The visual storytelling should be serene with a sense of discovery, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 416523183 --sv 6 --sw 520 --stylize 760 --ar 1:1 --style raw --niji 7"
-    },
-    {
-      "id": "g256",
-      "image": "https://img.sref-midjourney.com/sref--416523183-si2ofj.webp",
-      "prompt": "an original young adventurer with a round backpack on a sunlit hill above a coastal town, bold flat colors, wind-blown scarf, and cheerful posture. Develop the image as a fully resolved flat-color anime character illustration with ivory, graphite, and vermilion, low golden side light, and a 35mm documentary lens at eye level; preserve clear foreground, middle-ground, and background separation, use realistic fabric, stone, glass, and weathered metal textures, and make the subject feel physically present within the environment. The visual storytelling should be quietly contemplative, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 416523183 --sv 6 --sw 520 --stylize 760 --ar 1:1 --style raw --niji 7"
-    },
-    {
-      "id": "g257",
-      "image": "https://img.sref-midjourney.com/sref--416523183-si2ofk.webp",
-      "prompt": "an original night courier beside a red vending machine with no lettering, starry sky, oversized jacket, small parcel, simple shapes, and playful mood. Develop the image as a fully resolved flat-color anime character illustration with indigo, jade, and brass, cool window light with a narrow warm rim, and a wide cinematic lens with a clear foreground and distant scale; preserve clear foreground, middle-ground, and background separation, use fine paper grain layered over crisp edges, and make the subject feel physically present within the environment. The visual storytelling should be charged but elegant, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 416523183 --sv 6 --sw 520 --stylize 760 --ar 1:1 --style raw --niji 7"
-    },
-    {
       "id": "g258",
       "image": "https://img.sref-midjourney.com/sref--1806744320-si2ntz.webp",
       "prompt": "a translucent ghost-like figure drifting through an empty museum of frames, electric blue edge light, black reflections, mist, and contemplative depth. Develop the image as a fully resolved monochrome neon surrealism with dusty rose, slate blue, and cream, soft overcast illumination with restrained highlights, and a 50mm editorial lens with shallow but believable depth of field; preserve clear foreground, middle-ground, and background separation, use subtle film grain and natural optical falloff, and make the subject feel physically present within the environment. The visual storytelling should be tender and observational, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
-      "styleCode": "--sref 1806744320 --sv 6 --sw 540 --stylize 760 --ar 16:9 --style raw --v 8.1"
-    },
-    {
-      "id": "g259",
-      "image": "https://img.sref-midjourney.com/sref--1806744320-si2nu0.webp",
-      "prompt": "a liquid shadow creature in a rain-filled underpass, neon blue highlights, puddles, concrete columns, fog, and minimal mysterious forms. Develop the image as a fully resolved monochrome neon surrealism with burnt orange, cobalt, and charcoal, hard late-afternoon light and long precise shadows, and a low three-quarter camera angle emphasizing structure; preserve clear foreground, middle-ground, and background separation, use painterly brush variation with controlled material detail, and make the subject feel physically present within the environment. The visual storytelling should be mysterious without horror, with controlled anatomy, perspective, reflections, atmospheric depth, and edge hierarchy. Keep the composition readable at thumbnail size while rewarding a close look at small material and lighting details. Create an original image-only frame with no readable words, letters, numbers, captions, poster copy, logo, brand mark, author handle, signature, watermark, border, collage panel, UI element, or interface.",
       "styleCode": "--sref 1806744320 --sv 6 --sw 540 --stylize 760 --ar 16:9 --style raw --v 8.1"
     }
   ]
