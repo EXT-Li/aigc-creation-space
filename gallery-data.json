@@ -365,6 +365,606 @@
       "image": "https://img.sref-midjourney.com/sref--484604415-sl75tp.webp",
       "prompt": "Close-up product photography of a matte white aluminum can with no label or writing, resting on a lush pile of coral, lavender, and yellow flowers beneath a dramatic pastel sky, shallow reflective surface, playful handcrafted fantasy atmosphere, saturated yet harmonious color palette, delicate dew drops, soft directional sunlight, subtle surreal scale, crisp cylindrical form, realistic metal highlights, layered petals and leaves, cinematic depth of field, clean commercial composition, vibrant but uncluttered, no brand, no typography, no logo, no watermark, no packaging text, no border, image-only product scene.",
       "styleCode": "--sref 484604415::3 57040263::4 1597909873 3342654963::2 --sv 4 --sw 700 --stylize 500 --ar 2:3 --q 2 --v 6.1"
+    },
+    {
+      "id": "g62",
+      "image": "https://img.sref-midjourney.com/sref--910384726-sl75tb.webp",
+      "prompt": "An original young manga heroine with long midnight-blue hair and a small constellation hair clip, standing on a suspended botanical promenade above a luminous coastal city, delicate glass bridges connecting floating garden terraces, flowering vines moving in the evening wind, distant towers softened by lavender haze, a warm crescent moon reflected in shallow rainwater, expressive eyes and carefully designed layered clothing, elegant hands, believable anatomy, clean ink contours blended with polished painterly shading, rich turquoise, coral, violet, and cream palette, cinematic depth, intricate flowers and architectural details, intimate wonder, image-only composition with no visible writing, logo, signature, watermark, interface, border, or caption. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 910384726 --sv 6 --sw 520 --stylize 650 --ar 2:3 --style raw --v 8.2"
+    },
+    {
+      "id": "g63",
+      "image": "https://img.sref-midjourney.com/sref--910384726-sl75u4.webp",
+      "prompt": "An original young manga heroine with long midnight-blue hair and a small constellation hair clip, standing on a suspended botanical promenade above a luminous coastal city, delicate glass bridges connecting floating garden terraces, flowering vines moving in the evening wind, distant towers softened by lavender haze, a warm crescent moon reflected in shallow rainwater, expressive eyes and carefully designed layered clothing, elegant hands, believable anatomy, clean ink contours blended with polished painterly shading, rich turquoise, coral, violet, and cream palette, cinematic depth, intricate flowers and architectural details, intimate wonder, image-only composition with no visible writing, logo, signature, watermark, interface, border, or caption. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 910384726 --sv 6 --sw 520 --stylize 650 --ar 2:3 --style raw --v 8.2"
+    },
+    {
+      "id": "g64",
+      "image": "https://img.sref-midjourney.com/sref--910384726-sl75ux.webp",
+      "prompt": "An original young manga heroine with long midnight-blue hair and a small constellation hair clip, standing on a suspended botanical promenade above a luminous coastal city, delicate glass bridges connecting floating garden terraces, flowering vines moving in the evening wind, distant towers softened by lavender haze, a warm crescent moon reflected in shallow rainwater, expressive eyes and carefully designed layered clothing, elegant hands, believable anatomy, clean ink contours blended with polished painterly shading, rich turquoise, coral, violet, and cream palette, cinematic depth, intricate flowers and architectural details, intimate wonder, image-only composition with no visible writing, logo, signature, watermark, interface, border, or caption. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 910384726 --sv 6 --sw 520 --stylize 650 --ar 2:3 --style raw --v 8.2"
+    },
+    {
+      "id": "g65",
+      "image": "https://img.sref-midjourney.com/sref--910384726-sl75v6.webp",
+      "prompt": "An original young manga heroine with long midnight-blue hair and a small constellation hair clip, standing on a suspended botanical promenade above a luminous coastal city, delicate glass bridges connecting floating garden terraces, flowering vines moving in the evening wind, distant towers softened by lavender haze, a warm crescent moon reflected in shallow rainwater, expressive eyes and carefully designed layered clothing, elegant hands, believable anatomy, clean ink contours blended with polished painterly shading, rich turquoise, coral, violet, and cream palette, cinematic depth, intricate flowers and architectural details, intimate wonder, image-only composition with no visible writing, logo, signature, watermark, interface, border, or caption. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 910384726 --sv 6 --sw 520 --stylize 650 --ar 2:3 --style raw --v 8.2"
+    },
+    {
+      "id": "g66",
+      "image": "https://img.sref-midjourney.com/df2a937b-ce59-47f0-8068-a5954f8832c4-0.webp",
+      "prompt": "An original blue-haired mechanic in a soft manga-realism style, seated at a rain-speckled cafe window with a sleepy silver cat curled beside a ceramic coffee cup, worn leather jacket over a pale utility shirt, small tools and folded sketches arranged naturally on the table, neon street reflections drifting across the glass, restrained cyan, rose, graphite, and warm amber palette, expressive but natural face, detailed hair strands, realistic hands, subtle tattoo-like geometric accents without symbols or lettering, shallow cinematic depth of field, tactile paper and ceramic surfaces, quiet late-night atmosphere, image-only scene with no written words, logo, signature, watermark, border, or graphic overlay. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1978 --sv 6 --sw 500 --stylize 600 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g67",
+      "image": "https://img.sref-midjourney.com/df2a937b-ce59-47f0-8068-a5954f8832c4-1.webp",
+      "prompt": "An original blue-haired mechanic in a soft manga-realism style, seated at a rain-speckled cafe window with a sleepy silver cat curled beside a ceramic coffee cup, worn leather jacket over a pale utility shirt, small tools and folded sketches arranged naturally on the table, neon street reflections drifting across the glass, restrained cyan, rose, graphite, and warm amber palette, expressive but natural face, detailed hair strands, realistic hands, subtle tattoo-like geometric accents without symbols or lettering, shallow cinematic depth of field, tactile paper and ceramic surfaces, quiet late-night atmosphere, image-only scene with no written words, logo, signature, watermark, border, or graphic overlay. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1978 --sv 6 --sw 500 --stylize 600 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g68",
+      "image": "https://img.sref-midjourney.com/df2a937b-ce59-47f0-8068-a5954f8832c4-2.webp",
+      "prompt": "An original blue-haired mechanic in a soft manga-realism style, seated at a rain-speckled cafe window with a sleepy silver cat curled beside a ceramic coffee cup, worn leather jacket over a pale utility shirt, small tools and folded sketches arranged naturally on the table, neon street reflections drifting across the glass, restrained cyan, rose, graphite, and warm amber palette, expressive but natural face, detailed hair strands, realistic hands, subtle tattoo-like geometric accents without symbols or lettering, shallow cinematic depth of field, tactile paper and ceramic surfaces, quiet late-night atmosphere, image-only scene with no written words, logo, signature, watermark, border, or graphic overlay. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1978 --sv 6 --sw 500 --stylize 600 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g69",
+      "image": "https://img.sref-midjourney.com/df2a937b-ce59-47f0-8068-a5954f8832c4-3.webp",
+      "prompt": "An original blue-haired mechanic in a soft manga-realism style, seated at a rain-speckled cafe window with a sleepy silver cat curled beside a ceramic coffee cup, worn leather jacket over a pale utility shirt, small tools and folded sketches arranged naturally on the table, neon street reflections drifting across the glass, restrained cyan, rose, graphite, and warm amber palette, expressive but natural face, detailed hair strands, realistic hands, subtle tattoo-like geometric accents without symbols or lettering, shallow cinematic depth of field, tactile paper and ceramic surfaces, quiet late-night atmosphere, image-only scene with no written words, logo, signature, watermark, border, or graphic overlay. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1978 --sv 6 --sw 500 --stylize 600 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g70",
+      "image": "https://img.sref-midjourney.com/sref--1517588291-smwyl1.webp",
+      "prompt": "An original anime cybernetic guardian assembled from folded metallic plates and translucent origami-like armor, standing on a quiet rooftop garden above a sleeping city, luminous blue circuitry tucked beneath layered pearl-white panels, a short wind-blown cape, small paper cranes transformed into hovering drones, moonlit clouds and distant pagodas behind the figure, precise clean linework, expressive eyes, elegant silhouette, controlled cel shading with subtle risograph grain, vivid cobalt, magenta, gold, and ivory palette, poetic stillness, detailed costume construction, no readable symbols or lettering, image-only illustration with no logo, signature, watermark, border, user interface, or caption. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1517588291 --sv 6 --sw 620 --stylize 720 --ar 2:3 --style raw --niji 7"
+    },
+    {
+      "id": "g71",
+      "image": "https://img.sref-midjourney.com/sref--1517588291-smwyl9.webp",
+      "prompt": "An original anime cybernetic guardian assembled from folded metallic plates and translucent origami-like armor, standing on a quiet rooftop garden above a sleeping city, luminous blue circuitry tucked beneath layered pearl-white panels, a short wind-blown cape, small paper cranes transformed into hovering drones, moonlit clouds and distant pagodas behind the figure, precise clean linework, expressive eyes, elegant silhouette, controlled cel shading with subtle risograph grain, vivid cobalt, magenta, gold, and ivory palette, poetic stillness, detailed costume construction, no readable symbols or lettering, image-only illustration with no logo, signature, watermark, border, user interface, or caption. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1517588291 --sv 6 --sw 620 --stylize 720 --ar 2:3 --style raw --niji 7"
+    },
+    {
+      "id": "g72",
+      "image": "https://img.sref-midjourney.com/sref--3193102811-sl75t3.webp",
+      "prompt": "A gentle celestial traveler arriving at a pastel riverside village at dawn, carrying a small brass lantern and a woven satchel, soft cream cloak layered over muted lavender clothing, rounded storybook houses tucked among flowering trees, paper boats drifting beneath a stone footbridge, distant hills dissolving into peach and blue mist, delicate expressive face, natural relaxed posture, carefully rendered fabric, warm window glow, clean illustrative shapes with subtle painterly texture, balanced vertical composition, quiet magical realism, rich environmental depth, image-only artwork with no signs, text, logos, signatures, watermarks, frames, or graphic marks. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 500 --stylize 650 --ar 3:4 --style raw --v 8.2"
+    },
+    {
+      "id": "g73",
+      "image": "https://img.sref-midjourney.com/sref--3193102811-sl75ti.webp",
+      "prompt": "A gentle celestial traveler arriving at a pastel riverside village at dawn, carrying a small brass lantern and a woven satchel, soft cream cloak layered over muted lavender clothing, rounded storybook houses tucked among flowering trees, paper boats drifting beneath a stone footbridge, distant hills dissolving into peach and blue mist, delicate expressive face, natural relaxed posture, carefully rendered fabric, warm window glow, clean illustrative shapes with subtle painterly texture, balanced vertical composition, quiet magical realism, rich environmental depth, image-only artwork with no signs, text, logos, signatures, watermarks, frames, or graphic marks. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 500 --stylize 650 --ar 3:4 --style raw --v 8.2"
+    },
+    {
+      "id": "g74",
+      "image": "https://img.sref-midjourney.com/sref--3193102811-sl75u7.webp",
+      "prompt": "A gentle celestial traveler arriving at a pastel riverside village at dawn, carrying a small brass lantern and a woven satchel, soft cream cloak layered over muted lavender clothing, rounded storybook houses tucked among flowering trees, paper boats drifting beneath a stone footbridge, distant hills dissolving into peach and blue mist, delicate expressive face, natural relaxed posture, carefully rendered fabric, warm window glow, clean illustrative shapes with subtle painterly texture, balanced vertical composition, quiet magical realism, rich environmental depth, image-only artwork with no signs, text, logos, signatures, watermarks, frames, or graphic marks. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 500 --stylize 650 --ar 3:4 --style raw --v 8.2"
+    },
+    {
+      "id": "g75",
+      "image": "https://img.sref-midjourney.com/sref--3193102811-sosm0j.webp",
+      "prompt": "A gentle celestial traveler arriving at a pastel riverside village at dawn, carrying a small brass lantern and a woven satchel, soft cream cloak layered over muted lavender clothing, rounded storybook houses tucked among flowering trees, paper boats drifting beneath a stone footbridge, distant hills dissolving into peach and blue mist, delicate expressive face, natural relaxed posture, carefully rendered fabric, warm window glow, clean illustrative shapes with subtle painterly texture, balanced vertical composition, quiet magical realism, rich environmental depth, image-only artwork with no signs, text, logos, signatures, watermarks, frames, or graphic marks. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 500 --stylize 650 --ar 3:4 --style raw --v 8.2"
+    },
+    {
+      "id": "g76",
+      "image": "https://img.sref-midjourney.com/39b056c6-d56f-46cd-a882-e103bcb2a316-0.webp",
+      "prompt": "A wide pastel fantasy landscape built around a calm river and a secluded tea pavilion, layered hills fading into rose-gold morning haze, willow branches brushing the water, tiny lanterns along a curved stone path, a distant traveler in a muted blue cloak for scale, flowering meadows and smooth weathered rocks in the foreground, soft sunbeams crossing the valley, luminous atmosphere, refined storybook illustration, delicate brush texture, harmonious peach, jade, cream, and indigo palette, strong foreground and distant depth, tranquil cinematic composition, image-only landscape with no lettering, logo, watermark, signature, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 560 --stylize 620 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g77",
+      "image": "https://img.sref-midjourney.com/39b056c6-d56f-46cd-a882-e103bcb2a316-1.webp",
+      "prompt": "A wide pastel fantasy landscape built around a calm river and a secluded tea pavilion, layered hills fading into rose-gold morning haze, willow branches brushing the water, tiny lanterns along a curved stone path, a distant traveler in a muted blue cloak for scale, flowering meadows and smooth weathered rocks in the foreground, soft sunbeams crossing the valley, luminous atmosphere, refined storybook illustration, delicate brush texture, harmonious peach, jade, cream, and indigo palette, strong foreground and distant depth, tranquil cinematic composition, image-only landscape with no lettering, logo, watermark, signature, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 560 --stylize 620 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g78",
+      "image": "https://img.sref-midjourney.com/39b056c6-d56f-46cd-a882-e103bcb2a316-2.webp",
+      "prompt": "A wide pastel fantasy landscape built around a calm river and a secluded tea pavilion, layered hills fading into rose-gold morning haze, willow branches brushing the water, tiny lanterns along a curved stone path, a distant traveler in a muted blue cloak for scale, flowering meadows and smooth weathered rocks in the foreground, soft sunbeams crossing the valley, luminous atmosphere, refined storybook illustration, delicate brush texture, harmonious peach, jade, cream, and indigo palette, strong foreground and distant depth, tranquil cinematic composition, image-only landscape with no lettering, logo, watermark, signature, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 560 --stylize 620 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g79",
+      "image": "https://img.sref-midjourney.com/39b056c6-d56f-46cd-a882-e103bcb2a316-3.webp",
+      "prompt": "A wide pastel fantasy landscape built around a calm river and a secluded tea pavilion, layered hills fading into rose-gold morning haze, willow branches brushing the water, tiny lanterns along a curved stone path, a distant traveler in a muted blue cloak for scale, flowering meadows and smooth weathered rocks in the foreground, soft sunbeams crossing the valley, luminous atmosphere, refined storybook illustration, delicate brush texture, harmonious peach, jade, cream, and indigo palette, strong foreground and distant depth, tranquil cinematic composition, image-only landscape with no lettering, logo, watermark, signature, border, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3193102811 --sv 6 --sw 560 --stylize 620 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g80",
+      "image": "https://img.sref-midjourney.com/sref--3206153891-3586535464-2036989158-sqjf4k.webp",
+      "prompt": "An original anime explorer crossing a bioluminescent jungle at night while a huge gentle fantasy beast watches from behind luminous leaves, broad tropical foliage glowing in electric green and violet, wet stones and shallow streams reflecting saturated color, a handmade lantern in the explorer's raised hand, expressive body language, clear scale relationship, energetic diagonal composition, crisp character linework against painterly atmospheric foliage, rich neon cyan, hot pink, deep indigo, and warm gold accents, tactile rain and mist, adventurous yet nonviolent mood, image-only scene with no text, logos, signatures, watermarks, borders, or graphic overlays. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 650 --stylize 800 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g81",
+      "image": "https://img.sref-midjourney.com/sref--3206153891-3586535464-2036989158-sqjf4n.webp",
+      "prompt": "An original anime explorer crossing a bioluminescent jungle at night while a huge gentle fantasy beast watches from behind luminous leaves, broad tropical foliage glowing in electric green and violet, wet stones and shallow streams reflecting saturated color, a handmade lantern in the explorer's raised hand, expressive body language, clear scale relationship, energetic diagonal composition, crisp character linework against painterly atmospheric foliage, rich neon cyan, hot pink, deep indigo, and warm gold accents, tactile rain and mist, adventurous yet nonviolent mood, image-only scene with no text, logos, signatures, watermarks, borders, or graphic overlays. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 650 --stylize 800 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g82",
+      "image": "https://img.sref-midjourney.com/sref--3206153891-3586535464-2036989158-sqjf4o.webp",
+      "prompt": "An original anime explorer crossing a bioluminescent jungle at night while a huge gentle fantasy beast watches from behind luminous leaves, broad tropical foliage glowing in electric green and violet, wet stones and shallow streams reflecting saturated color, a handmade lantern in the explorer's raised hand, expressive body language, clear scale relationship, energetic diagonal composition, crisp character linework against painterly atmospheric foliage, rich neon cyan, hot pink, deep indigo, and warm gold accents, tactile rain and mist, adventurous yet nonviolent mood, image-only scene with no text, logos, signatures, watermarks, borders, or graphic overlays. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 650 --stylize 800 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g83",
+      "image": "https://img.sref-midjourney.com/sref--3206153891-3586535464-2036989158-sqjf4p.webp",
+      "prompt": "An original anime explorer crossing a bioluminescent jungle at night while a huge gentle fantasy beast watches from behind luminous leaves, broad tropical foliage glowing in electric green and violet, wet stones and shallow streams reflecting saturated color, a handmade lantern in the explorer's raised hand, expressive body language, clear scale relationship, energetic diagonal composition, crisp character linework against painterly atmospheric foliage, rich neon cyan, hot pink, deep indigo, and warm gold accents, tactile rain and mist, adventurous yet nonviolent mood, image-only scene with no text, logos, signatures, watermarks, borders, or graphic overlays. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 650 --stylize 800 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g84",
+      "image": "https://img.sref-midjourney.com/sref--3206153891-3586535464-2036989158-sqjf4q.webp",
+      "prompt": "An original anime explorer crossing a bioluminescent jungle at night while a huge gentle fantasy beast watches from behind luminous leaves, broad tropical foliage glowing in electric green and violet, wet stones and shallow streams reflecting saturated color, a handmade lantern in the explorer's raised hand, expressive body language, clear scale relationship, energetic diagonal composition, crisp character linework against painterly atmospheric foliage, rich neon cyan, hot pink, deep indigo, and warm gold accents, tactile rain and mist, adventurous yet nonviolent mood, image-only scene with no text, logos, signatures, watermarks, borders, or graphic overlays. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 650 --stylize 800 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g85",
+      "image": "https://img.sref-midjourney.com/95bb5e59-a98e-414e-85a3-fe5294800e44-0.webp",
+      "prompt": "A dramatic anime portrait of an original jungle sentinel with luminous teal eyes, short dark hair threaded with tiny tropical flowers, layered rainproof armor, and a translucent hood resting over the shoulders, dense neon foliage framing the face, soft magenta rim light along the cheek and collar, tiny droplets floating in humid air, bold clean contours, expressive gaze, refined cel shading, painterly color transitions, unusual but believable costume materials, intimate three-quarter composition, energetic yet thoughtful mood, richly detailed background bokeh, image-only portrait with no visible words, logo, author mark, watermark, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 560 --stylize 760 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g86",
+      "image": "https://img.sref-midjourney.com/95bb5e59-a98e-414e-85a3-fe5294800e44-1.webp",
+      "prompt": "A dramatic anime portrait of an original jungle sentinel with luminous teal eyes, short dark hair threaded with tiny tropical flowers, layered rainproof armor, and a translucent hood resting over the shoulders, dense neon foliage framing the face, soft magenta rim light along the cheek and collar, tiny droplets floating in humid air, bold clean contours, expressive gaze, refined cel shading, painterly color transitions, unusual but believable costume materials, intimate three-quarter composition, energetic yet thoughtful mood, richly detailed background bokeh, image-only portrait with no visible words, logo, author mark, watermark, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 560 --stylize 760 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g87",
+      "image": "https://img.sref-midjourney.com/95bb5e59-a98e-414e-85a3-fe5294800e44-2.webp",
+      "prompt": "A dramatic anime portrait of an original jungle sentinel with luminous teal eyes, short dark hair threaded with tiny tropical flowers, layered rainproof armor, and a translucent hood resting over the shoulders, dense neon foliage framing the face, soft magenta rim light along the cheek and collar, tiny droplets floating in humid air, bold clean contours, expressive gaze, refined cel shading, painterly color transitions, unusual but believable costume materials, intimate three-quarter composition, energetic yet thoughtful mood, richly detailed background bokeh, image-only portrait with no visible words, logo, author mark, watermark, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 560 --stylize 760 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g88",
+      "image": "https://img.sref-midjourney.com/95bb5e59-a98e-414e-85a3-fe5294800e44-3.webp",
+      "prompt": "A dramatic anime portrait of an original jungle sentinel with luminous teal eyes, short dark hair threaded with tiny tropical flowers, layered rainproof armor, and a translucent hood resting over the shoulders, dense neon foliage framing the face, soft magenta rim light along the cheek and collar, tiny droplets floating in humid air, bold clean contours, expressive gaze, refined cel shading, painterly color transitions, unusual but believable costume materials, intimate three-quarter composition, energetic yet thoughtful mood, richly detailed background bokeh, image-only portrait with no visible words, logo, author mark, watermark, border, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3586535464 --sv 6 --sw 560 --stylize 760 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g89",
+      "image": "https://img.sref-midjourney.com/sref--2581773485-si2nmj.webp",
+      "prompt": "An original gothic anime wanderer with silver-black hair, a long charcoal coat, and a single crimson scarf standing beneath an old stone arch at midnight, pale moonlight outlining the shoulders, distant cathedral roofs and bare branches dissolving into blue fog, one small red lantern casting a controlled glow on wet cobblestones, elegant hands and grounded anatomy, confident clean linework, restrained monochrome palette with deliberate scarlet accents, dramatic but quiet expression, detailed folds in leather and wool, cinematic negative space, image-only illustration with no text, logo, signature, watermark, border, or graphic overlay. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2581773485 --sv 6 --sw 500 --stylize 600 --ar 2:3 --style raw --v 8.1"
+    },
+    {
+      "id": "g90",
+      "image": "https://img.sref-midjourney.com/sref--2581773485-si2nmk.webp",
+      "prompt": "An original gothic anime wanderer with silver-black hair, a long charcoal coat, and a single crimson scarf standing beneath an old stone arch at midnight, pale moonlight outlining the shoulders, distant cathedral roofs and bare branches dissolving into blue fog, one small red lantern casting a controlled glow on wet cobblestones, elegant hands and grounded anatomy, confident clean linework, restrained monochrome palette with deliberate scarlet accents, dramatic but quiet expression, detailed folds in leather and wool, cinematic negative space, image-only illustration with no text, logo, signature, watermark, border, or graphic overlay. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2581773485 --sv 6 --sw 500 --stylize 600 --ar 2:3 --style raw --v 8.1"
+    },
+    {
+      "id": "g91",
+      "image": "https://img.sref-midjourney.com/sref--2581773485-si2nml.webp",
+      "prompt": "An original gothic anime wanderer with silver-black hair, a long charcoal coat, and a single crimson scarf standing beneath an old stone arch at midnight, pale moonlight outlining the shoulders, distant cathedral roofs and bare branches dissolving into blue fog, one small red lantern casting a controlled glow on wet cobblestones, elegant hands and grounded anatomy, confident clean linework, restrained monochrome palette with deliberate scarlet accents, dramatic but quiet expression, detailed folds in leather and wool, cinematic negative space, image-only illustration with no text, logo, signature, watermark, border, or graphic overlay. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2581773485 --sv 6 --sw 500 --stylize 600 --ar 2:3 --style raw --v 8.1"
+    },
+    {
+      "id": "g92",
+      "image": "https://img.sref-midjourney.com/sref--2131889852-sokylu.webp",
+      "prompt": "An original anime rock musician in a weathered velvet jacket standing alone on a small stage after the audience has gone, vintage microphone lowered at the side, scattered cables and a single amber spotlight on polished floorboards, smoky burgundy curtains fading into darkness, expressive tired eyes, tousled hair, believable hands, carefully designed boots and layered accessories without logos or text, painterly cinematic lighting, purple, rust, cream, and deep black palette, subtle film grain, intimate concert-afterglow mood, image-only portrait with no lettering, watermark, signature, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2131889852 --sv 6 --sw 520 --stylize 680 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g93",
+      "image": "https://img.sref-midjourney.com/sref--2131889852-sokym8.webp",
+      "prompt": "An original anime rock musician in a weathered velvet jacket standing alone on a small stage after the audience has gone, vintage microphone lowered at the side, scattered cables and a single amber spotlight on polished floorboards, smoky burgundy curtains fading into darkness, expressive tired eyes, tousled hair, believable hands, carefully designed boots and layered accessories without logos or text, painterly cinematic lighting, purple, rust, cream, and deep black palette, subtle film grain, intimate concert-afterglow mood, image-only portrait with no lettering, watermark, signature, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2131889852 --sv 6 --sw 520 --stylize 680 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g94",
+      "image": "https://img.sref-midjourney.com/sref--2131889852-sokymr.webp",
+      "prompt": "An original anime rock musician in a weathered velvet jacket standing alone on a small stage after the audience has gone, vintage microphone lowered at the side, scattered cables and a single amber spotlight on polished floorboards, smoky burgundy curtains fading into darkness, expressive tired eyes, tousled hair, believable hands, carefully designed boots and layered accessories without logos or text, painterly cinematic lighting, purple, rust, cream, and deep black palette, subtle film grain, intimate concert-afterglow mood, image-only portrait with no lettering, watermark, signature, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2131889852 --sv 6 --sw 520 --stylize 680 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g95",
+      "image": "https://img.sref-midjourney.com/sref--2131889852-sokyn3.webp",
+      "prompt": "An original anime rock musician in a weathered velvet jacket standing alone on a small stage after the audience has gone, vintage microphone lowered at the side, scattered cables and a single amber spotlight on polished floorboards, smoky burgundy curtains fading into darkness, expressive tired eyes, tousled hair, believable hands, carefully designed boots and layered accessories without logos or text, painterly cinematic lighting, purple, rust, cream, and deep black palette, subtle film grain, intimate concert-afterglow mood, image-only portrait with no lettering, watermark, signature, border, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2131889852 --sv 6 --sw 520 --stylize 680 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g96",
+      "image": "https://img.sref-midjourney.com/14ee24ac-e062-4469-bdaa-aa479e392613-0.webp",
+      "prompt": "A playful original anime character drawn against a single flat coral background, oversized raincoat, rounded boots, windblown hair, one hand holding a tiny transparent umbrella, slightly unusual low-angle view that makes the figure feel charming and confident, clean bold contour lines, carefully placed cel shadows, expressive eyes, simple but highly readable shapes, small cloud-like props and soft color accents without symbols or writing, precise hands and face, balanced negative space, gentle humor, polished illustration with a hand-drawn touch, image-only frame with no text, logo, signature, watermark, border, or UI element. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 416523183 --sv 6 --sw 480 --stylize 520 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g97",
+      "image": "https://img.sref-midjourney.com/14ee24ac-e062-4469-bdaa-aa479e392613-1.webp",
+      "prompt": "A playful original anime character drawn against a single flat coral background, oversized raincoat, rounded boots, windblown hair, one hand holding a tiny transparent umbrella, slightly unusual low-angle view that makes the figure feel charming and confident, clean bold contour lines, carefully placed cel shadows, expressive eyes, simple but highly readable shapes, small cloud-like props and soft color accents without symbols or writing, precise hands and face, balanced negative space, gentle humor, polished illustration with a hand-drawn touch, image-only frame with no text, logo, signature, watermark, border, or UI element. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 416523183 --sv 6 --sw 480 --stylize 520 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g98",
+      "image": "https://img.sref-midjourney.com/14ee24ac-e062-4469-bdaa-aa479e392613-2.webp",
+      "prompt": "A playful original anime character drawn against a single flat coral background, oversized raincoat, rounded boots, windblown hair, one hand holding a tiny transparent umbrella, slightly unusual low-angle view that makes the figure feel charming and confident, clean bold contour lines, carefully placed cel shadows, expressive eyes, simple but highly readable shapes, small cloud-like props and soft color accents without symbols or writing, precise hands and face, balanced negative space, gentle humor, polished illustration with a hand-drawn touch, image-only frame with no text, logo, signature, watermark, border, or UI element. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 416523183 --sv 6 --sw 480 --stylize 520 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g99",
+      "image": "https://img.sref-midjourney.com/14ee24ac-e062-4469-bdaa-aa479e392613-3.webp",
+      "prompt": "A playful original anime character drawn against a single flat coral background, oversized raincoat, rounded boots, windblown hair, one hand holding a tiny transparent umbrella, slightly unusual low-angle view that makes the figure feel charming and confident, clean bold contour lines, carefully placed cel shadows, expressive eyes, simple but highly readable shapes, small cloud-like props and soft color accents without symbols or writing, precise hands and face, balanced negative space, gentle humor, polished illustration with a hand-drawn touch, image-only frame with no text, logo, signature, watermark, border, or UI element. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 416523183 --sv 6 --sw 480 --stylize 520 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g100",
+      "image": "https://img.sref-midjourney.com/sref--2178024008-si2n9v.webp",
+      "prompt": "An original retro-futurist fashion portrait of a woman with a short sculptural haircut and iridescent bomber jacket, standing in a chrome observatory above a violet planet horizon, translucent panels reflecting coral, cyan, and electric blue light, polished boots, satin gloves, and carefully constructed geometric jewelry without branding, confident relaxed posture, luminous skin, precise fabric textures, controlled lens bloom, cinematic color separation, a subtle analog grain that softens the digital perfection, elegant negative space and rich architectural depth, image-only editorial artwork with no masthead, lettering, logo, signature, watermark, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2178024008 --sv 6 --sw 560 --stylize 720 --ar 4:5 --style raw --v 8.2"
+    },
+    {
+      "id": "g101",
+      "image": "https://img.sref-midjourney.com/sref--2178024008-si2n9w.webp",
+      "prompt": "An original retro-futurist fashion portrait of a woman with a short sculptural haircut and iridescent bomber jacket, standing in a chrome observatory above a violet planet horizon, translucent panels reflecting coral, cyan, and electric blue light, polished boots, satin gloves, and carefully constructed geometric jewelry without branding, confident relaxed posture, luminous skin, precise fabric textures, controlled lens bloom, cinematic color separation, a subtle analog grain that softens the digital perfection, elegant negative space and rich architectural depth, image-only editorial artwork with no masthead, lettering, logo, signature, watermark, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2178024008 --sv 6 --sw 560 --stylize 720 --ar 4:5 --style raw --v 8.2"
+    },
+    {
+      "id": "g102",
+      "image": "https://img.sref-midjourney.com/sref-ksmxarkpvvfk.webp",
+      "prompt": "An original retro-futurist fashion portrait of a woman with a short sculptural haircut and iridescent bomber jacket, standing in a chrome observatory above a violet planet horizon, translucent panels reflecting coral, cyan, and electric blue light, polished boots, satin gloves, and carefully constructed geometric jewelry without branding, confident relaxed posture, luminous skin, precise fabric textures, controlled lens bloom, cinematic color separation, a subtle analog grain that softens the digital perfection, elegant negative space and rich architectural depth, image-only editorial artwork with no masthead, lettering, logo, signature, watermark, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2178024008 --sv 6 --sw 560 --stylize 720 --ar 4:5 --style raw --v 8.2"
+    },
+    {
+      "id": "g103",
+      "image": "https://img.sref-midjourney.com/a0529aaf-5dae-40b2-a391-07fa2a1f4f1f-1.webp",
+      "prompt": "An original retro-futurist fashion portrait of a woman with a short sculptural haircut and iridescent bomber jacket, standing in a chrome observatory above a violet planet horizon, translucent panels reflecting coral, cyan, and electric blue light, polished boots, satin gloves, and carefully constructed geometric jewelry without branding, confident relaxed posture, luminous skin, precise fabric textures, controlled lens bloom, cinematic color separation, a subtle analog grain that softens the digital perfection, elegant negative space and rich architectural depth, image-only editorial artwork with no masthead, lettering, logo, signature, watermark, border, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2178024008 --sv 6 --sw 560 --stylize 720 --ar 4:5 --style raw --v 8.2"
+    },
+    {
+      "id": "g104",
+      "image": "https://img.sref-midjourney.com/a0529aaf-5dae-40b2-a391-07fa2a1f4f1f-2.webp",
+      "prompt": "An original retro-futurist fashion portrait of a woman with a short sculptural haircut and iridescent bomber jacket, standing in a chrome observatory above a violet planet horizon, translucent panels reflecting coral, cyan, and electric blue light, polished boots, satin gloves, and carefully constructed geometric jewelry without branding, confident relaxed posture, luminous skin, precise fabric textures, controlled lens bloom, cinematic color separation, a subtle analog grain that softens the digital perfection, elegant negative space and rich architectural depth, image-only editorial artwork with no masthead, lettering, logo, signature, watermark, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2178024008 --sv 6 --sw 560 --stylize 720 --ar 4:5 --style raw --v 8.2"
+    },
+    {
+      "id": "g105",
+      "image": "https://img.sref-midjourney.com/a0529aaf-5dae-40b2-a391-07fa2a1f4f1f-3.webp",
+      "prompt": "An original retro-futurist fashion portrait of a woman with a short sculptural haircut and iridescent bomber jacket, standing in a chrome observatory above a violet planet horizon, translucent panels reflecting coral, cyan, and electric blue light, polished boots, satin gloves, and carefully constructed geometric jewelry without branding, confident relaxed posture, luminous skin, precise fabric textures, controlled lens bloom, cinematic color separation, a subtle analog grain that softens the digital perfection, elegant negative space and rich architectural depth, image-only editorial artwork with no masthead, lettering, logo, signature, watermark, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2178024008 --sv 6 --sw 560 --stylize 720 --ar 4:5 --style raw --v 8.2"
+    },
+    {
+      "id": "g106",
+      "image": "https://img.sref-midjourney.com/sref--2129569171-2178024008-smwyl2.webp",
+      "prompt": "An original retro-futurist fashion portrait of a woman with a short sculptural haircut and iridescent bomber jacket, standing in a chrome observatory above a violet planet horizon, translucent panels reflecting coral, cyan, and electric blue light, polished boots, satin gloves, and carefully constructed geometric jewelry without branding, confident relaxed posture, luminous skin, precise fabric textures, controlled lens bloom, cinematic color separation, a subtle analog grain that softens the digital perfection, elegant negative space and rich architectural depth, image-only editorial artwork with no masthead, lettering, logo, signature, watermark, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2178024008 --sv 6 --sw 560 --stylize 720 --ar 4:5 --style raw --v 8.2"
+    },
+    {
+      "id": "g107",
+      "image": "https://img.sref-midjourney.com/sref--2063895279-smwyl0.webp",
+      "prompt": "A cheerful original anime adventure team crossing a sunlit meadow toward distant blue mountains, three distinct travelers with colorful capes, practical packs, expressive faces, and readable silhouettes, a small windmill village and flowering hedgerows behind them, paperlike clouds, warm golden light, dynamic but natural walking poses, clean energetic linework, bright turquoise, yellow, coral, and green palette, polished cel shading with subtle painted texture, layered foreground flowers and atmospheric distance, optimistic storybook mood, no recognizable franchise characters, image-only panorama with no text, logos, watermarks, signatures, borders, or graphic overlays. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2063895279 --sv 6 --sw 520 --stylize 760 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g108",
+      "image": "https://img.sref-midjourney.com/sref--2063895279-smwyl4.webp",
+      "prompt": "A cheerful original anime adventure team crossing a sunlit meadow toward distant blue mountains, three distinct travelers with colorful capes, practical packs, expressive faces, and readable silhouettes, a small windmill village and flowering hedgerows behind them, paperlike clouds, warm golden light, dynamic but natural walking poses, clean energetic linework, bright turquoise, yellow, coral, and green palette, polished cel shading with subtle painted texture, layered foreground flowers and atmospheric distance, optimistic storybook mood, no recognizable franchise characters, image-only panorama with no text, logos, watermarks, signatures, borders, or graphic overlays. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2063895279 --sv 6 --sw 520 --stylize 760 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g109",
+      "image": "https://img.sref-midjourney.com/sref--2063895279-smwyl9.webp",
+      "prompt": "A cheerful original anime adventure team crossing a sunlit meadow toward distant blue mountains, three distinct travelers with colorful capes, practical packs, expressive faces, and readable silhouettes, a small windmill village and flowering hedgerows behind them, paperlike clouds, warm golden light, dynamic but natural walking poses, clean energetic linework, bright turquoise, yellow, coral, and green palette, polished cel shading with subtle painted texture, layered foreground flowers and atmospheric distance, optimistic storybook mood, no recognizable franchise characters, image-only panorama with no text, logos, watermarks, signatures, borders, or graphic overlays. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2063895279 --sv 6 --sw 520 --stylize 760 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g110",
+      "image": "https://img.sref-midjourney.com/sref--2063895279-smwyld.webp",
+      "prompt": "A cheerful original anime adventure team crossing a sunlit meadow toward distant blue mountains, three distinct travelers with colorful capes, practical packs, expressive faces, and readable silhouettes, a small windmill village and flowering hedgerows behind them, paperlike clouds, warm golden light, dynamic but natural walking poses, clean energetic linework, bright turquoise, yellow, coral, and green palette, polished cel shading with subtle painted texture, layered foreground flowers and atmospheric distance, optimistic storybook mood, no recognizable franchise characters, image-only panorama with no text, logos, watermarks, signatures, borders, or graphic overlays. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2063895279 --sv 6 --sw 520 --stylize 760 --ar 16:9 --style raw --v 8.2"
+    },
+    {
+      "id": "g111",
+      "image": "https://img.sref-midjourney.com/204ec4b9-a1d8-4de6-a4f2-4620df81b6e4-0.webp",
+      "prompt": "Two original twin reapers standing side by side beneath a vast moonlit sky, one in deep indigo robes with silver embroidery, the other in wine-red layered cloth, elegant scythes resting at their sides, small luminous flowers growing through dark grass, stars arranged naturally across the background without constellations or symbols, expressive contrasting faces, precise hands, clean anime linework mixed with luminous painterly atmosphere, delicate mist, balanced symmetry, restrained gothic fantasy, rich midnight blue, crimson, lavender, and antique gold palette, image-only illustration with no lettering, logo, signature, watermark, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3685380152 --sv 6 --sw 560 --stylize 680 --ar 2:3 --style raw --v 8.1"
+    },
+    {
+      "id": "g112",
+      "image": "https://img.sref-midjourney.com/204ec4b9-a1d8-4de6-a4f2-4620df81b6e4-1.webp",
+      "prompt": "Two original twin reapers standing side by side beneath a vast moonlit sky, one in deep indigo robes with silver embroidery, the other in wine-red layered cloth, elegant scythes resting at their sides, small luminous flowers growing through dark grass, stars arranged naturally across the background without constellations or symbols, expressive contrasting faces, precise hands, clean anime linework mixed with luminous painterly atmosphere, delicate mist, balanced symmetry, restrained gothic fantasy, rich midnight blue, crimson, lavender, and antique gold palette, image-only illustration with no lettering, logo, signature, watermark, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3685380152 --sv 6 --sw 560 --stylize 680 --ar 2:3 --style raw --v 8.1"
+    },
+    {
+      "id": "g113",
+      "image": "https://img.sref-midjourney.com/204ec4b9-a1d8-4de6-a4f2-4620df81b6e4-2.webp",
+      "prompt": "Two original twin reapers standing side by side beneath a vast moonlit sky, one in deep indigo robes with silver embroidery, the other in wine-red layered cloth, elegant scythes resting at their sides, small luminous flowers growing through dark grass, stars arranged naturally across the background without constellations or symbols, expressive contrasting faces, precise hands, clean anime linework mixed with luminous painterly atmosphere, delicate mist, balanced symmetry, restrained gothic fantasy, rich midnight blue, crimson, lavender, and antique gold palette, image-only illustration with no lettering, logo, signature, watermark, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3685380152 --sv 6 --sw 560 --stylize 680 --ar 2:3 --style raw --v 8.1"
+    },
+    {
+      "id": "g114",
+      "image": "https://img.sref-midjourney.com/204ec4b9-a1d8-4de6-a4f2-4620df81b6e4-3.webp",
+      "prompt": "Two original twin reapers standing side by side beneath a vast moonlit sky, one in deep indigo robes with silver embroidery, the other in wine-red layered cloth, elegant scythes resting at their sides, small luminous flowers growing through dark grass, stars arranged naturally across the background without constellations or symbols, expressive contrasting faces, precise hands, clean anime linework mixed with luminous painterly atmosphere, delicate mist, balanced symmetry, restrained gothic fantasy, rich midnight blue, crimson, lavender, and antique gold palette, image-only illustration with no lettering, logo, signature, watermark, border, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3685380152 --sv 6 --sw 560 --stylize 680 --ar 2:3 --style raw --v 8.1"
+    },
+    {
+      "id": "g115",
+      "image": "https://img.sref-midjourney.com/836991bc-d74c-44ca-bef8-9af24b2007e0-0.webp",
+      "prompt": "An original winged anime guardian with black hair and glowing ruby eyes standing in a dark botanical conservatory, broad translucent fairy wings catching thin beams of red and blue light, deep velvet coat, delicate silver chain details, tropical leaves and rain-streaked glass behind the figure, soft mist around the feet, strong three-quarter portrait, refined facial features, detailed feather membrane texture, controlled gothic lighting, luminous crimson accents against blue-black shadows, quiet mysterious mood, image-only portrait with no text, logos, signatures, watermarks, borders, labels, or user interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1240837818 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.1"
+    },
+    {
+      "id": "g116",
+      "image": "https://img.sref-midjourney.com/836991bc-d74c-44ca-bef8-9af24b2007e0-1.webp",
+      "prompt": "An original winged anime guardian with black hair and glowing ruby eyes standing in a dark botanical conservatory, broad translucent fairy wings catching thin beams of red and blue light, deep velvet coat, delicate silver chain details, tropical leaves and rain-streaked glass behind the figure, soft mist around the feet, strong three-quarter portrait, refined facial features, detailed feather membrane texture, controlled gothic lighting, luminous crimson accents against blue-black shadows, quiet mysterious mood, image-only portrait with no text, logos, signatures, watermarks, borders, labels, or user interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1240837818 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.1"
+    },
+    {
+      "id": "g117",
+      "image": "https://img.sref-midjourney.com/836991bc-d74c-44ca-bef8-9af24b2007e0-2.webp",
+      "prompt": "An original winged anime guardian with black hair and glowing ruby eyes standing in a dark botanical conservatory, broad translucent fairy wings catching thin beams of red and blue light, deep velvet coat, delicate silver chain details, tropical leaves and rain-streaked glass behind the figure, soft mist around the feet, strong three-quarter portrait, refined facial features, detailed feather membrane texture, controlled gothic lighting, luminous crimson accents against blue-black shadows, quiet mysterious mood, image-only portrait with no text, logos, signatures, watermarks, borders, labels, or user interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1240837818 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.1"
+    },
+    {
+      "id": "g118",
+      "image": "https://img.sref-midjourney.com/836991bc-d74c-44ca-bef8-9af24b2007e0-3.webp",
+      "prompt": "An original winged anime guardian with black hair and glowing ruby eyes standing in a dark botanical conservatory, broad translucent fairy wings catching thin beams of red and blue light, deep velvet coat, delicate silver chain details, tropical leaves and rain-streaked glass behind the figure, soft mist around the feet, strong three-quarter portrait, refined facial features, detailed feather membrane texture, controlled gothic lighting, luminous crimson accents against blue-black shadows, quiet mysterious mood, image-only portrait with no text, logos, signatures, watermarks, borders, labels, or user interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1240837818 --sv 6 --sw 520 --stylize 700 --ar 3:4 --style raw --v 8.1"
+    },
+    {
+      "id": "g119",
+      "image": "https://img.sref-midjourney.com/eaeccf53-9fa8-4454-81f4-5883d045480b-0.webp",
+      "prompt": "Two original time-traveling anime reapers facing opposite directions on a suspended clockwork platform, elegant dark coats and flowing scarves, their scythes catching blue and scarlet rim light, enormous brass rings and broken architectural fragments floating in the background, a distant city folded into a violet temporal haze, clear visual hierarchy, grounded stance and readable silhouettes, crisp linework, layered cel shading, cinematic perspective, dramatic but non-graphic fantasy, controlled antique brass, indigo, crimson, and pale cyan palette, image-only panorama with no numbers, letters, logos, watermarks, signatures, borders, or graphic UI. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1352484900 --sv 6 --sw 620 --stylize 780 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g120",
+      "image": "https://img.sref-midjourney.com/eaeccf53-9fa8-4454-81f4-5883d045480b-1.webp",
+      "prompt": "Two original time-traveling anime reapers facing opposite directions on a suspended clockwork platform, elegant dark coats and flowing scarves, their scythes catching blue and scarlet rim light, enormous brass rings and broken architectural fragments floating in the background, a distant city folded into a violet temporal haze, clear visual hierarchy, grounded stance and readable silhouettes, crisp linework, layered cel shading, cinematic perspective, dramatic but non-graphic fantasy, controlled antique brass, indigo, crimson, and pale cyan palette, image-only panorama with no numbers, letters, logos, watermarks, signatures, borders, or graphic UI. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1352484900 --sv 6 --sw 620 --stylize 780 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g121",
+      "image": "https://img.sref-midjourney.com/eaeccf53-9fa8-4454-81f4-5883d045480b-2.webp",
+      "prompt": "Two original time-traveling anime reapers facing opposite directions on a suspended clockwork platform, elegant dark coats and flowing scarves, their scythes catching blue and scarlet rim light, enormous brass rings and broken architectural fragments floating in the background, a distant city folded into a violet temporal haze, clear visual hierarchy, grounded stance and readable silhouettes, crisp linework, layered cel shading, cinematic perspective, dramatic but non-graphic fantasy, controlled antique brass, indigo, crimson, and pale cyan palette, image-only panorama with no numbers, letters, logos, watermarks, signatures, borders, or graphic UI. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1352484900 --sv 6 --sw 620 --stylize 780 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g122",
+      "image": "https://img.sref-midjourney.com/eaeccf53-9fa8-4454-81f4-5883d045480b-3.webp",
+      "prompt": "Two original time-traveling anime reapers facing opposite directions on a suspended clockwork platform, elegant dark coats and flowing scarves, their scythes catching blue and scarlet rim light, enormous brass rings and broken architectural fragments floating in the background, a distant city folded into a violet temporal haze, clear visual hierarchy, grounded stance and readable silhouettes, crisp linework, layered cel shading, cinematic perspective, dramatic but non-graphic fantasy, controlled antique brass, indigo, crimson, and pale cyan palette, image-only panorama with no numbers, letters, logos, watermarks, signatures, borders, or graphic UI. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1352484900 --sv 6 --sw 620 --stylize 780 --ar 16:9 --style raw --niji 7"
+    },
+    {
+      "id": "g123",
+      "image": "https://img.sref-midjourney.com/db2e78f9-2c4d-47e8-8d43-ce6b72979c3c-0.webp",
+      "prompt": "An original cyber-vampire anime portrait with blue-to-pink gradient hair, one red eye and one amber eye, small polished fangs, a white sculptural collar, and a translucent raincoat, standing beneath neon signs that are intentionally abstract light shapes with no readable words, wet city reflections behind the figure, expressive mischievous smile, precise facial anatomy, sharp clean contours, luminous magenta and electric blue palette, reflective materials, soft mist, dynamic close framing, high-detail costume design, image-only portrait with no text, logos, signatures, watermarks, borders, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 4227122534 --sv 6 --sw 620 --stylize 820 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g124",
+      "image": "https://img.sref-midjourney.com/db2e78f9-2c4d-47e8-8d43-ce6b72979c3c-1.webp",
+      "prompt": "An original cyber-vampire anime portrait with blue-to-pink gradient hair, one red eye and one amber eye, small polished fangs, a white sculptural collar, and a translucent raincoat, standing beneath neon signs that are intentionally abstract light shapes with no readable words, wet city reflections behind the figure, expressive mischievous smile, precise facial anatomy, sharp clean contours, luminous magenta and electric blue palette, reflective materials, soft mist, dynamic close framing, high-detail costume design, image-only portrait with no text, logos, signatures, watermarks, borders, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 4227122534 --sv 6 --sw 620 --stylize 820 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g125",
+      "image": "https://img.sref-midjourney.com/db2e78f9-2c4d-47e8-8d43-ce6b72979c3c-2.webp",
+      "prompt": "An original cyber-vampire anime portrait with blue-to-pink gradient hair, one red eye and one amber eye, small polished fangs, a white sculptural collar, and a translucent raincoat, standing beneath neon signs that are intentionally abstract light shapes with no readable words, wet city reflections behind the figure, expressive mischievous smile, precise facial anatomy, sharp clean contours, luminous magenta and electric blue palette, reflective materials, soft mist, dynamic close framing, high-detail costume design, image-only portrait with no text, logos, signatures, watermarks, borders, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 4227122534 --sv 6 --sw 620 --stylize 820 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g126",
+      "image": "https://img.sref-midjourney.com/db2e78f9-2c4d-47e8-8d43-ce6b72979c3c-3.webp",
+      "prompt": "An original cyber-vampire anime portrait with blue-to-pink gradient hair, one red eye and one amber eye, small polished fangs, a white sculptural collar, and a translucent raincoat, standing beneath neon signs that are intentionally abstract light shapes with no readable words, wet city reflections behind the figure, expressive mischievous smile, precise facial anatomy, sharp clean contours, luminous magenta and electric blue palette, reflective materials, soft mist, dynamic close framing, high-detail costume design, image-only portrait with no text, logos, signatures, watermarks, borders, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 4227122534 --sv 6 --sw 620 --stylize 820 --ar 3:4 --style raw --niji 7"
+    },
+    {
+      "id": "g127",
+      "image": "https://img.sref-midjourney.com/ed59abde-d7ce-40d5-a5be-f41dd0d48c6b-0.webp",
+      "prompt": "A refined anime portrait of an original glassmaker in a pale studio, soft pink and cyan reflections passing through hand-blown glass vessels arranged around the subject, shoulder-length hair, linen apron, calm thoughtful expression, clean geometric backdrop, subtle luminous gradients, precise hands resting on a worktable, delicate highlights and transparent materials, controlled pastel palette, lightly textured digital illustration, balanced composition and generous negative space, no brand marks or written labels on the vessels, image-only artwork with no lettering, logo, signature, watermark, border, caption, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 33525 --sv 6 --sw 500 --stylize 560 --ar 4:5 --style raw --v 7"
+    },
+    {
+      "id": "g128",
+      "image": "https://img.sref-midjourney.com/ed59abde-d7ce-40d5-a5be-f41dd0d48c6b-1.webp",
+      "prompt": "A refined anime portrait of an original glassmaker in a pale studio, soft pink and cyan reflections passing through hand-blown glass vessels arranged around the subject, shoulder-length hair, linen apron, calm thoughtful expression, clean geometric backdrop, subtle luminous gradients, precise hands resting on a worktable, delicate highlights and transparent materials, controlled pastel palette, lightly textured digital illustration, balanced composition and generous negative space, no brand marks or written labels on the vessels, image-only artwork with no lettering, logo, signature, watermark, border, caption, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 33525 --sv 6 --sw 500 --stylize 560 --ar 4:5 --style raw --v 7"
+    },
+    {
+      "id": "g129",
+      "image": "https://img.sref-midjourney.com/ed59abde-d7ce-40d5-a5be-f41dd0d48c6b-2.webp",
+      "prompt": "A refined anime portrait of an original glassmaker in a pale studio, soft pink and cyan reflections passing through hand-blown glass vessels arranged around the subject, shoulder-length hair, linen apron, calm thoughtful expression, clean geometric backdrop, subtle luminous gradients, precise hands resting on a worktable, delicate highlights and transparent materials, controlled pastel palette, lightly textured digital illustration, balanced composition and generous negative space, no brand marks or written labels on the vessels, image-only artwork with no lettering, logo, signature, watermark, border, caption, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 33525 --sv 6 --sw 500 --stylize 560 --ar 4:5 --style raw --v 7"
+    },
+    {
+      "id": "g130",
+      "image": "https://img.sref-midjourney.com/ed59abde-d7ce-40d5-a5be-f41dd0d48c6b-3.webp",
+      "prompt": "A refined anime portrait of an original glassmaker in a pale studio, soft pink and cyan reflections passing through hand-blown glass vessels arranged around the subject, shoulder-length hair, linen apron, calm thoughtful expression, clean geometric backdrop, subtle luminous gradients, precise hands resting on a worktable, delicate highlights and transparent materials, controlled pastel palette, lightly textured digital illustration, balanced composition and generous negative space, no brand marks or written labels on the vessels, image-only artwork with no lettering, logo, signature, watermark, border, caption, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 33525 --sv 6 --sw 500 --stylize 560 --ar 4:5 --style raw --v 7"
+    },
+    {
+      "id": "g131",
+      "image": "https://img.sref-midjourney.com/sref--804562139-smwykt.webp",
+      "prompt": "A nostalgic retro-anime city at dusk seen from the elevated platform of a quiet train station, young original traveler holding a folded umbrella, glowing windows, bicycle silhouettes, overhead wires, distant apartment blocks, warm peach sunlight fading into cobalt blue, subtle analog screen-grab texture, expressive but restrained character pose, painterly clouds, clean composition with strong leading lines, soft atmospheric perspective, carefully balanced flat color and film grain, no recognizable signage or readable text, image-only landscape with no logo, signature, watermark, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 804562139 --sv 6 --sw 520 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g132",
+      "image": "https://img.sref-midjourney.com/sref--804562139-smwykx.webp",
+      "prompt": "A nostalgic retro-anime city at dusk seen from the elevated platform of a quiet train station, young original traveler holding a folded umbrella, glowing windows, bicycle silhouettes, overhead wires, distant apartment blocks, warm peach sunlight fading into cobalt blue, subtle analog screen-grab texture, expressive but restrained character pose, painterly clouds, clean composition with strong leading lines, soft atmospheric perspective, carefully balanced flat color and film grain, no recognizable signage or readable text, image-only landscape with no logo, signature, watermark, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 804562139 --sv 6 --sw 520 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g133",
+      "image": "https://img.sref-midjourney.com/sref--804562139-smwyl0.webp",
+      "prompt": "A nostalgic retro-anime city at dusk seen from the elevated platform of a quiet train station, young original traveler holding a folded umbrella, glowing windows, bicycle silhouettes, overhead wires, distant apartment blocks, warm peach sunlight fading into cobalt blue, subtle analog screen-grab texture, expressive but restrained character pose, painterly clouds, clean composition with strong leading lines, soft atmospheric perspective, carefully balanced flat color and film grain, no recognizable signage or readable text, image-only landscape with no logo, signature, watermark, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 804562139 --sv 6 --sw 520 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g134",
+      "image": "https://img.sref-midjourney.com/sref--804562139-smwyl4.webp",
+      "prompt": "A nostalgic retro-anime city at dusk seen from the elevated platform of a quiet train station, young original traveler holding a folded umbrella, glowing windows, bicycle silhouettes, overhead wires, distant apartment blocks, warm peach sunlight fading into cobalt blue, subtle analog screen-grab texture, expressive but restrained character pose, painterly clouds, clean composition with strong leading lines, soft atmospheric perspective, carefully balanced flat color and film grain, no recognizable signage or readable text, image-only landscape with no logo, signature, watermark, border, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 804562139 --sv 6 --sw 520 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g135",
+      "image": "https://img.sref-midjourney.com/9f504ca7-9eec-498f-ac60-2a5d7661d8c8-0.webp",
+      "prompt": "An original elegant fairy-winged anime rogue with black hair, ruby eyes, and a knowing half-smile, standing on a dark balcony above a crimson-lit garden, translucent wings edged with pale silver, fitted black coat, delicate gloves, moonlit mist between tall cypress trees, controlled red and ivory accents against a charcoal background, clean confident linework, expressive face, subtle cel shading, refined gothic fantasy mood, graceful three-quarter composition, image-only portrait with no visible text, emblem, logo, signature, watermark, border, or graphic overlay. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3011393779 --sv 6 --sw 590 --stylize 760 --ar 2:3 --style raw --niji 7"
+    },
+    {
+      "id": "g136",
+      "image": "https://img.sref-midjourney.com/9f504ca7-9eec-498f-ac60-2a5d7661d8c8-1.webp",
+      "prompt": "An original elegant fairy-winged anime rogue with black hair, ruby eyes, and a knowing half-smile, standing on a dark balcony above a crimson-lit garden, translucent wings edged with pale silver, fitted black coat, delicate gloves, moonlit mist between tall cypress trees, controlled red and ivory accents against a charcoal background, clean confident linework, expressive face, subtle cel shading, refined gothic fantasy mood, graceful three-quarter composition, image-only portrait with no visible text, emblem, logo, signature, watermark, border, or graphic overlay. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3011393779 --sv 6 --sw 590 --stylize 760 --ar 2:3 --style raw --niji 7"
+    },
+    {
+      "id": "g137",
+      "image": "https://img.sref-midjourney.com/9f504ca7-9eec-498f-ac60-2a5d7661d8c8-2.webp",
+      "prompt": "An original elegant fairy-winged anime rogue with black hair, ruby eyes, and a knowing half-smile, standing on a dark balcony above a crimson-lit garden, translucent wings edged with pale silver, fitted black coat, delicate gloves, moonlit mist between tall cypress trees, controlled red and ivory accents against a charcoal background, clean confident linework, expressive face, subtle cel shading, refined gothic fantasy mood, graceful three-quarter composition, image-only portrait with no visible text, emblem, logo, signature, watermark, border, or graphic overlay. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3011393779 --sv 6 --sw 590 --stylize 760 --ar 2:3 --style raw --niji 7"
+    },
+    {
+      "id": "g138",
+      "image": "https://img.sref-midjourney.com/9f504ca7-9eec-498f-ac60-2a5d7661d8c8-3.webp",
+      "prompt": "An original elegant fairy-winged anime rogue with black hair, ruby eyes, and a knowing half-smile, standing on a dark balcony above a crimson-lit garden, translucent wings edged with pale silver, fitted black coat, delicate gloves, moonlit mist between tall cypress trees, controlled red and ivory accents against a charcoal background, clean confident linework, expressive face, subtle cel shading, refined gothic fantasy mood, graceful three-quarter composition, image-only portrait with no visible text, emblem, logo, signature, watermark, border, or graphic overlay. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3011393779 --sv 6 --sw 590 --stylize 760 --ar 2:3 --style raw --niji 7"
+    },
+    {
+      "id": "g139",
+      "image": "https://img.sref-midjourney.com/c2a9d11d-683c-41c9-917d-cf4ffec522a6-0.webp",
+      "prompt": "An original cheerful anime girl in a crimson jacket standing beneath a canopy of yellow lantern-shaped flowers, short dark hair, bright attentive eyes, small satchel, and a playful windblown ribbon, soft pink sky and pale city rooftops behind her, bold clean linework, warm expressive face, controlled cel shading, vivid red, coral, yellow, and deep navy palette, carefully designed fabric folds and hands, gentle youthful energy, polished illustration with a subtle modern poster sensibility but no poster text, image-only frame with no lettering, logo, signature, watermark, border, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2588379497 --sv 6 --sw 480 --stylize 640 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g140",
+      "image": "https://img.sref-midjourney.com/c2a9d11d-683c-41c9-917d-cf4ffec522a6-1.webp",
+      "prompt": "An original cheerful anime girl in a crimson jacket standing beneath a canopy of yellow lantern-shaped flowers, short dark hair, bright attentive eyes, small satchel, and a playful windblown ribbon, soft pink sky and pale city rooftops behind her, bold clean linework, warm expressive face, controlled cel shading, vivid red, coral, yellow, and deep navy palette, carefully designed fabric folds and hands, gentle youthful energy, polished illustration with a subtle modern poster sensibility but no poster text, image-only frame with no lettering, logo, signature, watermark, border, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2588379497 --sv 6 --sw 480 --stylize 640 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g141",
+      "image": "https://img.sref-midjourney.com/c2a9d11d-683c-41c9-917d-cf4ffec522a6-2.webp",
+      "prompt": "An original cheerful anime girl in a crimson jacket standing beneath a canopy of yellow lantern-shaped flowers, short dark hair, bright attentive eyes, small satchel, and a playful windblown ribbon, soft pink sky and pale city rooftops behind her, bold clean linework, warm expressive face, controlled cel shading, vivid red, coral, yellow, and deep navy palette, carefully designed fabric folds and hands, gentle youthful energy, polished illustration with a subtle modern poster sensibility but no poster text, image-only frame with no lettering, logo, signature, watermark, border, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2588379497 --sv 6 --sw 480 --stylize 640 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g142",
+      "image": "https://img.sref-midjourney.com/c2a9d11d-683c-41c9-917d-cf4ffec522a6-3.webp",
+      "prompt": "An original cheerful anime girl in a crimson jacket standing beneath a canopy of yellow lantern-shaped flowers, short dark hair, bright attentive eyes, small satchel, and a playful windblown ribbon, soft pink sky and pale city rooftops behind her, bold clean linework, warm expressive face, controlled cel shading, vivid red, coral, yellow, and deep navy palette, carefully designed fabric folds and hands, gentle youthful energy, polished illustration with a subtle modern poster sensibility but no poster text, image-only frame with no lettering, logo, signature, watermark, border, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 2588379497 --sv 6 --sw 480 --stylize 640 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g143",
+      "image": "https://img.sref-midjourney.com/sref--6509-sj5h46.webp",
+      "prompt": "A cozy original anime watercolor scene of a young botanist resting beside a sunlit studio window, warm knitted sweater, loose hair, open sketchbook filled only with abstract color swatches, ceramic mug, potted herbs, and a small sleeping cat, layered washes of cream, sage, dusty rose, and honey yellow, visible paper texture, soft natural light, delicate expressive face, relaxed hands, gentle home atmosphere, painterly edges and refined environmental detail, image-only illustration with no readable writing, logo, signature, watermark, border, label, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 6509 --sv 6 --sw 520 --stylize 650 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g144",
+      "image": "https://img.sref-midjourney.com/sref--6509-sj5h4b.webp",
+      "prompt": "A cozy original anime watercolor scene of a young botanist resting beside a sunlit studio window, warm knitted sweater, loose hair, open sketchbook filled only with abstract color swatches, ceramic mug, potted herbs, and a small sleeping cat, layered washes of cream, sage, dusty rose, and honey yellow, visible paper texture, soft natural light, delicate expressive face, relaxed hands, gentle home atmosphere, painterly edges and refined environmental detail, image-only illustration with no readable writing, logo, signature, watermark, border, label, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 6509 --sv 6 --sw 520 --stylize 650 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g145",
+      "image": "https://img.sref-midjourney.com/sref--6509-sj5h4d.webp",
+      "prompt": "A cozy original anime watercolor scene of a young botanist resting beside a sunlit studio window, warm knitted sweater, loose hair, open sketchbook filled only with abstract color swatches, ceramic mug, potted herbs, and a small sleeping cat, layered washes of cream, sage, dusty rose, and honey yellow, visible paper texture, soft natural light, delicate expressive face, relaxed hands, gentle home atmosphere, painterly edges and refined environmental detail, image-only illustration with no readable writing, logo, signature, watermark, border, label, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 6509 --sv 6 --sw 520 --stylize 650 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g146",
+      "image": "https://img.sref-midjourney.com/sref--6509-sj5h4f.webp",
+      "prompt": "A cozy original anime watercolor scene of a young botanist resting beside a sunlit studio window, warm knitted sweater, loose hair, open sketchbook filled only with abstract color swatches, ceramic mug, potted herbs, and a small sleeping cat, layered washes of cream, sage, dusty rose, and honey yellow, visible paper texture, soft natural light, delicate expressive face, relaxed hands, gentle home atmosphere, painterly edges and refined environmental detail, image-only illustration with no readable writing, logo, signature, watermark, border, label, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 6509 --sv 6 --sw 520 --stylize 650 --ar 4:5 --style raw --v 8.1"
+    },
+    {
+      "id": "g147",
+      "image": "https://img.sref-midjourney.com/sref--515816366-sokym1.webp",
+      "prompt": "A nostalgic retro-science-fiction encounter in a quiet desert observatory, an original young engineer facing a small weathered service robot beside a red metallic antenna, purple twilight sky, distant mesas, scattered equipment, muted crimson and graphite accents, expressive body language, believable mechanical joints, cinematic wide composition, subtle analog film texture, atmospheric dust catching the last light, elegant balance of human scale and machine scale, richly detailed but uncluttered environment, image-only landscape with no text, logos, watermarks, signatures, borders, panels, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 515816366 --sv 6 --sw 540 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g148",
+      "image": "https://img.sref-midjourney.com/sref--515816366-sokymc.webp",
+      "prompt": "A nostalgic retro-science-fiction encounter in a quiet desert observatory, an original young engineer facing a small weathered service robot beside a red metallic antenna, purple twilight sky, distant mesas, scattered equipment, muted crimson and graphite accents, expressive body language, believable mechanical joints, cinematic wide composition, subtle analog film texture, atmospheric dust catching the last light, elegant balance of human scale and machine scale, richly detailed but uncluttered environment, image-only landscape with no text, logos, watermarks, signatures, borders, panels, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 515816366 --sv 6 --sw 540 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g149",
+      "image": "https://img.sref-midjourney.com/sref--515816366-sokymw.webp",
+      "prompt": "A nostalgic retro-science-fiction encounter in a quiet desert observatory, an original young engineer facing a small weathered service robot beside a red metallic antenna, purple twilight sky, distant mesas, scattered equipment, muted crimson and graphite accents, expressive body language, believable mechanical joints, cinematic wide composition, subtle analog film texture, atmospheric dust catching the last light, elegant balance of human scale and machine scale, richly detailed but uncluttered environment, image-only landscape with no text, logos, watermarks, signatures, borders, panels, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 515816366 --sv 6 --sw 540 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g150",
+      "image": "https://img.sref-midjourney.com/sref--515816366-sokyn6.webp",
+      "prompt": "A nostalgic retro-science-fiction encounter in a quiet desert observatory, an original young engineer facing a small weathered service robot beside a red metallic antenna, purple twilight sky, distant mesas, scattered equipment, muted crimson and graphite accents, expressive body language, believable mechanical joints, cinematic wide composition, subtle analog film texture, atmospheric dust catching the last light, elegant balance of human scale and machine scale, richly detailed but uncluttered environment, image-only landscape with no text, logos, watermarks, signatures, borders, panels, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 515816366 --sv 6 --sw 540 --stylize 620 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g151",
+      "image": "https://img.sref-midjourney.com/sref--1687838307-sokylt.webp",
+      "prompt": "A colorful chibi fantasy hero with oversized expressive eyes, a tiny rounded cape, polished boots, and a small glowing crystal held in both hands, standing on a simple cloud-shaped pedestal, saturated coral, turquoise, yellow, lavender, and cream palette, clean sticker-like silhouette, soft edge lighting, subtle paper grain, cheerful face, carefully separated foreground and background shapes, charming proportions, energetic but readable composition, no franchise references, no printed symbols, image-only square artwork with no text, logo, signature, watermark, border, badge, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1687838307 --sv 6 --sw 520 --stylize 720 --ar 1:1 --style raw --v 7"
+    },
+    {
+      "id": "g152",
+      "image": "https://img.sref-midjourney.com/sref--1687838307-sokym2.webp",
+      "prompt": "A colorful chibi fantasy hero with oversized expressive eyes, a tiny rounded cape, polished boots, and a small glowing crystal held in both hands, standing on a simple cloud-shaped pedestal, saturated coral, turquoise, yellow, lavender, and cream palette, clean sticker-like silhouette, soft edge lighting, subtle paper grain, cheerful face, carefully separated foreground and background shapes, charming proportions, energetic but readable composition, no franchise references, no printed symbols, image-only square artwork with no text, logo, signature, watermark, border, badge, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1687838307 --sv 6 --sw 520 --stylize 720 --ar 1:1 --style raw --v 7"
+    },
+    {
+      "id": "g153",
+      "image": "https://img.sref-midjourney.com/sref--1687838307-sokymf.webp",
+      "prompt": "A colorful chibi fantasy hero with oversized expressive eyes, a tiny rounded cape, polished boots, and a small glowing crystal held in both hands, standing on a simple cloud-shaped pedestal, saturated coral, turquoise, yellow, lavender, and cream palette, clean sticker-like silhouette, soft edge lighting, subtle paper grain, cheerful face, carefully separated foreground and background shapes, charming proportions, energetic but readable composition, no franchise references, no printed symbols, image-only square artwork with no text, logo, signature, watermark, border, badge, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1687838307 --sv 6 --sw 520 --stylize 720 --ar 1:1 --style raw --v 7"
+    },
+    {
+      "id": "g154",
+      "image": "https://img.sref-midjourney.com/sref--1687838307-sokyn4.webp",
+      "prompt": "A colorful chibi fantasy hero with oversized expressive eyes, a tiny rounded cape, polished boots, and a small glowing crystal held in both hands, standing on a simple cloud-shaped pedestal, saturated coral, turquoise, yellow, lavender, and cream palette, clean sticker-like silhouette, soft edge lighting, subtle paper grain, cheerful face, carefully separated foreground and background shapes, charming proportions, energetic but readable composition, no franchise references, no printed symbols, image-only square artwork with no text, logo, signature, watermark, border, badge, or interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 1687838307 --sv 6 --sw 520 --stylize 720 --ar 1:1 --style raw --v 7"
+    },
+    {
+      "id": "g155",
+      "image": "https://img.sref-midjourney.com/sref--428589071-sqjeqj.webp",
+      "prompt": "An original steampunk anime traveler aboard a small airship passing through luminous cloud canyons, brass mechanisms, warm leather seats, a compass-like instrument with no markings, flowing scarf, distant celestial islands, soft amber cabin light contrasting with cool blue sky, expressive adventurous posture, detailed mechanical construction, elegant cel shading blended with atmospheric watercolor, cinematic wide angle, layered cloud depth, warm and whimsical mood, image-only fantasy panorama with no readable numbers, words, logos, signatures, watermarks, borders, or user interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 428589071 --sv 6 --sw 540 --stylize 700 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g156",
+      "image": "https://img.sref-midjourney.com/sref--428589071-sqjeqm.webp",
+      "prompt": "An original steampunk anime traveler aboard a small airship passing through luminous cloud canyons, brass mechanisms, warm leather seats, a compass-like instrument with no markings, flowing scarf, distant celestial islands, soft amber cabin light contrasting with cool blue sky, expressive adventurous posture, detailed mechanical construction, elegant cel shading blended with atmospheric watercolor, cinematic wide angle, layered cloud depth, warm and whimsical mood, image-only fantasy panorama with no readable numbers, words, logos, signatures, watermarks, borders, or user interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 428589071 --sv 6 --sw 540 --stylize 700 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g157",
+      "image": "https://img.sref-midjourney.com/sref--428589071-sqjeqo.webp",
+      "prompt": "An original steampunk anime traveler aboard a small airship passing through luminous cloud canyons, brass mechanisms, warm leather seats, a compass-like instrument with no markings, flowing scarf, distant celestial islands, soft amber cabin light contrasting with cool blue sky, expressive adventurous posture, detailed mechanical construction, elegant cel shading blended with atmospheric watercolor, cinematic wide angle, layered cloud depth, warm and whimsical mood, image-only fantasy panorama with no readable numbers, words, logos, signatures, watermarks, borders, or user interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 428589071 --sv 6 --sw 540 --stylize 700 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g158",
+      "image": "https://img.sref-midjourney.com/sref--428589071-sqjeqq.webp",
+      "prompt": "An original steampunk anime traveler aboard a small airship passing through luminous cloud canyons, brass mechanisms, warm leather seats, a compass-like instrument with no markings, flowing scarf, distant celestial islands, soft amber cabin light contrasting with cool blue sky, expressive adventurous posture, detailed mechanical construction, elegant cel shading blended with atmospheric watercolor, cinematic wide angle, layered cloud depth, warm and whimsical mood, image-only fantasy panorama with no readable numbers, words, logos, signatures, watermarks, borders, or user interface. Variation four introduces a gentle diagonal gesture, subtle atmospheric motion, and a stronger cinematic light transition while preserving the same visual world. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 428589071 --sv 6 --sw 540 --stylize 700 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g159",
+      "image": "https://img.sref-midjourney.com/4fcc98e3-4a5a-4fb8-a110-cda53182bc70-0.webp",
+      "prompt": "An original anime girl in a geometric black, white, cobalt, and crimson outfit standing in a quiet modern gallery, angular wall planes and soft pink light forming a graphic background, short hair, calm direct gaze, carefully designed folds, precise hands, restrained expression, bold flat shapes balanced with subtle painterly texture, minimalist editorial composition, clear silhouette and negative space, controlled high-contrast palette, image-only illustration with no poster copy, text, logo, signature, watermark, border, caption, or interface. Variation one uses a calm three-quarter view with a clear foreground, middle ground, and distant background. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3723651973 --sv 6 --sw 500 --stylize 580 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g160",
+      "image": "https://img.sref-midjourney.com/4fcc98e3-4a5a-4fb8-a110-cda53182bc70-1.webp",
+      "prompt": "An original anime girl in a geometric black, white, cobalt, and crimson outfit standing in a quiet modern gallery, angular wall planes and soft pink light forming a graphic background, short hair, calm direct gaze, carefully designed folds, precise hands, restrained expression, bold flat shapes balanced with subtle painterly texture, minimalist editorial composition, clear silhouette and negative space, controlled high-contrast palette, image-only illustration with no poster copy, text, logo, signature, watermark, border, caption, or interface. Variation two widens the composition and places the subject slightly off center, leaving elegant breathing room around the main silhouette. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3723651973 --sv 6 --sw 500 --stylize 580 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g161",
+      "image": "https://img.sref-midjourney.com/4fcc98e3-4a5a-4fb8-a110-cda53182bc70-2.webp",
+      "prompt": "An original anime girl in a geometric black, white, cobalt, and crimson outfit standing in a quiet modern gallery, angular wall planes and soft pink light forming a graphic background, short hair, calm direct gaze, carefully designed folds, precise hands, restrained expression, bold flat shapes balanced with subtle painterly texture, minimalist editorial composition, clear silhouette and negative space, controlled high-contrast palette, image-only illustration with no poster copy, text, logo, signature, watermark, border, caption, or interface. Variation three moves closer to the face and hands, emphasizing material texture, expression, and the small environmental details around the subject. Keep the final frame strictly image-only: no readable text, logo, signature, author handle, watermark, border, UI, or caption.",
+      "styleCode": "--sref 3723651973 --sv 6 --sw 500 --stylize 580 --ar 3:4 --style raw --v 7"
     }
   ]
 }
