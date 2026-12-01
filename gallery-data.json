@@ -245,6 +245,126 @@
       "image": "media/gallery/g41.webp",
       "prompt": "A charming illustrated scene of a turtle perched on a smooth river rock, gazing curiously at a frog resting on a lily pad nearby. Compose the subjects in a peaceful freshwater setting with gentle ripples, soft reflections, and delicate aquatic plants; use warm natural light, rich yet soothing colors, expressive details, and a whimsical storybook style.",
       "styleCode": "--sref 2344463657 2458935905"
+    },
+    {
+      "id": "g42",
+      "image": "https://img.sref-midjourney.com/sref--4154972393-sivzm8.webp",
+      "prompt": "Cinematic fine-art film photograph of a solitary werewolf rebel standing on a rain-slick rooftop above a midnight city, lean athletic silhouette, weathered black leather coat, subtle fur along the jaw and hands, amber eyes catching a narrow beam of moonlight, torn neon reflections in puddles, distant radio towers disappearing into low fog, wind lifting loose fabric, restrained charcoal and crimson palette, tactile Kodak Ektar 100 grain, authentic lens falloff, soft halation around practical lights, dramatic three-quarter composition, believable anatomy and material texture, quiet tension, atmospheric depth, image-only composition with no visible writing or graphic marks.",
+      "styleCode": "--sref 4154972393 --sw 130 --stylize 150 --chaos 10 --ar 2:3 --style raw --v 6.1"
+    },
+    {
+      "id": "g43",
+      "image": "https://img.sref-midjourney.com/sref--4257243991-sivzlx.webp",
+      "prompt": "Macro editorial photograph of a miniature reptilian titan inside a clear glass jar on a weathered wooden workbench, tiny claws pressed against the glass, mist gathering around its feet, a hand-built diorama of moss, pebbles, miniature industrial ruins, and a distant paper-thin mountain silhouette, overcast window light, muted slate, rust, and faded scarlet colors, nostalgic practical-model texture, shallow depth of field, realistic condensation and reflections, carefully centered composition, cinematic scale contrast, tactile surfaces, gentle whimsical melancholy, no people, no lettering, no labels, no symbols, image-only scene.",
+      "styleCode": "--sref 4257243991 --p --q 2 --v 6.1 --ar 3:4"
+    },
+    {
+      "id": "g44",
+      "image": "https://img.sref-midjourney.com/sref--3661767326-su0735.webp",
+      "prompt": "Wide cinematic hand-painted fantasy animation scene of an original forest guardian walking beside a small river at dawn, towering ancient trees forming a natural cathedral, a moss-covered stone bridge, a curious blue-green dragon resting among ferns, drifting pollen and soft firefly lights, layered emerald foliage, pale mist between the trunks, warm peach light breaking through the canopy, expressive yet natural character poses, richly painted backgrounds, gentle brush texture, tranquil storytelling atmosphere, strong foreground, middle-ground, and distant depth, an original world with no recognizable characters, no text, no logo, no watermark.",
+      "styleCode": "--sref 3661767326 --sv 4 --ar 16:9 --stylize 800 --sw 650 --v 6.1"
+    },
+    {
+      "id": "g45",
+      "image": "https://img.sref-midjourney.com/sref--20240808-4270736322-sivzlo.webp",
+      "prompt": "Fine-art photographic portrait of an original woman-tiger hybrid standing in a dark ceremonial garden, human poise combined with elegant feline features, layered black, midnight-blue, and antique-gold costume, sculptural shoulders, luminous amber eyes, faint rain on the skin, deep blue shadows, a single warm rim light tracing the profile, moody tenebrism, controlled studio-quality composition, subtle film grain, intricate hair and textile detail, quiet supernatural dignity, a dark botanical background fading into atmosphere, realistic skin and fur transitions, no violence, no writing, no logo, no watermark, image-only portrait.",
+      "styleCode": "--sref 20240808 --sref 4270736322 --personalize j7a7j9c --sw 600 --stylize 800 --ar 3:4 --v 6.1"
+    },
+    {
+      "id": "g46",
+      "image": "https://img.sref-midjourney.com/sref--1892180685-sk7uze.webp",
+      "prompt": "Surreal retro-futuristic glamour portrait of an elegant space-age performer in a sculptural satin suit, standing inside an art-deco observatory above a pastel planet horizon, pearlescent lavender and dusty rose highlights, soft cyan edge light, polished chrome curves, translucent fabric, restrained vintage makeup, dreamy cinematic haze, a subtle cosmic backdrop with distant rings and stars, graceful posture and expressive eyes, soft-focus 35mm texture, fine grain, gentle bloom, sophisticated color separation, carefully balanced negative space, luxurious but understated mood, original fashion concept, no brand marks, no words, no typography, no watermark.",
+      "styleCode": "--sref 1892180685 --sv 4 --sw 650 --stylize 750 --ar 4:5 --v 7"
+    },
+    {
+      "id": "g47",
+      "image": "https://img.sref-midjourney.com/sref--4114158294-si2nu6.webp",
+      "prompt": "Wide dynamic cinematic battle scene in a snow-covered Nordic fjord, a group of original Norse warriors in layered winter armor charging across windblown ice, fur cloaks snapping behind them, carved shields and weathered metal catching violet storm light, distant black mountains, low clouds, blowing snow, a frozen river reflecting flashes of pale lavender, strong leading lines toward the central commander, grounded anatomy and readable motion, dramatic but non-graphic action, rich atmospheric perspective, bold modern color accents within a cold natural palette, no flags, no writing, no emblems, no logo, image-only composition.",
+      "styleCode": "--sref 4114158294 --niji 6 --sw 200 --stylize 700 --chaos 12 --ar 16:9"
+    },
+    {
+      "id": "g48",
+      "image": "https://img.sref-midjourney.com/sref--28082024-sj5fmy.webp",
+      "prompt": "Epic Chinese wuxia scene of a bandit princess riding a dark horse across a vast desert at sunrise, flowing white silk robes and layered crimson ribbons streaming in the wind, a curved saber resting at her side, distant sandstone cliffs and pale dunes fading into atmospheric haze, delicate embroidered details, graceful posture, cinematic low-angle composition, warm gold light meeting cool blue shadows, subtle dust suspended in the air, lyrical movement, elegant martial-arts energy, richly textured fabric, natural skin and horse anatomy, original character design, no title, no calligraphy, no logo, no watermark, image-only landscape.",
+      "styleCode": "--sref 28082024 --sv 4 --sw 650 --stylize 750 --ar 16:9 --chaos 10 --v 6.1"
+    },
+    {
+      "id": "g49",
+      "image": "https://img.sref-midjourney.com/sref--3729217877-sk7uzc.webp",
+      "prompt": "Nostalgic traditional Chinese riverside town at blue hour, a narrow stone lane leading toward a calm canal, old timber façades and tiled roofs softened by light rain, warm red lanterns glowing beneath deep eaves, a small wooden boat drifting through mist, reflections broken by gentle ripples, one distant traveler in a muted indigo cloak, cinematic contrast between warm lantern light and cool evening shadows, authentic architectural details, restrained color palette, quiet emotional atmosphere, painterly photographic finish, layered depth, no storefront lettering, no signs, no logo, no watermark, no graphic overlay.",
+      "styleCode": "--sref 3729217877 --sv 4 --sw 700 --stylize 650 --ar 16:9 --v 7"
+    },
+    {
+      "id": "g50",
+      "image": "https://img.sref-midjourney.com/77abc60f-33b8-4a2a-b0f7-fa5b3956ffdd.webp",
+      "prompt": "Surreal pointillist line-art landscape of a deep forest valley opening toward a distant volcanic cone, an enormous ivory moon hanging low behind the peak, layered fir trees and winding river rendered with delicate rhythmic marks, a small lantern-lit observatory on a ridge for scale, vivid violet, burnt orange, midnight blue, and moss-green palette, geometric clouds, controlled psychedelic atmosphere, intricate stippled texture, elegant negative space, calm rather than chaotic mood, strong horizon and readable silhouettes, no words, no labels, no typography, no watermark, no border, image-only panoramic artwork.",
+      "styleCode": "--sref 1914073603 --sref 1493958816 --sref 2845567091 --personalize c6so3sz --sw 500 --stylize 500 --ar 16:9 --v 6.1"
+    },
+    {
+      "id": "g51",
+      "image": "https://img.sref-midjourney.com/sref--24437435-sokyn4.webp",
+      "prompt": "Full-body dark fantasy warrior standing on the steps of a ruined mountain monastery at night, layered charcoal armor with restrained gothic ornament, a heavy weathered cloak, a narrow sword held downward, pale moonlight cutting through drifting smoke, distant cliffs and broken statues receding into darkness, dramatic cinematic lighting, sharp metal edges against soft mist, richly modeled leather and stone, solemn expression, grounded anatomy, epic but intimate scale, subtle teal and ember palette, atmospheric depth, a sense of ancient duty rather than violence, original character, no symbols, no text, no emblem, no logo, no watermark.",
+      "styleCode": "--sref 24437435 --sv 4 --sw 500 --stylize 1000 --s 1000 --niji 6 --ar 2:3 --v 6.1"
+    },
+    {
+      "id": "g52",
+      "image": "https://img.sref-midjourney.com/sref--2365959572-sivzmw.webp",
+      "prompt": "Atmospheric fantasy character illustration of a weathered bearded cartographer standing in a wind-carved highland pass, layered wool cloak, leather map case, brass compass, rough travel boots, expressive tired eyes, a small raven perched on a gloved hand, distant green valleys and storm-lit peaks behind him, bold yet controlled colors, dramatic side lighting, painterly digital brushwork, high-contrast silhouette, carefully designed costume materials, subtle scratches and age, believable hands and face, narrative sense of a long journey, original character design, no captions, no logo, no watermark, clean image-only illustration.",
+      "styleCode": "--sref 2365959572 --sv 4 --sw 600 --stylize 700 --ar 3:4 --v 6.1"
+    },
+    {
+      "id": "g53",
+      "image": "https://img.sref-midjourney.com/sref--1234562331-sivzn0.webp",
+      "prompt": "Whimsical blue-toned 3D character design of a small forest fox inventor wearing a rounded blue jacket, tiny brass goggles, a soft satchel, and oversized boots, standing on a simple sculpted patch of moss with a glowing seed-lamp, soft studio lighting, pastel blue and cream palette, smooth yet tactile materials, expressive eyes, charming proportions, subtle ambient occlusion, gentle rim light, clean silhouette, playful fantasy storytelling, high-quality stylized rendering, uncluttered background with a few rounded stones and leaves, no text, no interface, no lettering, no logo, no watermark, square image-only composition.",
+      "styleCode": "--sref 1234562331 --sv 4 --sw 650 --stylize 600 --ar 1:1 --v 6.1"
+    },
+    {
+      "id": "g54",
+      "image": "https://img.sref-midjourney.com/sref--3477659235-sl75tl.webp",
+      "prompt": "Earthy watercolor and acrylic character portrait of an original traveling herbalist from a mountain village, three-quarter view, layered linen clothing, woven shoulder bag, dried leaves tucked into a braided hairstyle, calm attentive expression, warm ochre, moss, umber, and faded blue palette, visible paper grain, translucent washes over confident brush marks, slightly imperfect mixed-media edges, small painted botanical studies around the figure without any labels, soft natural light, believable fabric texture, quiet folk-story atmosphere, carefully composed vertical artwork, no writing, no logo, no signature, no watermark, clean image-only illustration.",
+      "styleCode": "--sref 3477659235 --sv 4 --sw 100 --stylize 300 --ar 2:3 --v 7"
+    },
+    {
+      "id": "g55",
+      "image": "https://img.sref-midjourney.com/sref--1398842063-smwyl0.webp",
+      "prompt": "Soft 3D illustration of a friendly original bear character resting beside a miniature alpine pond, rounded wool-like fur, gentle smile, tiny green scarf without any pattern, wildflowers and smooth stones around the water, pastel peach, cream, sky blue, and sage palette, dreamy diffuse lighting, delicate reflections, subtle depth of field, playful but refined character design, quiet serene atmosphere, clean sculpted forms, carefully balanced composition, small mountains softened in the background, tactile felt and ceramic details, no text, no badge, no logo, no watermark, no border, image-only storybook artwork.",
+      "styleCode": "--sref 1398842063 --sv 4 --sw 600 --stylize 700 --ar 4:5 --v 6.1"
+    },
+    {
+      "id": "g56",
+      "image": "https://img.sref-midjourney.com/sref--1857672673-si2nd9.webp",
+      "prompt": "Dramatic cinematic portrait of a lone desert astronomer standing beside a tall observation instrument at twilight, the figure reduced to a bold silhouette against a saturated cobalt and vermilion sky, long coat moving in the wind, distant dunes forming graphic layers, a thin crescent moon, scattered dust catching a narrow rim light, strong contrast, vivid color blocking, mysterious but peaceful mood, crisp silhouette design, subtle film texture, elegant negative space, controlled geometry, expressive posture, highly readable composition at thumbnail size, no text, no logo, no watermark, no frame, no graphic overlays.",
+      "styleCode": "--sref 1857672673::2 469710847::1 --sv 4 --sw 600 --stylize 700 --ar 16:9 --v 7"
+    },
+    {
+      "id": "g57",
+      "image": "https://img.sref-midjourney.com/sref--44656782-si2nc7.webp",
+      "prompt": "High-resolution editorial fashion portrait of an original model wearing a sculptural ivory coat and sharply tailored black gloves, minimal studio architecture, a single polished metal chair, controlled softbox light creating long clean shadows, restrained monochrome palette with subtle warm skin tones, elegant posture, natural facial expression, precise textile construction, delicate folds and seams, 35mm fashion-photography texture, sophisticated negative space, quiet modern luxury, no brand identity, no printed fabric, no jewelry lettering, no magazine masthead, no text, no logo, no watermark, image-only composition.",
+      "styleCode": "--sref 44656782 --personalize di14bos --sv 4 --sw 450 --stylize 500 --ar 4:5 --v 6.1"
+    },
+    {
+      "id": "g58",
+      "image": "https://img.sref-midjourney.com/sref--700842710-smwyl0.webp",
+      "prompt": "Ethereal blue fashion editorial portrait of an original model in an oversized textured mohair sweater dress, pearl necklace, ebony gloves, and sculptural boots, photographed from a slightly low angle beneath a large soft overhead light, vibrant cobalt and ink-blue palette, pale skin highlights, misty studio atmosphere, subtle reflective floor, controlled dramatic shadows, elegant magazine-quality composition without any publication graphics, nuanced fabric fibers, graceful hands, realistic proportions, soft cinematic grain, refined mystery, no text, no typography, no brand marks, no watermark, clean image-only fashion photograph.",
+      "styleCode": "--sref 700842710 --sv 4 --sw 500 --stylize 600 --ar 4:5 --v 6.1"
+    },
+    {
+      "id": "g59",
+      "image": "https://img.sref-midjourney.com/sref--1390858177-sqjf4h.webp",
+      "prompt": "Black-and-white high-fashion portrait of an original woman with a sleek architectural haircut, tailored black suit, sculptural collar, and a single pale flower held near the shoulder, stark studio backdrop, hard side light carving a bright cheekbone and deep shadow, precise geometric composition, luxurious monochrome tonal range, subtle silver halation, editorial 35mm texture, confident but introspective gaze, minimal props, strong silhouette, immaculate textile detail, no visible brand, no magazine layout, no words, no logo, no watermark, no border, image-only portrait.",
+      "styleCode": "--sref 1390858177 --sv 4 --sw 500 --stylize 500 --ar 3:4 --v 6.1"
+    },
+    {
+      "id": "g60",
+      "image": "https://img.sref-midjourney.com/sref--371889222-si2nia.webp",
+      "prompt": "High-resolution editorial portrait of an androgynous dancer in a sculptural charcoal outfit, standing in a minimalist studio with dramatic shadow patterns cast by angled window blinds, 35mm film photography, restrained black, ivory, and graphite palette, strong posture, expressive hands, soft dust visible in the beam of light, crisp silhouette against a quiet background, tactile wool and satin surfaces, vintage contrast, thoughtful introspective mood, subtle polka-dot texture used only in the fabric, elegant negative space, realistic anatomy, no captions, no logo, no typography, no watermark, image-only fashion photograph.",
+      "styleCode": "--sref 371889222 --sv 4 --sw 550 --stylize 650 --ar 4:5 --v 6.1"
+    },
+    {
+      "id": "g61",
+      "image": "https://img.sref-midjourney.com/sref--484604415-sl75tp.webp",
+      "prompt": "Close-up product photography of a matte white aluminum can with no label or writing, resting on a lush pile of coral, lavender, and yellow flowers beneath a dramatic pastel sky, shallow reflective surface, playful handcrafted fantasy atmosphere, saturated yet harmonious color palette, delicate dew drops, soft directional sunlight, subtle surreal scale, crisp cylindrical form, realistic metal highlights, layered petals and leaves, cinematic depth of field, clean commercial composition, vibrant but uncluttered, no brand, no typography, no logo, no watermark, no packaging text, no border, image-only product scene.",
+      "styleCode": "--sref 484604415::3 57040263::4 1597909873 3342654963::2 --sv 4 --sw 700 --stylize 500 --ar 2:3 --q 2 --v 6.1"
     }
   ]
 }
