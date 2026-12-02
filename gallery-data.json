@@ -1,6 +1,138 @@
 {
   "items": [
     {
+      "id": "g459",
+      "image": "https://pbs.twimg.com/media/GysIT_SacAUPiAU.jpg?name=orig",
+      "prompt": "Minimalist single-line ink drawing of a tiny whimsical creature with a rounded body, a long curved neck, a small expressive face, and a delicate sprouting tail, accompanied by two simple leaves. Place the drawing alone on warm off-white paper with generous empty space around it. Use one continuous, confident black contour with a few controlled interior marks, subtle handmade irregularity, and a quiet editorial illustration mood. Keep the scale small and the composition airy, like a refined notebook sketch enlarged into a gallery print. Preserve clear silhouette, clean paper texture, restrained contrast, and an elegant balance between playful character design and visual simplicity. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 37348830 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g460",
+      "image": "https://pbs.twimg.com/media/G0kplR7WkAADYXp.jpg?name=orig",
+      "prompt": "Vibrant watercolor portrait of a cheerful young girl with turquoise-blue hair and a loose pink accent strand, holding a small white cat close to her shoulder. Her expression is open and curious, with bright eyes, soft flushed cheeks, and lively hand-drawn features. Let translucent watercolor washes overlap the hair, clothing, and background, while colored-pencil or ink accents keep the face and cat readable. Use a clean pale paper ground, fresh cyan, coral, lavender, and warm cream, with visible brush edges, pigment blooms, and subtle paper grain. Compose a friendly half-body portrait with a light, playful, handmade illustration finish. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 305684501 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g461",
+      "image": "https://pbs.twimg.com/media/G0ZW5cPXMAAtkK9.jpg?name=orig",
+      "prompt": "Minimalist continuous-line portrait of a thoughtful young woman with a short bob haircut, delicate oval face, small round glasses, and a calm three-quarter gaze. Draw the face, hair, neck, and shoulders with one elegant dark ink line and only a handful of secondary strokes, leaving most of the warm cream paper untouched. Keep the composition centered and spacious, with a quiet editorial-art sensibility, subtle paper texture, and no ornamental background. The line should feel human and slightly imperfect, balancing observation, simplicity, and graceful negative space. Use restrained monochrome contrast and a clean gallery-print finish. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 518044783 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g462",
+      "image": "https://pbs.twimg.com/media/GxrxN_vawAIH3ch.jpg?name=orig",
+      "prompt": "Quiet documentary interior of a compact home office in warm natural daylight, viewed from the doorway at eye level. A white desk holds an older computer monitor, keyboard, small objects, and a task lamp; a simple office chair sits in front, while leafy houseplants soften the edges of the room. Let a bright window or balcony opening create a gentle backlight, with real glass reflections, slightly imperfect surfaces, visible cables, pale walls, and a lived-in but orderly atmosphere. Use a restrained 35mm photographic perspective, moderate depth of field, natural color, and subtle analog grain. Emphasize ordinary domestic detail, calm stillness, and believable spatial depth. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 682507821 --sw 500 --stylize 500 --ar 4:3 --style raw --v 7"
+    },
+    {
+      "id": "g463",
+      "image": "https://pbs.twimg.com/media/Gy3TtHKbwAA1UgF.jpg?name=orig",
+      "prompt": "Cinematic still-life photograph of a bright yellow ceramic mug resting on a rain-wet glass surface, with a blue-green garden or distant waterline softly blurred behind it. Fine raindrops bead across the foreground, and the mug's saturated yellow body becomes the warm focal point against cool teal shadows. Shoot from a low table-height angle with a shallow depth of field, natural overcast light, soft specular reflections, and a slight sense of motion in the falling rain. Preserve realistic ceramic glaze, damp glass, muted background foliage, gentle film grain, and a quiet contemplative mood. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 753563348 --ar 3:2 --style raw --v 7"
+    },
+    {
+      "id": "g464",
+      "image": "https://pbs.twimg.com/media/G0Xgig8WgAAqI9e.jpg?name=orig",
+      "prompt": "High-contrast monochrome etching of a human hand descending from the upper frame toward a partially obscured face emerging from deep shadow. The composition feels intimate and unsettling rather than violent: fine cross-hatching describes the knuckles and fingertips, while a single eye and cheekbone catch a narrow sliver of pale light. Surround the figures with dense black texture, rough paper grain, and irregular ink edges. Use a close crop, strong diagonal tension, and a carefully controlled range from velvety black to chalky gray. The image should feel like a handmade graphic-novel plate with atmospheric depth, expressive anatomy, and a haunting, quiet psychological mood. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 837844801 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g465",
+      "image": "https://pbs.twimg.com/media/G-7LZOqW0AA1rLr.jpg?name=orig",
+      "prompt": "Blue-and-white ink-wash illustration of an armored warrior seated in meditation on a snowy mountain plateau, surrounded by windblown flakes and distant layered peaks. The figure wears a tall helmet or crest and a structured robe or armor silhouette, centered against an expansive pale winter sky. Use restrained indigo linework, diluted brush textures, soft paper grain, and a few darker accents around the face, shoulders, and weapon or staff. Compose the scene with generous negative space and a quiet frontal balance, blending traditional East Asian landscape painting with a modern character concept sheet and a serene, austere atmosphere. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 864917725 --niji 7 --ar 3:2 --style raw"
+    },
+    {
+      "id": "g466",
+      "image": "https://pbs.twimg.com/media/GzOMat-a4AAOAeW.jpg?name=orig",
+      "prompt": "Close-up surreal beauty still life of glossy emerald-green lips parted slightly, clean white teeth and a soft pink mouth interior sharply defined, floating against a saturated fuchsia-pink studio background. Capture lacquer-like highlights on the lips, subtle wet reflections, natural micro-texture, and a playful fashion-editorial mood. Use a centered frontal macro composition, shallow depth of field, diffused softbox light from above, and a restrained fill that keeps the shadows gentle. Keep the mouth as the only subject, with crisp edges, balanced negative space, bold pop colors, and a polished contemporary art-photography finish. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 979397150 --sw 500 --stylize 500 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g467",
+      "image": "https://pbs.twimg.com/media/GwVJwMrXEAYhZqs.jpg?name=orig",
+      "prompt": "Serene painterly nature scene of a white bird gliding low above a quiet green pond, with pale flowering shrubs and soft foliage filling the foreground. The bird is placed slightly left of center, wings open and caught between beats, while a hazy pastel landscape fades into the distance. Use a gentle three-quarter view, layered foreground and background, pale sage greens, cream whites, and a small amount of cool blue in the sky. Light the scene with diffuse morning brightness and soft reflected water light, preserving delicate feather edges, translucent petals, and a calm storybook atmosphere without decorative clutter. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 1551823419 --sw 500 --stylize 500 --ar 4:3 --style raw --v 7"
+    },
+    {
+      "id": "g468",
+      "image": "https://pbs.twimg.com/media/G7VoIuvXwAEZma2.jpg?name=orig",
+      "prompt": "Abstract chromatic portrait of a human figure dissolving into layered neon color, with the head, shoulders, and clothing suggested by prismatic fragments rather than realistic contours. Use electric blue, violet, hot coral, orange, and turquoise as translucent bands that overlap like refracted light, while a deep indigo background gives the form space to glow. Build a vertical composition with a clear silhouette, controlled color transitions, subtle grain, and delicate edge separation. The mood should feel futuristic, introspective, and slightly dreamlike, combining experimental portrait photography, digital light painting, and sculptural color without adding symbols or decorative text. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 1584626151 --ar 2:3 --style raw --v 7"
+    },
+    {
+      "id": "g469",
+      "image": "https://pbs.twimg.com/media/GxFGlZLbUAA1JUr.jpg?name=orig",
+      "prompt": "Macro study of translucent sculptural forms that look like frozen liquid glass or polished mineral membranes, arranged as overlapping vertical folds against a quiet pale gray background. The surfaces bend and refract soft silver, pearl, and faint lavender light, revealing fluid contours, tiny internal distortions, and delicate translucent edges. Use a close camera with precise focus on the nearest ridge and gradual falloff across the layered forms. Keep the composition abstract but physically believable, with soft studio illumination, controlled highlights, no hard shadows, and a tactile high-resolution material study. The mood is calm, modern, and quietly mysterious, like experimental product photography of an unknown transparent material. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 2984033958 --sw 500 --stylize 500 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g470",
+      "image": "https://pbs.twimg.com/media/G0D-U9pXwAAMSQN.jpg?name=orig",
+      "prompt": "Surreal luminous profile study of a human head and shoulders rendered like a translucent X-ray or long-exposure light sculpture. The face is turned to the right, with the forehead, nose, lips, neck, and chest emerging from a deep blue-black field in cool white and violet light. Inside the silhouette, hints of branching organic texture and soft radiographic haze suggest memory, anatomy, and smoke at the same time. Use a tight side-profile composition, crisp luminous edges, controlled bloom, deep negative space, and a restrained scientific-art atmosphere. Preserve delicate gradients, believable translucency, and a refined experimental photographic finish. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 3220210935 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g471",
+      "image": "https://pbs.twimg.com/media/GyWb8KJa4AA6PBZ.jpg?name=orig",
+      "prompt": "An abandoned cathode-ray television stands in shallow rainwater on rough urban pavement, its screen blooming with saturated cyan, magenta, yellow, and green abstract light. Wet stones and puddles mirror the broken color, while a muted gray shoreline and distant overcast horizon recede behind the object. Photograph the scene as an experimental still life from a low eye-level angle, keeping the television centered but allowing the reflections to carry equal visual weight. Use soft storm daylight, subdued surrounding tones, realistic water ripples, weathered plastic, glass glare, and subtle film grain. The result should feel poetic, lonely, and tactile, with a precise photographic frame. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 3435328347 --sw 500 --stylize 500 --ar 1:1 --style raw --v 7"
+    },
+    {
+      "id": "g472",
+      "image": "https://pbs.twimg.com/media/G0JhjmFXMAEDzTy.jpg?name=orig",
+      "prompt": "Children's storybook illustration of a small child in an orange coat and dark boots standing face to face with a friendly, long-snouted gray creature in a quiet woodland clearing. The creature lowers its head gently while the child looks up with curiosity, creating a tender sense of scale and trust. Use hand-stitched, embroidered-looking surface texture, visible paper fibers, soft muted browns, warm rust orange, and mossy green. Keep the composition simple and readable, with a low horizon, sparse background detail, uneven handmade outlines, and soft diffuse light. The image should feel tactile, innocent, and emotionally warm rather than frightening. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 3598594574 --ar 4:3 --style raw --v 7"
+    },
+    {
+      "id": "g473",
+      "image": "https://pbs.twimg.com/media/G0TZgezXIAAPlz5.jpg?name=orig",
+      "prompt": "Delicate white contour drawing on a deep black ground, showing a solitary figure reclining or curling inward in a quiet room. Let the body, hair, blanket, and nearby small objects be suggested with sparse luminous lines rather than filled shapes; a low lamp or narrow window creates a faint secondary structure in the background. Use a cinematic wide frame with large areas of darkness, elegant line-weight variation, and just enough detail to make the pose and room readable. The mood is introspective, nocturnal, and still, combining minimalist animation layout, hand-drawn gesture, and restrained graphic design. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 4086667022 --sw 400 --stylize 600 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g474",
+      "image": "https://pbs.twimg.com/media/G-2h0IVaQAA1_kA.jpg?name=orig",
+      "prompt": "Moody cinematic close-up portrait of a woman seen through horizontal window blinds, her face divided by narrow bands of shadow and warm rust-red light. Capture one eye, cheekbone, and the line of the nose in sharp expressive detail while the rest of the face recedes into dark burgundy atmosphere. Use a shallow depth of field, a tight three-quarter crop, controlled practical light from one side, and subtle reflections on the glass or blind edges. Preserve natural skin texture, restrained color grading, soft film grain, and a tense film-noir mood. The image should feel like a quiet frame from an intimate contemporary drama. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 4907281122 --ar 2:3 --style raw --v 7"
+    },
+    {
+      "id": "g475",
+      "image": "https://pbs.twimg.com/media/G-xW2pAaUAAKYIt.jpg?name=orig",
+      "prompt": "Dynamic documentary photograph of a red motorbike and rider cutting through a wet city street at speed, captured in a lateral tracking shot. Freeze enough detail to read the helmet, handlebars, front wheel, and red bodywork while the roadway, buildings, and reflected lights stretch into horizontal motion blur. Use a low three-quarter camera angle, cool overcast daylight mixed with muted urban color, realistic spray from the tires, and believable weight and perspective. Keep the rider anonymous and the frame focused on movement, road texture, and the contrast between sharp red forms and softened surroundings. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 7817595678 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g476",
+      "image": "https://pbs.twimg.com/media/G-sO3XUbQAEP6Tl.jpg?name=orig",
+      "prompt": "Clean editorial character illustration of a stylish bearded man shown from the chest up, with dark wavy hair, a curled mustache, expressive eyebrows, and a relaxed half-smile. He wears a simple teal-green shirt, while a small pale-green organic shape behind his head provides a soft graphic counterform. Use confident smooth outlines, restrained flat color, subtle tonal shading, and a generous warm-white background. Keep the pose front-facing but slightly angled, with clear facial proportions, friendly personality, and a modern magazine-illustration finish. Avoid decorative clutter and let the silhouette, color blocking, and facial expression carry the composition. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 4958514235 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g477",
+      "image": "https://pbs.twimg.com/media/G-nElqDbgAAf6i3.jpg?name=orig",
+      "prompt": "Expressive illustrated head-and-shoulders portrait of an older dark-skinned man with a closely shaved head, full salt-and-pepper beard, broad nose, bright attentive eyes, and a gentle, thoughtful expression. Dress him in a deep green top and place a soft pale botanical or abstract shape behind the head to separate the silhouette from the background. Use warm skin tones, simplified but observant facial planes, clean hand-drawn outlines, and subtle texture in the hair and beard. Keep the crop intimate, the palette calm, and the composition centered, balancing editorial portrait design with humane character observation. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 6277370345 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g478",
+      "image": "https://pbs.twimg.com/media/G-h7s8Eb0AA3AsC.jpg?name=orig",
+      "prompt": "Atmospheric cinematic still of a solitary woman in a long dark dress or coat walking across a pale foggy landscape, her figure reduced to a soft silhouette against a washed-out horizon. A small flock of birds crosses the negative space to the right, creating scale and a sense of distant movement. Use a long-lens composition, low contrast, muted cream, gray, and olive tones, gentle haze, and soft diffused daylight. Preserve the quiet rhythm of the empty frame, subtle fabric movement, delicate atmospheric perspective, and a restrained filmic finish reminiscent of an enigmatic art-house scene. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 8140885817 --ar 16:9 --style raw --v 7"
+    },
+    {
+      "id": "g479",
+      "image": "https://pbs.twimg.com/media/G-cykRJboAAHcb-.jpg?name=orig",
+      "prompt": "Stylized fashion-film portrait of a woman in profile, wearing a vivid red patterned dress against a pale seafoam background. Her dark hair is swept upward and backward by wind, while a soft red-orange haze breaks across the lower frame and the face remains calm and sharply recognizable. Use a medium close crop, side lighting that separates the cheek and jaw, generous negative space, and a limited palette of vermilion, charcoal, muted green, and warm skin tones. Combine graphic composition with subtle photographic texture, controlled motion in the hair, and a poetic editorial atmosphere. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 4517081602 --ar 3:4 --style raw --v 7"
+    },
+    {
+      "id": "g480",
+      "image": "https://pbs.twimg.com/media/G-UxLq9agAAfEV9.jpg?name=orig",
+      "prompt": "Dynamic anime-inspired action illustration of a young hero lunging forward with one clenched fist extended toward the viewer, surrounded by sweeping orange and electric-blue energy shapes. Use a low perspective, strong foreshortening, sharp diagonal composition, and clear separation between the face, arm, and explosive motion trails. Render bold cel-shaded color, crisp graphic contours, dramatic rim light, and controlled sparks without obscuring the anatomy. Keep the background energetic but legible, with a limited palette of cobalt, orange, black, and warm skin tones. The finished image should feel like a decisive action keyframe, polished and highly readable. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
+      "styleCode": "--sref 5578482849 --niji 7 --ar 16:9 --style raw"
+    },
+    {
       "id": "g01",
       "image": "media/gallery/g01.webp",
       "prompt": "A graceful Japanese geisha standing on a rugged mountain ridge, gazing toward a colossal sacred mountain crowned by a single ancient cherry blossom tree swaying dramatically in the wind, flowing silk kimono and long hair dancing in the powerful breeze, delicate pink petals carried through the air, mist drifting across the cliffs, epic scale, tranquil yet majestic atmosphere, cinematic composition, ultra-detailed, masterpiece, realistic fabric movement, soft natural lighting, atmospheric perspective, highly detailed landscape, Japanese fantasy aesthetic",
