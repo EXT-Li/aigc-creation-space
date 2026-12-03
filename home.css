@@ -402,8 +402,8 @@ button, input { font: inherit; }
   }
 
   body.home-mode .landing-home {
-    width: 100%;
-    max-width: 100%;
+    width: auto;
+    max-width: none;
     margin: -28px -18px -60px;
   }
 
