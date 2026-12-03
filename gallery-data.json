@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "g481",
+      "image": "https://pbs.twimg.com/media/G7kIUZIXQAARCbS.jpg?name=orig",
+      "prompt": "Neon-noir 3D concepts deep blue shadows contrasted with glowing red/orange highlights. Sculpted contour textures and iconic, mythic silhouettes give an ominous, futuristic deity presence. Ovomorph Single complete image with a clean visual frame; no readable text, no letters, no logo, no signature, no watermark, no UI, no collage, no grid, and no split screen.",
+      "styleCode": "--sref 1088448469 --sw 100 --stylize 300 --v 7"
+    },
+    {
+      "id": "g482",
+      "image": "https://pbs.twimg.com/media/GwtJQEzbgAATGYK.jpg?name=orig",
+      "prompt": "colorful thick paint splashes forming abstract minimalist shape of a a single abstract organic shape , aesthetically pleasing vivid and vibrant colors, clean, pristine, liquid paint, white background Single complete image with a clean visual frame; no readable text, no letters, no logo, no signature, no watermark, no UI, no collage, no grid, and no split screen.",
+      "styleCode": "--personalize cvlos9g --stylize 800 --v 6.1"
+    },
+    {
       "id": "g459",
       "image": "https://pbs.twimg.com/media/GysIT_SacAUPiAU.jpg?name=orig",
       "prompt": "Minimalist single-line ink drawing of a tiny whimsical creature with a rounded body, a long curved neck, a small expressive face, and a delicate sprouting tail, accompanied by two simple leaves. Place the drawing alone on warm off-white paper with generous empty space around it. Use one continuous, confident black contour with a few controlled interior marks, subtle handmade irregularity, and a quiet editorial illustration mood. Keep the scale small and the composition airy, like a refined notebook sketch enlarged into a gallery print. Preserve clear silhouette, clean paper texture, restrained contrast, and an elegant balance between playful character design and visual simplicity. Single complete image with a clean visual frame, no readable text, no letters, no caption, no logo, no signature, no watermark, no border, no UI, no poster layout, no collage, and no split screen.",
