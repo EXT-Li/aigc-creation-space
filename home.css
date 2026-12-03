@@ -379,3 +379,56 @@ button, input { font: inherit; }
   .landing-footer span:nth-child(2) { display: none; }
 }
 
+
+/* Mobile integration: keep the full-width homepage inside the same responsive shell. */
+@media (max-width: 680px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body.home-mode .main-content {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  body.home-mode .page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 28px 18px 60px;
+  }
+
+  body.home-mode .landing-home {
+    width: 100%;
+    max-width: 100%;
+    margin: -28px -18px -60px;
+  }
+
+  body.home-mode .landing-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.home-mode .hero-collage {
+    width: 100%;
+    max-width: 680px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  body.home-mode .path-grid,
+  body.home-mode .method-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.home-mode .case-grid,
+  body.home-mode .home-resources-section {
+    grid-template-columns: 1fr;
+  }
+
+  body.home-mode .case-grid {
+    max-width: 560px;
+  }
+}
