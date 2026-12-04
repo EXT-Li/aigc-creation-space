@@ -5,6 +5,9 @@ function toggleStandaloneHomeStyles(enabled) {
   const style = document.getElementById("standalone-home-style");
   if (style) style.disabled = !enabled;
 }
+const HERO_MEDIA = {"video":"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4","poster":"media/hero-scene-01.webp"};
+const HERO_PAGE_HTML = "<div class=\"wave-hero\" id=\"wave-hero\">\n  <video class=\"wave-hero-video\" autoplay muted loop playsinline preload=\"metadata\" poster=\"media/hero-scene-01.webp\" aria-hidden=\"true\">\n    <source src=\"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4\" type=\"video/mp4\" />\n  </video>\n  <div class=\"wave-hero-scrim\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-grain\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-shell\">\n    <header class=\"wave-hero-header\">\n      <a class=\"wave-hero-logo\" href=\"#hero\" aria-label=\"AIGC 创作空间首页\">\n        <span class=\"wave-hero-mark\">L</span>\n        <span><strong>AIGC</strong><small>创作空间</small></span>\n      </a>\n      <nav class=\"wave-hero-nav\" aria-label=\"Hero 导航\">\n        <a href=\"#home\">创作路径</a>\n        <a href=\"#gallery\">作品画廊</a>\n        <a class=\"wave-hero-pill\" href=\"#home\">进入创作空间</a>\n      </nav>\n      <button class=\"wave-hero-menu\" type=\"button\" data-hero-menu aria-label=\"进入创作空间\">☰</button>\n    </header>\n    <main class=\"wave-hero-center\">\n      <p class=\"wave-hero-badge\">AIGC VISUAL CREATION / 2026</p>\n      <h1>让灵感<br /><em>成为画面</em></h1>\n      <p class=\"wave-hero-lede\">从工具、视觉、镜头到资源，把创作想法推进成可执行的视觉结果。</p>\n      <div class=\"wave-hero-actions\">\n        <a class=\"wave-hero-primary\" href=\"#home\">进入创作空间 <span>↗</span></a>\n        <a class=\"wave-hero-ghost\" href=\"#gallery\">浏览作品画廊 <span>↗</span></a>\n      </div>\n    </main>\n    <footer class=\"wave-hero-footer\">\n      <span>视觉 · 视频 · 提示词 · 资源</span>\n      <span class=\"wave-hero-footer-line\"></span>\n      <span>SCROLL TO EXPLORE ↓</span>\n    </footer>\n  </div>\n</div>";
+
 const page = document.getElementById("page");
 const sideNav = document.getElementById("side-nav");
 const searchInput = document.getElementById("search-input");
@@ -84,6 +87,7 @@ function openGalleryLightbox(item) {
 }
 
 function renderGallery() {
+  document.body.classList.remove("hero-mode");
   state.active = "gallery";
   toggleStandaloneHomeStyles(false);
   document.body.classList.remove("home-mode");
@@ -505,7 +509,22 @@ function homePathCard(doc, index) {
   return `<a class="path-card" href="#doc=${encodeURIComponent(doc.id)}"><div class="path-card-top"><span class="path-index">${String(index).padStart(2, "0")}</span><span class="path-stage">${stages[index] || "LAB"}</span></div><h3>${escapeHtml(doc.title.replace(/^\d+｜/, ""))}</h3><p>${escapeHtml(homeSummary(doc, "进入模块，开始阅读与练习"))}</p><div class="path-card-foot"><span>${childCount ? `${childCount} 个关联章节` : "独立内容"}</span><span>打开 →</span></div></a>`;
 }
 
+function renderHero() {
+  state.active = "hero";
+  state.query = "";
+  toggleStandaloneHomeStyles(false);
+  document.body.classList.remove("home-mode", "gallery-mode");
+  document.body.classList.add("hero-mode");
+  setCrumbs("home");
+  page.innerHTML = HERO_PAGE_HTML;
+  const menuButton = page.querySelector("[data-hero-menu]");
+  if (menuButton) menuButton.addEventListener("click", () => { location.hash = "home"; });
+  const video = page.querySelector(".wave-hero-video");
+  if (video) video.play().catch(() => {});
+}
+
 function renderSearchHome(docs, totalsValue) {
+  document.body.classList.remove("hero-mode");
   toggleStandaloneHomeStyles(false);
   document.body.classList.remove("home-mode");
   page.innerHTML = `<section class="search-landing"><p class="landing-kicker">SEARCH THE LAB</p><h1>搜索创作内容</h1><p>在 ${totalsValue.docs} 个内容页中找到 ${docs.length} 个匹配结果。</p></section><div class="section-head search-section-head"><div><h2>匹配结果</h2><p>可以继续输入工具、风格、镜头或提示词关键词。</p></div></div><div class="doc-grid">${docs.length ? docs.map(renderCard).join("") : `<div class="empty">没有找到匹配内容，换个关键词试试。</div>`}</div>`;
@@ -551,6 +570,7 @@ function hydrateStandaloneHome() {
 }
 
 function renderHome() {
+  document.body.classList.remove("hero-mode");
   state.active = "home";
   const docs = filteredDocs();
   const totalsValue = totals();
@@ -694,6 +714,7 @@ function hydrateSkillLibrary() {
 }
 
 function renderDoc(id, sectionId = "") {
+  document.body.classList.remove("hero-mode");
   toggleStandaloneHomeStyles(false);
   document.body.classList.remove("home-mode");
   const doc = state.data.documents.find((item) => item.id === id);
@@ -753,6 +774,14 @@ function hydrateChunkedVideos() {
 function route() {
   const hash = location.hash.replace(/^#/, "");
   closeGalleryLightbox();
+  if (hash === "" || hash === "hero") {
+    renderHero();
+    return;
+  }
+  if (hash === "home") {
+    renderHome();
+    return;
+  }
   if (hash === "gallery") {
     renderGallery();
     return;
@@ -789,4 +818,5 @@ if (galleryLightbox) {
   });
 }
 
+if (!location.hash) renderHero();
 fetch("data.json").then((response) => response.json()).then((data) => { state.data = applyContentPlan(data); route(); }).catch(() => { page.innerHTML = `<div class="empty">创作内容加载失败，请稍后刷新。</div>`; showToast("内容加载失败"); });
