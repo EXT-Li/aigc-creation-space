@@ -43,6 +43,59 @@ function loadGalleryItems() {
     });
 }
 
+function normalizeGalleryImageUrl(source) {
+  const value = String(source || "").trim();
+  if (!value) return "";
+  try {
+    const url = new URL(value, window.location.href);
+    if (/^(?:[^.]+\.)?twimg\.com$/i.test(url.hostname) || /(^|\.)pbs\.twimg\.com$/i.test(url.hostname)) {
+      url.searchParams.set("format", "jpg");
+      url.searchParams.set("name", "large");
+    }
+    return url.href;
+  } catch {
+    return value;
+  }
+}
+
+function galleryImageCandidates(item) {
+  const source = String(item?.image || "").trim();
+  if (!source) return [];
+  const normalized = normalizeGalleryImageUrl(source);
+  let isTwitterImage = false;
+  try {
+    isTwitterImage = /(^|\.)pbs\.twimg\.com$/i.test(new URL(normalized, window.location.href).hostname);
+  } catch {}
+  if (!isTwitterImage) return [source];
+  const encoded = encodeURIComponent(normalized);
+  return [...new Set([
+    `https://wsrv.nl/?url=${encoded}`,
+    `https://images.weserv.nl/?url=${encoded}`,
+    normalized,
+    source
+  ])];
+}
+
+function setGalleryImage(image, item, altText) {
+  if (!image) return;
+  const candidates = galleryImageCandidates(item);
+  let candidateIndex = 0;
+  image.alt = altText || "画廊作品";
+  image.referrerPolicy = "no-referrer";
+  image.decoding = "async";
+  image.onerror = () => {
+    if (candidateIndex >= candidates.length) {
+      image.removeAttribute("src");
+      image.classList.add("is-image-unavailable");
+      return;
+    }
+    image.src = candidates[candidateIndex++];
+  };
+  image.removeAttribute("src");
+  image.classList.remove("is-image-unavailable");
+  if (candidates.length) image.src = candidates[candidateIndex++];
+}
+
 function copyText(value, label) {
   const text = String(value || "");
   const done = () => showToast(`${label}已复制`);
@@ -76,8 +129,7 @@ function openGalleryLightbox(item) {
   const image = document.getElementById("gallery-lb-image");
   const promptEl = document.getElementById("gallery-lb-prompt");
   const styleEl = document.getElementById("gallery-lb-style");
-  image.src = item.image;
-  image.alt = "画廊作品";
+  setGalleryImage(image, item, "画廊作品");
   promptEl.textContent = item.prompt;
   styleEl.textContent = item.styleCode;
   galleryLightbox.dataset.prompt = item.prompt;
@@ -105,8 +157,12 @@ function renderGallery() {
     }
     grid.innerHTML = items.map((item, index) => `
       <button type="button" class="gallery-card" data-gallery-index="${index}" aria-label="查看作品 ${index + 1}">
-        <img src="${escapeHtml(item.image)}" alt="画廊作品 ${index + 1}" loading="${index < 6 ? "eager" : "lazy"}" decoding="async" />
+        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 6 ? "eager" : "lazy"}" decoding="async" />
       </button>`).join("");
+    grid.querySelectorAll("[data-gallery-image]").forEach((image) => {
+      const index = Number(image.dataset.galleryImage);
+      setGalleryImage(image, items[index], `画廊作品 ${index + 1}`);
+    });
     grid.querySelectorAll("[data-gallery-index]").forEach((card) => {
       card.addEventListener("click", () => openGalleryLightbox(items[Number(card.dataset.galleryIndex)]));
     });
