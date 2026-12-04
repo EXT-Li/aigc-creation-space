@@ -35,7 +35,7 @@ function setCrumbs(mode, extraText = "") {
 
 function loadGalleryItems() {
   if (state.galleryItems) return Promise.resolve(state.galleryItems);
-  return fetch("gallery-data.json")
+  return fetch("gallery-data.json?v=20261205-local-gallery")
     .then((response) => response.json())
     .then((data) => {
       state.galleryItems = Array.isArray(data.items) ? data.items : [];
@@ -157,7 +157,7 @@ function renderGallery() {
     }
     grid.innerHTML = items.map((item, index) => `
       <button type="button" class="gallery-card" data-gallery-index="${index}" aria-label="查看作品 ${index + 1}">
-        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 6 ? "eager" : "lazy"}" decoding="async" />
+        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 12 ? "eager" : "lazy"}" fetchpriority="${index < 12 ? "high" : "auto"}" decoding="async" />
       </button>`).join("");
     grid.querySelectorAll("[data-gallery-image]").forEach((image) => {
       const index = Number(image.dataset.galleryImage);
