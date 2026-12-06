@@ -254,6 +254,14 @@ const CONTENT_PLAN = [
   { id: "doc-JVbYwko5AimOOckqhhScvSYPnvb", title: "案例｜AI打斗视频拆解", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 47 },
   { id: "doc-PHK1wZWr1iZ25vkeHYncd97HnY9", title: "流程｜人物设计", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 48 },
   { id: "doc-UD7HwKiIri6qvTkBSJBcUdhAnsc", title: "案例｜打斗 Skill V3.1", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 49 }
+,
+  { id: "doc-G3TEdKUYiosJuJxLOvAc9xtZnif", title: "雪地真人打斗视频提示词", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 50 },
+  { id: "doc-G5sfdvgTHo2EXAxrf0dci3ySnhc", title: "武僧与战士打斗视频流程及提示词", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 51 },
+  { id: "doc-DkKGd3bPioFUw6xpARPc08ltnyd", title: "女武侠与男将军打斗视频流程及提示词", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 52 },
+  { id: "doc-E64FdfIANoEXwzxwfmIcNwbmnub", title: "Midjourney常用功能介绍", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 53 },
+  { id: "doc-YBvMdNOxkoDeXExlFzpcT0I5nEf", title: "醒狮女主与戏曲男主打斗视频流程及提示词", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 54 },
+  { id: "doc-KqASdsZlloIn0xxI1cjcz0ssnzh", title: "写实肖像妆容类提示词", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 55 },
+  { id: "doc-K9k8d5rhMoXrJvxGxEfcdruJnBe", title: "Grok视频制作", category: "07｜案例与资源", parentId: "doc-Dulewx6EmitLqZkdRXkcBM5XnWv", depth: 2, order: 56 }
 ];
 
 function cleanCopy(value) {
@@ -328,6 +336,14 @@ function isArchiveMime(mime, name) {
   return /zip|compressed|archive/i.test(String(mime || "")) || /\.zip$/i.test(String(name || ""));
 }
 
+function fileMarkup(token, name, size, assets) {
+  const source = assets[token] || "";
+  const download = source
+    ? `<a class="archive-download" href="${escapeHtml(source)}" download="${escapeHtml(name || "附件")}">下载</a>`
+    : `<button class="archive-download" type="button" disabled>暂不可用</button>`;
+  return `<article class="archive-card file-card" data-file-token="${escapeHtml(token)}"><div class="archive-icon">FILE</div><div class="archive-copy"><h3>${escapeHtml(name || "附件")}</h3><p>${formatBytes(size)} · 站内资源</p></div><div class="archive-actions">${download}</div></article>`;
+}
+
 function archiveMarkup(token, name, size, assets) {
   const source = assets[token] || "";
   const download = source
@@ -372,7 +388,7 @@ function renderMarkdown(markdown, assets) {
     const mime = attr(attrs, "mime");
     const size = attr(attrs, "size");
     if (isArchiveMime(mime, name)) return marker(archiveMarkup(token, name, size, assets));
-    if (!mime.startsWith("video/")) return "";
+    if (!mime.startsWith("video/")) return marker(fileMarkup(token, name, size, assets));
     return marker(`<figure class="media-card">${videoMarkup(token, name, assets)}</figure>`);
   });
   source = source.replace(/<source([^>]*)\/?\s*>/gis, (_, attrs) => {
@@ -381,7 +397,7 @@ function renderMarkdown(markdown, assets) {
     const name = attr(attrs, "name") || "视频案例";
     const size = attr(attrs, "size");
     if (isArchiveMime(mime, name)) return marker(archiveMarkup(token, name, size, assets));
-    if (!mime.startsWith("video/")) return "";
+    if (!mime.startsWith("video/")) return marker(fileMarkup(token, name, size, assets));
     return marker(`<figure class="media-card">${videoMarkup(token, name, assets)}</figure>`);
   });
   source = source.replace(/<img([^>]*)\/?\s*>/gis, (_, attrs) => {
