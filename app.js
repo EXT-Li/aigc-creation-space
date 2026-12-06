@@ -517,9 +517,11 @@ function renderEmbeddedDoc(doc, level, ancestors, routePrefix = "") {
   if (lineage.includes(doc.id)) return "";
   const children = childrenOf(doc.id);
   const body = renderMarkdown(stripDuplicateHeading(doc.markdown, doc.title), state.data.assets || {});
+  const isSkillChapter = doc.title.includes("第十八章") && doc.title.includes("Skill");
+  const skillContent = isSkillChapter ? renderSkillManager() : "";
   const childContent = children.length ? `<div class="embedded-children">${renderChapterMap(children, doc.id, true, routePrefix)}${children.map((child) => renderEmbeddedDoc(child, (level || 1) + 1, [...lineage, doc.id], routePrefix)).join("")}</div>` : "";
   const mediaCount = (doc.imageCount || 0) + (doc.videoCount || 0);
-  return `<section id="${sectionAnchor(doc.id)}" class="embedded-doc embedded-level-${Math.min(level || 1, 3)}"><header class="embedded-head"><div><span class="tag">${escapeHtml(doc.category || "创作章节")}</span><h2>${escapeHtml(doc.title)}</h2><p>${escapeHtml(doc.summary || "")}</p></div><div class="embedded-meta"><span>${mediaCount ? `${mediaCount} 项素材` : "正文"}</span>${children.length ? `<span>${children.length} 个下级</span>` : ""}</div></header><div class="article-body embedded-body">${body}</div>${childContent}</section>`;
+  return `<section id="${sectionAnchor(doc.id)}" class="embedded-doc embedded-level-${Math.min(level || 1, 3)}"><header class="embedded-head"><div><span class="tag">${escapeHtml(doc.category || "创作章节")}</span><h2>${escapeHtml(doc.title)}</h2><p>${escapeHtml(doc.summary || "")}</p></div><div class="embedded-meta"><span>${mediaCount ? `${mediaCount} 项素材` : "正文"}</span>${children.length ? `<span>${children.length} 个下级</span>` : ""}</div></header>${skillContent}<div class="article-body embedded-body">${body}</div>${childContent}</section>`;
 }
 
 function homeDocs() {
