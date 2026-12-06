@@ -87,20 +87,44 @@ function setGalleryImage(image, item, altText) {
   if (!image) return;
   const candidates = galleryImageCandidates(item);
   let candidateIndex = 0;
-  image.alt = altText || "画廊作品";
-  image.referrerPolicy = "no-referrer";
-  image.decoding = "async";
-  image.onerror = () => {
+  let retryCount = 0;
+  const card = image.closest(".gallery-card");
+  const setCardState = (stateName) => {
+    if (!card) return;
+    card.classList.remove("is-image-loading", "is-image-ready", "is-image-unavailable");
+    if (stateName) card.classList.add(stateName);
+  };
+  const markUnavailable = () => {
+    image.removeAttribute("src");
+    image.classList.add("is-image-unavailable");
+    setCardState("is-image-unavailable");
+  };
+  const loadNext = () => {
     if (candidateIndex >= candidates.length) {
-      image.removeAttribute("src");
-      image.classList.add("is-image-unavailable");
+      if (candidates.length && retryCount < 2) {
+        retryCount += 1;
+        const base = candidates[0];
+        image.src = base + (base.includes("?") ? "&" : "?") + "retry=" + retryCount;
+        return;
+      }
+      markUnavailable();
       return;
     }
     image.src = candidates[candidateIndex++];
   };
+  image.alt = altText || "画廊作品";
+  image.referrerPolicy = "no-referrer";
+  image.decoding = "async";
+  image.onload = () => {
+    image.classList.remove("is-image-unavailable");
+    setCardState("is-image-ready");
+  };
+  image.onerror = loadNext;
   image.removeAttribute("src");
   image.classList.remove("is-image-unavailable");
-  if (candidates.length) image.src = candidates[candidateIndex++];
+  setCardState("is-image-loading");
+  if (candidates.length) loadNext();
+  else markUnavailable();
 }
 
 function copyText(value, label) {
@@ -163,7 +187,7 @@ function renderGallery() {
     }
     grid.innerHTML = items.map((item, index) => `
       <button type="button" class="gallery-card" data-gallery-index="${index}" aria-label="查看作品 ${index + 1}">
-        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 4 ? "eager" : "lazy"}" fetchpriority="${index < 4 ? "high" : "auto"}" decoding="async" />
+        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 12 ? "eager" : "lazy"}" fetchpriority="${index < 12 ? "high" : "auto"}" decoding="async" />
       </button>`).join("");
     grid.querySelectorAll("[data-gallery-image]").forEach((image) => {
       const index = Number(image.dataset.galleryImage);
@@ -483,7 +507,7 @@ function docsInOrder() {
 }
 
 function childrenOf(parentId) {
-  return docsInOrder().filter((doc) => doc.parentId === parentId);
+  return docsInOrder().filter((doc) => doc.parentId === parentId && !/版权与使用说明/i.test(String(doc.title || "")));
 }
 
 function sectionAnchor(id) {
@@ -513,14 +537,14 @@ function renderChapterMap(children, parentId, inlineChildren = true, routePrefix
   return `<section class="chapter-map"><div class="chapter-map-head"><div><p class="chapter-kicker">READING PATH</p><h2>本章路线</h2><p>每个子章节都和正文、图片、视频与案例关联在同一阅读页面。</p></div><span class="chapter-map-count">${children.length} 个子章节</span></div><div class="chapter-map-grid">${links}</div></section>`;
 }
 
-function renderEmbeddedDoc(doc, level, ancestors, routePrefix = "") {
+function renderEmbeddedDoc(doc, level, ancestors, routePrefix = "", viewMode = "full") {
   const lineage = ancestors || [];
   if (lineage.includes(doc.id)) return "";
   const children = childrenOf(doc.id);
   const body = renderMarkdown(stripDuplicateHeading(doc.markdown, doc.title), state.data.assets || {});
   const isSkillChapter = doc.title.includes("第十八章") && doc.title.includes("Skill");
   const skillContent = isSkillChapter ? renderSkillManager() : "";
-  const childContent = children.length ? `<div class="embedded-children">${renderChapterMap(children, doc.id, true, routePrefix)}${children.map((child) => renderEmbeddedDoc(child, (level || 1) + 1, [...lineage, doc.id], routePrefix)).join("")}</div>` : "";
+  const childContent = children.length ? `<div class="embedded-children">${renderChapterMap(children, doc.id, true, routePrefix)}${viewMode === "full" ? children.map((child) => renderEmbeddedDoc(child, (level || 1) + 1, [...lineage, doc.id], routePrefix)).join("") : ""}</div>` : "";
   const mediaCount = (doc.imageCount || 0) + (doc.videoCount || 0);
   return `<section id="${sectionAnchor(doc.id)}" class="embedded-doc embedded-level-${Math.min(level || 1, 3)}"><header class="embedded-head"><div><span class="tag">${escapeHtml(doc.category || "创作章节")}</span><h2>${escapeHtml(doc.title)}</h2><p>${escapeHtml(doc.summary || "")}</p></div><div class="embedded-meta"><span>${mediaCount ? `${mediaCount} 项素材` : "正文"}</span>${children.length ? `<span>${children.length} 个下级</span>` : ""}</div></header>${skillContent}<div class="article-body embedded-body">${body}</div>${childContent}</section>`;
 }
@@ -591,32 +615,42 @@ function renderAreaNav(kind, docs, roots, activeId) {
     const label = doc.title || "未命名内容";
     return '<a class="section-rail-link depth-' + depth + active + '" href="#' + kind + '&section=' + encodeURIComponent(sectionAnchor(doc.id)) + '"><span>' + escapeHtml(label) + '</span></a>';
   }).join("");
-  return '<aside class="section-rail" aria-label="' + title + '导航"><div class="section-rail-title">' + title + '</div><nav class="section-rail-links">' + links + '</nav></aside>';
+  return '<aside id="directory-' + kind + '" class="section-rail" data-section-rail aria-label="' + title + '目录"><div class="section-rail-head"><div class="section-rail-title">目录 · ' + title + '</div><button type="button" class="section-rail-close" data-directory-close aria-label="关闭目录">×</button></div><nav class="section-rail-links">' + links + '</nav></aside>';
 }
 
 function renderAreaPage(kind, sectionId = "") {
   if (!state.data) return renderHome();
   const roots = areaRootIds(kind);
   const docs = areaDocuments(roots);
-  const activeId = String(sectionId || "").replace(/^embedded-/, "") || roots[0];
+  const requestedId = String(sectionId || "").replace(/^embedded-/, "");
+  const selected = docs.find((doc) => doc.id === requestedId) || state.data.documents.find((doc) => doc.id === roots[0]);
+  if (!selected) {
+    page.innerHTML = '<div class="empty">暂时没有可展示的内容。</div>';
+    return;
+  }
   const title = kind === "cases" ? "案例教学专区" : "知识库专区";
   const kicker = kind === "cases" ? "07 / SELECTED CASES" : "00—06 / CREATION KNOWLEDGE";
-  const intro = kind === "cases" ? "把原有案例、拆解与资源内容整理成一条可连续阅读的教学路径。" : "从新手起步到视觉风格与画面语言，按学习难度递进浏览全部内容。";
-  const content = roots.map((rootId) => {
-    const doc = state.data.documents.find((item) => item.id === rootId);
-    return doc ? renderEmbeddedDoc(doc, 1, [], kind) : "";
-  }).join("");
-  state.active = activeId;
+  const intro = kind === "cases" ? "每个案例单独展开，按目录切换到另一个案例。" : "从新手起步到视觉风格与画面语言，每个章节单独阅读。";
+  const content = renderEmbeddedDoc(selected, 1, [], kind, "summary");
+  state.active = selected.id;
   toggleStandaloneHomeStyles(false);
-  document.body.classList.remove("hero-mode", "home-mode", "gallery-mode", "detail-mode");
+  document.body.classList.remove("hero-mode", "home-mode", "gallery-mode", "detail-mode", "directory-open");
   document.body.classList.add("section-mode");
   setCrumbs(kind);
-  page.innerHTML = '<div class="section-layout section-layout-' + kind + '"><main class="section-main"><header class="section-intro"><p class="section-kicker">' + kicker + '</p><h1>' + title + '</h1><p>' + intro + '</p><div class="section-intro-meta"><span>' + roots.length + ' 个主章节</span><span>' + docs.length + ' 个关联内容</span></div></header><div class="section-content">' + content + '</div></main>' + renderAreaNav(kind, docs, roots, activeId) + '</div>';
+  page.innerHTML = '<div class="section-layout section-layout-' + kind + '"><main class="section-main"><header class="section-intro"><div class="section-intro-copy"><p class="section-kicker">' + kicker + '</p><h1>' + title + '</h1><p>' + intro + '</p><div class="section-intro-meta"><span>' + (kind === "cases" ? "案例单页浏览" : "章节单页浏览") + '</span><span>' + docs.length + ' 个可浏览内容</span></div></div><button type="button" class="section-directory-toggle" data-directory-toggle aria-expanded="false" aria-controls="directory-' + kind + '"><span>目录</span><span aria-hidden="true">→</span></button></header><div class="section-content">' + content + '</div></main><div class="section-rail-backdrop" data-directory-close></div>' + renderAreaNav(kind, docs, roots, selected.id) + '</div>';
+  const layout = page.querySelector(".section-layout");
+  const toggle = page.querySelector("[data-directory-toggle]");
+  const setDirectoryOpen = (open) => {
+    if (!layout) return;
+    layout.classList.toggle("directory-open", open);
+    document.body.classList.toggle("directory-open", open);
+    if (toggle) toggle.setAttribute("aria-expanded", String(open));
+  };
+  if (toggle) toggle.addEventListener("click", () => setDirectoryOpen(true));
+  page.querySelectorAll("[data-directory-close]").forEach((node) => node.addEventListener("click", () => setDirectoryOpen(false)));
   hydrateChunkedVideos();
   if (kind === "cases") hydrateSkillLibrary();
-  const target = sectionId ? document.getElementById(sectionId) : document.getElementById(sectionAnchor(roots[0]));
-  if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start", behavior: "smooth" }));
-  else window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function renderKnowledge(sectionId = "") {
