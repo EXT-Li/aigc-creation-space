@@ -317,10 +317,19 @@ function videoMarkup(token, name, assets) {
   return `<video controls playsinline preload="metadata" src="${escapeHtml(asset)}"></video><figcaption class="media-caption">${escapeHtml(name)}</figcaption>`;
 }
 
+function resolveImageToken(token, remote) {
+  const direct = String(token || "").trim();
+  if (direct) return direct;
+  const raw = String(remote || "").trim();
+  const match = raw.match(/\/file\/([A-Za-z0-9_-]+)/);
+  return match ? match[1] : raw;
+}
+
 function imageMarkup(token, altText, remote, assets) {
-  const source = assets[token];
+  const imageToken = resolveImageToken(token, remote);
+  const source = assets[imageToken] || assets[String(remote || "").trim()];
   if (!source || Array.isArray(source)) return `<div class="media-missing">${escapeHtml(altText || "图片素材")}暂时不可用</div>`;
-  return `<figure class="media-card"><img loading="lazy" decoding="async" src="${escapeHtml(source)}" alt="${escapeHtml(altText || "创作图片")}" /><figcaption class="media-caption">${escapeHtml(altText || "图片素材")}</figcaption></figure>`;
+  return `<figure class="media-card"><img data-asset-image="true" data-asset-src="${escapeHtml(source)}" loading="lazy" decoding="async" src="${escapeHtml(source)}" alt="${escapeHtml(altText || "创作图片")}" /><figcaption class="media-caption">${escapeHtml(altText || "图片素材")}</figcaption></figure>`;
 }
 
 function formatBytes(value) {
@@ -405,7 +414,7 @@ function renderMarkdown(markdown, assets) {
     const remote = attr(attrs, "src");
     const altText = attr(attrs, "alt");
     if (!token && !remote) return "";
-    const remoteToken = token || (remote.match(/\/file\/([A-Za-z0-9_-]+)/) || [])[1] || "";
+    const remoteToken = resolveImageToken(token, remote);
     return marker(imageMarkup(remoteToken, altText, remote, assets));
   });
   source = source.replace(/!\[([^\]]*)\]\((https?:\/\/feishu\.cn\/file\/([^\)]+))\)/g, (_, altText, remote, token) => marker(imageMarkup(token, altText, remote, assets)));
@@ -950,12 +959,30 @@ function renderDoc(id, sectionId = "") {
   } else {
     page.innerHTML = article;
   }
+  hydrateArticleImages();
   hydrateChunkedVideos();
   if (isSkillChapter) hydrateSkillLibrary();
   const target = sectionId ? document.getElementById(sectionId) : null;
   if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start", behavior: "smooth" }));
   else window.scrollTo({ top: 0, behavior: "smooth" });
 }
+function hydrateArticleImages() {
+  document.querySelectorAll("[data-asset-image]").forEach((image) => {
+    if (image.dataset.assetBound === "1") return;
+    image.dataset.assetBound = "1";
+    const source = image.dataset.assetSrc || image.currentSrc || image.src || "";
+    let retryCount = 0;
+    image.addEventListener("error", () => {
+      if (!source || retryCount >= 2) return;
+      retryCount += 1;
+      image.src = source + (source.includes("?") ? "&" : "?") + "retry=" + retryCount;
+    });
+    image.addEventListener("load", () => {
+      image.closest(".media-card")?.classList.add("is-image-ready");
+    });
+  });
+}
+
 function hydrateChunkedVideos() {
   document.querySelectorAll("video[data-parts]").forEach((video) => {
     let loading = false;
