@@ -710,8 +710,27 @@ function hydrateStandaloneHome() {
   });
 }
 
+function mountHomePage() {
+  state.query = "";
+  setCrumbs("home");
+  toggleStandaloneHomeStyles(true);
+  document.body.classList.remove("gallery-mode", "section-mode", "detail-mode");
+  document.body.classList.add("hero-mode", "home-mode");
+  page.innerHTML = HERO_PAGE_HTML + STANDALONE_HOME_BELOW_HERO_HTML;
+  if (state.data) hydrateStandaloneHome();
+  const menuButton = page.querySelector("[data-hero-menu]");
+  if (menuButton) menuButton.addEventListener("click", () => { location.hash = "knowledge"; });
+  const video = page.querySelector(".wave-hero-video");
+  if (video) video.play().catch(() => {});
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
 function renderHome() {
   state.active = "home";
+  if (!state.data) {
+    mountHomePage();
+    return;
+  }
   const docs = filteredDocs();
   const totalsValue = totals();
   if (state.query) {
@@ -722,18 +741,7 @@ function renderHome() {
     renderSearchHome(docs, totalsValue);
     return;
   }
-  state.query = "";
-  setCrumbs("home");
-  toggleStandaloneHomeStyles(true);
-  document.body.classList.remove("gallery-mode", "section-mode", "detail-mode");
-  document.body.classList.add("hero-mode", "home-mode");
-  page.innerHTML = HERO_PAGE_HTML + STANDALONE_HOME_BELOW_HERO_HTML;
-  hydrateStandaloneHome();
-  const menuButton = page.querySelector("[data-hero-menu]");
-  if (menuButton) menuButton.addEventListener("click", () => { location.hash = "knowledge"; });
-  const video = page.querySelector(".wave-hero-video");
-  if (video) video.play().catch(() => {});
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  mountHomePage();
 }
 function renderCard(doc, index) {
   const childCount = childrenOf(doc.id).length;
@@ -918,7 +926,7 @@ function hydrateChunkedVideos() {
           await video.play();
         }
       } catch {
-        showToast("视频加载失败，请稍后重试");
+        if (announce) showToast("视频加载失败，请稍后重试");
         loading = false;
       }
     };
@@ -990,5 +998,9 @@ if (galleryLightbox) {
   });
 }
 
-if (!location.hash) renderHome();
+if (!location.hash) {
+  renderHome();
+} else {
+  page.innerHTML = `<div class="empty">正在加载创作内容…</div>`;
+}
 fetch("data.json").then((response) => response.json()).then((data) => { state.data = applyContentPlan(data); route(); }).catch(() => { page.innerHTML = `<div class="empty">创作内容加载失败，请稍后刷新。</div>`; showToast("内容加载失败"); });
