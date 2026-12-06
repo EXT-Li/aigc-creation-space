@@ -1,17 +1,21 @@
 const state = { data: null, query: "", active: "home", galleryItems: null };
 const STANDALONE_HOME_HTML = "<div class=\"landing-home\">\n            <section class=\"landing-hero\" id=\"home-hero\">\n              <div class=\"landing-nav\">\n                <a class=\"landing-logo\" href=\"#home-hero\"><span class=\"landing-logo-mark\">L</span><span><strong>LUCIAN AIGC</strong><small>CREATION COMMUNITY</small></span></a>\n                <nav class=\"landing-links\"><a href=\"#home-path\">路径</a><a href=\"#home-method\">方法</a><a href=\"#home-cases\">案例</a><a href=\"#home-resources\">资源</a></nav>\n                <span class=\"landing-status\">AIGC VISUAL CREATION</span>\n              </div>\n              <div class=\"landing-hero-grid\">\n                <div class=\"landing-hero-copy\">\n                  <p class=\"landing-kicker\">AIGC VISUAL CREATION / 2026</p>\n                  <h1><span>让灵感</span><span>成为画面</span></h1>\n                  <p class=\"landing-hero-deck\">从工具选择、视觉基础、图片生成，到视频导演、提示词、风格与案例，把创作想法推进成可执行的视觉结果。</p>\n                  <div class=\"landing-actions\"><a class=\"landing-primary\" href=\"#home-path\">浏览创作路径 <span>↘</span></a></div>\n                </div>\n                <div class=\"hero-collage\">\n                  <div class=\"hero-collage-card hero-collage-1\"><img loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" src=\"media/hero-scene-01.webp?v=20261119\" alt=\"桃花水乡场景\" /></div>\n                  <div class=\"hero-collage-card hero-collage-2\"><img loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" src=\"media/hero-scene-02.webp?v=20261119\" alt=\"雪景庭院场景\" /></div>\n                  <div class=\"hero-collage-card hero-collage-3\"><img loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" src=\"media/hero-scene-03.webp?v=20261119\" alt=\"白狐与人物角色\" /></div>\n                  <div class=\"hero-collage-card hero-collage-4\"><img loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" src=\"media/hero-scene-04.webp?v=20261119\" alt=\"奇幻角色场景\" /></div>\n                  <div class=\"hero-collage-card hero-collage-5\"><img loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" src=\"media/hero-scene-05.webp?v=20261119\" alt=\"云海山水场景\" /></div>\n                </div>\n              </div>\n              <div class=\"landing-hero-foot\"><span>从入门到进阶</span><span>工具 · 视觉 · 镜头 · 资源</span><span>SCROLL TO EXPLORE ↓</span></div>\n            </section>\n\n            <section class=\"home-marquee-section\" id=\"home-library\">\n              <div class=\"home-section-label\"><span>01 / VISUAL INPUT</span><span>用案例理解结果</span></div>\n              <div class=\"home-marquee-row marquee-right\"><div class=\"home-marquee-track\">\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-01.webp?v=20261119\" alt=\"视觉输入素材 01\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-02.webp?v=20261119\" alt=\"视觉输入素材 02\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-03.webp?v=20261119\" alt=\"视觉输入素材 03\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-04.webp?v=20261119\" alt=\"视觉输入素材 04\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-05.webp?v=20261119\" alt=\"视觉输入素材 05\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-06.webp?v=20261119\" alt=\"视觉输入素材 06\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-07.webp?v=20261119\" alt=\"视觉输入素材 07\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-08.webp?v=20261119\" alt=\"视觉输入素材 08\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-09.webp?v=20261119\" alt=\"视觉输入素材 09\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-10.webp?v=20261119\" alt=\"视觉输入素材 10\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-11.webp?v=20261119\" alt=\"视觉输入素材 11\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-12.webp?v=20261119\" alt=\"视觉输入素材 12\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-13.webp?v=20261119\" alt=\"视觉输入素材 13\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-14.webp?v=20261119\" alt=\"视觉输入素材 14\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-15.webp?v=20261119\" alt=\"视觉输入素材 15\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-16.webp?v=20261119\" alt=\"视觉输入素材 16\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-17.webp?v=20261119\" alt=\"视觉输入素材 17\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-18.webp?v=20261119\" alt=\"视觉输入素材 18\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-19.webp?v=20261119\" alt=\"视觉输入素材 19\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-20.webp?v=20261119\" alt=\"视觉输入素材 20\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-21.webp?v=20261119\" alt=\"视觉输入素材 21\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-22.webp?v=20261119\" alt=\"视觉输入素材 22\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-23.webp?v=20261119\" alt=\"视觉输入素材 23\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-24.webp?v=20261119\" alt=\"视觉输入素材 24\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-25.webp?v=20261119\" alt=\"视觉输入素材 25\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-01.webp?v=20261119\" alt=\"视觉输入素材 01\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-02.webp?v=20261119\" alt=\"视觉输入素材 02\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-03.webp?v=20261119\" alt=\"视觉输入素材 03\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-04.webp?v=20261119\" alt=\"视觉输入素材 04\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-05.webp?v=20261119\" alt=\"视觉输入素材 05\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-06.webp?v=20261119\" alt=\"视觉输入素材 06\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-07.webp?v=20261119\" alt=\"视觉输入素材 07\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-08.webp?v=20261119\" alt=\"视觉输入素材 08\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-09.webp?v=20261119\" alt=\"视觉输入素材 09\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-10.webp?v=20261119\" alt=\"视觉输入素材 10\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-11.webp?v=20261119\" alt=\"视觉输入素材 11\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-12.webp?v=20261119\" alt=\"视觉输入素材 12\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-13.webp?v=20261119\" alt=\"视觉输入素材 13\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-14.webp?v=20261119\" alt=\"视觉输入素材 14\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-15.webp?v=20261119\" alt=\"视觉输入素材 15\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-16.webp?v=20261119\" alt=\"视觉输入素材 16\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-17.webp?v=20261119\" alt=\"视觉输入素材 17\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-18.webp?v=20261119\" alt=\"视觉输入素材 18\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-19.webp?v=20261119\" alt=\"视觉输入素材 19\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-20.webp?v=20261119\" alt=\"视觉输入素材 20\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-21.webp?v=20261119\" alt=\"视觉输入素材 21\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-22.webp?v=20261119\" alt=\"视觉输入素材 22\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-23.webp?v=20261119\" alt=\"视觉输入素材 23\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-24.webp?v=20261119\" alt=\"视觉输入素材 24\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-25.webp?v=20261119\" alt=\"视觉输入素材 25\" /></div>\n              </div></div>\n              <div class=\"home-marquee-row marquee-left\"><div class=\"home-marquee-track\">\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-25.webp?v=20261119\" alt=\"视觉输入素材 25\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-24.webp?v=20261119\" alt=\"视觉输入素材 24\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-23.webp?v=20261119\" alt=\"视觉输入素材 23\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-22.webp?v=20261119\" alt=\"视觉输入素材 22\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-21.webp?v=20261119\" alt=\"视觉输入素材 21\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-20.webp?v=20261119\" alt=\"视觉输入素材 20\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-19.webp?v=20261119\" alt=\"视觉输入素材 19\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-18.webp?v=20261119\" alt=\"视觉输入素材 18\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-17.webp?v=20261119\" alt=\"视觉输入素材 17\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-16.webp?v=20261119\" alt=\"视觉输入素材 16\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-15.webp?v=20261119\" alt=\"视觉输入素材 15\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-14.webp?v=20261119\" alt=\"视觉输入素材 14\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-13.webp?v=20261119\" alt=\"视觉输入素材 13\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-12.webp?v=20261119\" alt=\"视觉输入素材 12\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-11.webp?v=20261119\" alt=\"视觉输入素材 11\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-10.webp?v=20261119\" alt=\"视觉输入素材 10\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-09.webp?v=20261119\" alt=\"视觉输入素材 09\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-08.webp?v=20261119\" alt=\"视觉输入素材 08\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-07.webp?v=20261119\" alt=\"视觉输入素材 07\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-06.webp?v=20261119\" alt=\"视觉输入素材 06\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-05.webp?v=20261119\" alt=\"视觉输入素材 05\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-04.webp?v=20261119\" alt=\"视觉输入素材 04\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-03.webp?v=20261119\" alt=\"视觉输入素材 03\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-02.webp?v=20261119\" alt=\"视觉输入素材 02\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-01.webp?v=20261119\" alt=\"视觉输入素材 01\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-25.webp?v=20261119\" alt=\"视觉输入素材 25\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-24.webp?v=20261119\" alt=\"视觉输入素材 24\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-23.webp?v=20261119\" alt=\"视觉输入素材 23\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-22.webp?v=20261119\" alt=\"视觉输入素材 22\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-21.webp?v=20261119\" alt=\"视觉输入素材 21\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-20.webp?v=20261119\" alt=\"视觉输入素材 20\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-19.webp?v=20261119\" alt=\"视觉输入素材 19\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-18.webp?v=20261119\" alt=\"视觉输入素材 18\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-17.webp?v=20261119\" alt=\"视觉输入素材 17\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-16.webp?v=20261119\" alt=\"视觉输入素材 16\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-15.webp?v=20261119\" alt=\"视觉输入素材 15\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-14.webp?v=20261119\" alt=\"视觉输入素材 14\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-13.webp?v=20261119\" alt=\"视觉输入素材 13\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-12.webp?v=20261119\" alt=\"视觉输入素材 12\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-11.webp?v=20261119\" alt=\"视觉输入素材 11\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-10.webp?v=20261119\" alt=\"视觉输入素材 10\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-09.webp?v=20261119\" alt=\"视觉输入素材 09\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-08.webp?v=20261119\" alt=\"视觉输入素材 08\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-07.webp?v=20261119\" alt=\"视觉输入素材 07\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-06.webp?v=20261119\" alt=\"视觉输入素材 06\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-05.webp?v=20261119\" alt=\"视觉输入素材 05\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-04.webp?v=20261119\" alt=\"视觉输入素材 04\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-03.webp?v=20261119\" alt=\"视觉输入素材 03\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-02.webp?v=20261119\" alt=\"视觉输入素材 02\" /></div>\n                <div class=\"home-marquee-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/visual-input-01.webp?v=20261119\" alt=\"视觉输入素材 01\" /></div>\n              </div></div>\n            </section>\n\n            <section class=\"home-intro-section\" id=\"home-about\"><div class=\"home-section-label\"><span>02 / WHY THIS COMMUNITY</span><span>把复杂创作拆成可执行动作</span></div><div class=\"home-intro-grid\"><h2>不只学习工具<br /><em>更要学会做出判断</em></h2><div class=\"home-intro-copy\"><p>好的 AIGC 作品来自目标、视觉语言、工具分工和迭代方法的共同作用。这里把图片、视频、提示词、分镜、角色、场景和风格放进一条连续路径。</p><p>你可以从一个具体目标开始，先看懂，再复制，最后把方法变成自己的创作习惯。</p><a class=\"text-link\" href=\"#home-path\">浏览学习路径 <span>↗</span></a></div></div></section>\n\n            <section class=\"home-path-section\" id=\"home-path\"><div class=\"home-section-label\"><span>03 / LEARNING PATH</span><span>从 START 到 ADVANCED</span></div><div class=\"home-section-heading\"><h2>你的创作路径</h2><p>8 个模块，按学习难度自然递进。</p></div><div class=\"path-grid\">\n              <a class=\"path-card\" href=\"#home-method\">\n                <div class=\"path-card-top\"><span class=\"path-index\">1</span><span class=\"path-stage\">START</span></div>\n                <div class=\"path-card-main path-card-main-text\"><div class=\"path-card-copy\"><h3>新手起步</h3><p>先建立创作地图，理解从目标到结果的基本路径。</p></div></div>\n                <div class=\"path-card-foot\"><span>建立基础</span></div>\n              </a>\n              <a class=\"path-card\" href=\"#home-method\">\n                <div class=\"path-card-top\"><span class=\"path-index\">2</span><span class=\"path-stage\">TOOLS</span></div>\n                <div class=\"path-card-main\"><div class=\"path-card-copy\"><h3>AI工具全景与玩法</h3><p>认识图片、视频和辅助工具，学会按目标做选择。</p></div><div class=\"path-card-gallery\" aria-label=\"AI工具全景与玩法展示图片\"><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-02-01.webp?v=20261119\" alt=\"AI工具全景与玩法展示图 01\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-02-02.webp?v=20261119\" alt=\"AI工具全景与玩法展示图 02\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-02-03.webp?v=20261119\" alt=\"AI工具全景与玩法展示图 03\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-02-04.webp?v=20261119\" alt=\"AI工具全景与玩法展示图 04\" /></div></div></div>\n                <div class=\"path-card-foot\"><span>工具判断</span></div>\n              </a>\n              <a class=\"path-card\" href=\"#home-method\">\n                <div class=\"path-card-top\"><span class=\"path-index\">3</span><span class=\"path-stage\">VISION</span></div>\n                <div class=\"path-card-main\"><div class=\"path-card-copy\"><h3>视觉基础与图片生成</h3><p>从主体、空间、构图、色彩和光影理解画面。</p></div><div class=\"path-card-gallery\" aria-label=\"视觉基础与图片生成展示图片\"><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-03-01.webp?v=20261119\" alt=\"视觉基础与图片生成展示图 01\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-03-02.webp?v=20261119\" alt=\"视觉基础与图片生成展示图 02\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-03-03.webp?v=20261119\" alt=\"视觉基础与图片生成展示图 03\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-03-04.webp?v=20261119\" alt=\"视觉基础与图片生成展示图 04\" /></div></div></div>\n                <div class=\"path-card-foot\"><span>视觉基础</span></div>\n              </a>\n              <a class=\"path-card\" href=\"#home-method\">\n                <div class=\"path-card-top\"><span class=\"path-index\">4</span><span class=\"path-stage\">MOTION</span></div>\n                <div class=\"path-card-main\"><div class=\"path-card-copy\"><h3>AI视频与导演思维</h3><p>把静态画面推进成动作、镜头和连续片段。</p></div><div class=\"path-card-gallery\" aria-label=\"AI视频与导演思维展示图片\"><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-04-01.webp?v=20261119\" alt=\"AI视频与导演思维展示图 01\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-04-02.webp?v=20261119\" alt=\"AI视频与导演思维展示图 02\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-04-03.webp?v=20261119\" alt=\"AI视频与导演思维展示图 03\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-04-04.webp?v=20261119\" alt=\"AI视频与导演思维展示图 04\" /></div></div></div>\n                <div class=\"path-card-foot\"><span>镜头表达</span></div>\n              </a>\n              <a class=\"path-card\" href=\"#home-method\">\n                <div class=\"path-card-top\"><span class=\"path-index\">5</span><span class=\"path-stage\">PROMPT</span></div>\n                <div class=\"path-card-main\"><div class=\"path-card-copy\"><h3>提示词库</h3><p>多种持续更新的skill，覆盖图片、视频与创作流程，帮助你整理出可复用的指令。</p></div><div class=\"path-card-gallery\" aria-label=\"提示词库展示图片\"><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-05-01.webp?v=20261119\" alt=\"提示词库展示图 01\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-05-02.webp?v=20261119\" alt=\"提示词库展示图 02\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-05-03.webp?v=20261119\" alt=\"提示词库展示图 03\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-05-04.webp?v=20261119\" alt=\"提示词库展示图 04\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-05-05.webp?v=20261119\" alt=\"提示词库展示图 05\" /></div></div></div>\n                <div class=\"path-card-foot\"><span>表达复用</span></div>\n              </a>\n              <a class=\"path-card\" href=\"#home-method\">\n                <div class=\"path-card-top\"><span class=\"path-index\">6</span><span class=\"path-stage\">METHOD</span></div>\n                <div class=\"path-card-main\"><div class=\"path-card-copy\"><h3>AIGC影像创作方法论</h3><p>建立从 brief、生成、迭代到交付的工作闭环。</p></div><div class=\"path-card-gallery\" aria-label=\"AIGC影像创作方法论展示图片\"><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-06-01.webp?v=20261119\" alt=\"AIGC影像创作方法论展示图 01\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-06-02.webp?v=20261119\" alt=\"AIGC影像创作方法论展示图 02\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-06-03.webp?v=20261119\" alt=\"AIGC影像创作方法论展示图 03\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-06-04.webp?v=20261119\" alt=\"AIGC影像创作方法论展示图 04\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-06-05.webp?v=20261119\" alt=\"AIGC影像创作方法论展示图 05\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-06-06.webp?v=20261119\" alt=\"AIGC影像创作方法论展示图 06\" /></div></div></div>\n                <div class=\"path-card-foot\"><span>稳定工作流</span></div>\n              </a>\n              <a class=\"path-card\" href=\"#home-cases\">\n                <div class=\"path-card-top\"><span class=\"path-index\">7</span><span class=\"path-stage\">STYLE</span></div>\n                <div class=\"path-card-main\"><div class=\"path-card-copy\"><h3>视觉风格与画面语言</h3><p>找到可持续的视觉方向，提升系列作品的一致性。</p></div><div class=\"path-card-gallery\" aria-label=\"视觉风格与画面语言展示图片\"><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-07-01.webp?v=20261119\" alt=\"视觉风格与画面语言展示图 01\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-07-02.webp?v=20261119\" alt=\"视觉风格与画面语言展示图 02\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-07-03.webp?v=20261119\" alt=\"视觉风格与画面语言展示图 03\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-07-04.webp?v=20261119\" alt=\"视觉风格与画面语言展示图 04\" /></div><div class=\"path-gallery-tile\"><img loading=\"eager\" decoding=\"async\" src=\"media/path-07-05.webp?v=20261119\" alt=\"视觉风格与画面语言展示图 05\" /></div></div></div>\n                <div class=\"path-card-foot\"><span>风格建立</span></div>\n              </a>\n              <a class=\"path-card\" href=\"#home-resources\">\n                <div class=\"path-card-top\"><span class=\"path-index\">8</span><span class=\"path-stage\">CASES</span></div>\n                <div class=\"path-card-main path-card-main-text\"><div class=\"path-card-copy\"><h3>创作资源</h3><p>把前面的工具、视觉与方法串联起来，形成可持续的创作流程。</p></div></div>\n                <div class=\"path-card-foot\"><span>深入实践</span></div>\n              </a>\n            </div></section>\n\n            <section class=\"home-method-section\" id=\"home-method\"><div class=\"home-section-label\"><span>04 / WORKFLOW</span><span>每次创作都能复用</span></div><div class=\"method-heading\"><h2>从想法到成片</h2><p>把一次灵感拆成四个阶段，减少盲目试错。</p></div><div class=\"method-grid\"><div class=\"method-step\"><span>01</span><h3>理解目标</h3><p>明确受众、画幅、交付形式和最不能出错的内容。</p></div><div class=\"method-step\"><span>02</span><h3>建立视觉</h3><p>拆解主体、空间、构图、色彩、材质、光影与动作。</p></div><div class=\"method-step\"><span>03</span><h3>生成与迭代</h3><p>选择工具，一次只调整一个变量，保留每轮结果。</p></div><div class=\"method-step\"><span>04</span><h3>验收与沉淀</h3><p>用检查点复盘，把有效提示词、案例和资产留下来。</p></div></div></section>\n\n            <section class=\"home-cases-section\" id=\"home-cases\"><div class=\"home-section-label\"><span>05 / SELECTED CASES</span><span>从真实案例中学习</span></div><div class=\"home-section-heading\"><h2>创作案例（持续更新）</h2><p>拆解技能特效、AI 打斗视频与人物设计的实际过程。</p></div><div class=\"case-grid\">\n              <div class=\"case-card\"><div class=\"case-card-head\"><span class=\"case-number\">01</span><span class=\"case-type\">技能特效</span><span class=\"case-arrow\">✦</span></div><div class=\"case-card-copy\"><h3>AIGC——技能特效篇</h3><p>拆解技能特效的视觉构成、能量形态与镜头表现，让创意更容易落地。</p></div><div class=\"case-card-media\"><img loading=\"eager\" decoding=\"async\" src=\"media/case-cover-skill.webp?v=20261119\" alt=\"AIGC——技能特效篇\" /></div></div>\n              <div class=\"case-card\"><div class=\"case-card-head\"><span class=\"case-number\">02</span><span class=\"case-type\">视频拆解</span><span class=\"case-arrow\">✦</span></div><div class=\"case-card-copy\"><h3>AI打斗视频拆解</h3><p>从角色动作、力量反馈和镜头节奏出发，拆解 AI 打斗视频的制作思路。</p></div><div class=\"case-card-media\"><img loading=\"eager\" decoding=\"async\" src=\"media/case-cover-fight.webp?v=20261119\" alt=\"AI打斗视频拆解\" /></div></div>\n              <div class=\"case-card\"><div class=\"case-card-head\"><span class=\"case-number\">03</span><span class=\"case-type\">人物设计</span><span class=\"case-arrow\">✦</span></div><div class=\"case-card-copy\"><h3>人物设计流程</h3><p>从人物定位、造型设计到视觉统一，梳理角色创作的完整流程。</p></div><div class=\"case-card-media\"><img loading=\"eager\" decoding=\"async\" src=\"media/case-cover-character.webp?v=20261119\" alt=\"人物设计流程\" /></div></div>\n            </div></section>\n\n            <section class=\"home-resources-section\" id=\"home-resources\">\n              <div class=\"resource-hero\">\n                <p class=\"landing-kicker\">06 / CREATION COMMUNITY</p>\n                <h2>把方法<br />留在身边<br /><span>让创作有迹可循</span></h2>\n                <p>一个围绕 AIGC 影像创作整理的资源型社群。这里收集 AI 出图技巧、AI 视频拆解、提示词与创作资源，也保留影视创作、美学、分镜设计和剧本创作等资料包。群公告按主题整理好入口，需要时可以回来查一查、试一试，再继续完成自己的作品。</p>\n                <div class=\"resource-tags\" aria-label=\"社群内容分类\"><span>出图技巧</span><span>视频拆解</span><span>提示词资源</span><span>影视资料包</span></div>\n                <a class=\"landing-primary\" href=\"#home-path\">先看看创作路径 <span>↗</span></a>\n              </div>\n              <div class=\"resource-stats\" aria-label=\"社群资源索引\">\n                <div><span class=\"resource-card-index\">01</span><div class=\"resource-card-copy\"><strong>AI 出图</strong><span>构图、光影、风格与提示词，边看边试。</span></div><span class=\"resource-card-tag\">IMAGE / PRACTICE</span></div>\n                <div><span class=\"resource-card-index\">02</span><div class=\"resource-card-copy\"><strong>AI 视频</strong><span>镜头、动作、节奏与连续性的制作拆解。</span></div><span class=\"resource-card-tag\">VIDEO / BREAKDOWN</span></div>\n                <div><span class=\"resource-card-index\">03</span><div class=\"resource-card-copy\"><strong>创作资源</strong><span>Skill、图片提示词、视频提示词与 MJ 风格参数。</span></div><span class=\"resource-card-tag\">TOOLS / PROMPTS</span></div>\n                <div><span class=\"resource-card-index\">04</span><div class=\"resource-card-copy\"><strong>AIGC 资料包</strong><span>影视创作、美学、分镜设计与剧本创作等资料。</span></div><span class=\"resource-card-tag\">FILM / STUDY PACK</span></div>\n              </div>\n            </section>\n            <footer class=\"landing-footer\"><span>LUCIAN AIGC / CREATION COMMUNITY</span><span>MAKE IDEAS MOVE.</span><a href=\"#home-hero\">回到顶部 ↑</a></footer>\n          </div>";
+const STANDALONE_HOME_BELOW_HERO_HTML = STANDALONE_HOME_HTML
+  .replace(/<section class="landing-hero"[\s\S]*?<\/section>\s*/, "")
+  .replace('class="landing-home"', 'class="landing-home combined-home-content"');
 
 function toggleStandaloneHomeStyles(enabled) {
   const style = document.getElementById("standalone-home-style");
   if (style) style.disabled = !enabled;
 }
 const HERO_MEDIA = {"video":"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4","poster":"media/hero-scene-01.webp"};
-const HERO_PAGE_HTML = "<div class=\"wave-hero\" id=\"wave-hero\">\n  <video class=\"wave-hero-video\" autoplay muted loop playsinline preload=\"metadata\" poster=\"media/hero-scene-01.webp\" aria-hidden=\"true\">\n    <source src=\"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4\" type=\"video/mp4\" />\n  </video>\n  <div class=\"wave-hero-scrim\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-grain\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-shell\">\n    <header class=\"wave-hero-header\">\n      <a class=\"wave-hero-logo\" href=\"#hero\" aria-label=\"AIGC 创作空间首页\">\n        <span class=\"wave-hero-mark\">L</span>\n        <span><strong>AIGC</strong><small>创作空间</small></span>\n      </a>\n      <nav class=\"wave-hero-nav\" aria-label=\"Hero 导航\">\n        <a href=\"#home\">创作路径</a>\n        <a href=\"#gallery\">作品画廊</a>\n        <a class=\"wave-hero-pill\" href=\"#home\">进入创作空间</a>\n      </nav>\n      <button class=\"wave-hero-menu\" type=\"button\" data-hero-menu aria-label=\"进入创作空间\">☰</button>\n    </header>\n    <main class=\"wave-hero-center\">\n      <p class=\"wave-hero-badge\">AIGC VISUAL CREATION / 2026</p>\n      <h1>让灵感<br /><em>成为画面</em></h1>\n      <p class=\"wave-hero-lede\">从工具、视觉、镜头到资源，把创作想法推进成可执行的视觉结果。</p>\n      <div class=\"wave-hero-actions\">\n        <a class=\"wave-hero-primary\" href=\"#home\">进入创作空间 <span>↗</span></a>\n        <a class=\"wave-hero-ghost\" href=\"#gallery\">浏览作品画廊 <span>↗</span></a>\n      </div>\n    </main>\n    <footer class=\"wave-hero-footer\">\n      <span>视觉 · 视频 · 提示词 · 资源</span>\n      <span class=\"wave-hero-footer-line\"></span>\n      <span>SCROLL TO EXPLORE ↓</span>\n    </footer>\n  </div>\n</div>";
-
+const HERO_PAGE_HTML = "<div class=\"wave-hero\" id=\"wave-hero\">\n  <video class=\"wave-hero-video\" autoplay muted loop playsinline preload=\"metadata\" poster=\"media/hero-scene-01.webp\" aria-hidden=\"true\">\n    <source src=\"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4\" type=\"video/mp4\" />\n  </video>\n  <div class=\"wave-hero-scrim\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-grain\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-shell\">\n    <header class=\"wave-hero-header\">\n      <a class=\"wave-hero-logo\" href=\"#home\" aria-label=\"AIGC 创作空间首页\">\n        <span class=\"wave-hero-mark\">L</span>\n        <span><strong>AIGC</strong><small>创作空间</small></span>\n      </a>\n      <nav class=\"wave-hero-nav\" aria-label=\"网站导航\"><a href=\"#home\">首页</a><a href=\"#knowledge\">知识库专区</a><a href=\"#cases\">案例教学专区</a><a href=\"#gallery\">画廊</a></nav>\n      <button class=\"wave-hero-menu\" type=\"button\" data-hero-menu aria-label=\"打开网站导航\">☰</button>\n    </header>\n    <main class=\"wave-hero-center\">\n      <p class=\"wave-hero-badge\">AIGC VISUAL CREATION / 2026</p>\n      <h1>让灵感<br /><em>成为画面</em></h1>\n      <p class=\"wave-hero-lede\">从工具、视觉、镜头到资源，把创作想法推进成可执行的视觉结果。</p>\n      <div class=\"wave-hero-actions\"><a class=\"wave-hero-primary\" href=\"#knowledge\">进入AIGC创作空间 <span>↗</span></a></div>\n    </main>\n    <footer class=\"wave-hero-footer\">\n      <span>视觉 · 视频 · 提示词 · 资源</span>\n      <span class=\"wave-hero-footer-line\"></span>\n      <span>SCROLL TO EXPLORE ↓</span>\n    </footer>\n  </div>\n</div>";
 const page = document.getElementById("page");
 const sideNav = document.getElementById("side-nav");
 const searchInput = document.getElementById("search-input");
 const crumbHome = document.getElementById("crumb-home");
+const crumbKnowledge = document.getElementById("crumb-knowledge");
+const crumbCases = document.getElementById("crumb-cases");
 const crumbGallery = document.getElementById("crumb-gallery");
 const crumbExtra = document.getElementById("crumb-extra");
 const toast = document.getElementById("toast");
@@ -20,8 +24,10 @@ const galleryLightbox = document.getElementById("gallery-lightbox");
 
 function setCrumbs(mode, extraText = "") {
   document.body.classList.toggle("gallery-mode", mode === "gallery");
-  if (crumbHome) crumbHome.classList.toggle("is-current", mode === "home");
-  if (crumbGallery) crumbGallery.classList.toggle("is-current", mode === "gallery");
+  const crumbLinks = [crumbHome, crumbKnowledge, crumbCases, crumbGallery].filter(Boolean);
+  crumbLinks.forEach((link) => link.classList.remove("is-current"));
+  const current = mode === "knowledge" ? crumbKnowledge : mode === "cases" ? crumbCases : mode === "gallery" ? crumbGallery : crumbHome;
+  if (current) current.classList.add("is-current");
   if (!crumbExtra) return;
   const label = String(extraText || "").trim();
   if (!label) {
@@ -139,13 +145,12 @@ function openGalleryLightbox(item) {
 }
 
 function renderGallery() {
-  document.body.classList.remove("hero-mode");
+  document.body.classList.remove("hero-mode", "home-mode", "section-mode", "detail-mode");
   state.active = "gallery";
   toggleStandaloneHomeStyles(false);
-  document.body.classList.remove("home-mode");
+  document.body.classList.add("gallery-mode");
   setCrumbs("gallery");
   page.innerHTML = `<div class="gallery-wrap"><section class="gallery-hero"><p class="gallery-kicker">VISUAL PROMPT GALLERY</p><h1>画廊</h1><p>浏览画面、提示词与风格码。点击卡片放大查看，并可一键复制提示词或风格码。</p></section><div class="gallery-grid" id="gallery-grid"><div class="gallery-loading">正在载入画廊…</div></div></div>`;
-  renderNav();
   window.scrollTo({ top: 0, behavior: "smooth" });
   loadGalleryItems().then((items) => {
     if (state.active !== "gallery") return;
@@ -498,21 +503,21 @@ function stripDuplicateHeading(markdown, title) {
   return lines.join("\n");
 }
 
-function renderChapterMap(children, parentId, inlineChildren = true) {
+function renderChapterMap(children, parentId, inlineChildren = true, routePrefix = "") {
   if (!children.length) return "";
   const links = children.map((child, index) => {
-    const href = inlineChildren ? `#doc=${encodeURIComponent(parentId)}&section=${encodeURIComponent(sectionAnchor(child.id))}` : `#doc=${encodeURIComponent(child.id)}`;
+    const href = routePrefix ? "#" + routePrefix + "&section=" + encodeURIComponent(sectionAnchor(child.id)) : (inlineChildren ? `#doc=${encodeURIComponent(parentId)}&section=${encodeURIComponent(sectionAnchor(child.id))}` : `#doc=${encodeURIComponent(child.id)}`);
     return `<a class="chapter-link" href="${href}"><span class="chapter-number">${String(index + 1).padStart(2, "0")}</span><span class="chapter-link-copy"><strong>${escapeHtml(child.title)}</strong><small>${escapeHtml(child.summary || "打开这一节，继续阅读方法与案例")}</small></span><span class="chapter-link-arrow">↗</span></a>`;
   }).join("");
   return `<section class="chapter-map"><div class="chapter-map-head"><div><p class="chapter-kicker">READING PATH</p><h2>本章路线</h2><p>每个子章节都和正文、图片、视频与案例关联在同一阅读页面。</p></div><span class="chapter-map-count">${children.length} 个子章节</span></div><div class="chapter-map-grid">${links}</div></section>`;
 }
 
-function renderEmbeddedDoc(doc, level, ancestors) {
+function renderEmbeddedDoc(doc, level, ancestors, routePrefix = "") {
   const lineage = ancestors || [];
   if (lineage.includes(doc.id)) return "";
   const children = childrenOf(doc.id);
   const body = renderMarkdown(stripDuplicateHeading(doc.markdown, doc.title), state.data.assets || {});
-  const childContent = children.length ? `<div class="embedded-children">${renderChapterMap(children, doc.id)}${children.map((child) => renderEmbeddedDoc(child, (level || 1) + 1, [...lineage, doc.id])).join("")}</div>` : "";
+  const childContent = children.length ? `<div class="embedded-children">${renderChapterMap(children, doc.id, true, routePrefix)}${children.map((child) => renderEmbeddedDoc(child, (level || 1) + 1, [...lineage, doc.id], routePrefix)).join("")}</div>` : "";
   const mediaCount = (doc.imageCount || 0) + (doc.videoCount || 0);
   return `<section id="${sectionAnchor(doc.id)}" class="embedded-doc embedded-level-${Math.min(level || 1, 3)}"><header class="embedded-head"><div><span class="tag">${escapeHtml(doc.category || "创作章节")}</span><h2>${escapeHtml(doc.title)}</h2><p>${escapeHtml(doc.summary || "")}</p></div><div class="embedded-meta"><span>${mediaCount ? `${mediaCount} 项素材` : "正文"}</span>${children.length ? `<span>${children.length} 个下级</span>` : ""}</div></header><div class="article-body embedded-body">${body}</div>${childContent}</section>`;
 }
@@ -529,6 +534,94 @@ function filteredDocs() {
 
 function totals() {
   return state.data.documents.reduce((acc, doc) => ({ docs: acc.docs + 1, images: acc.images + (doc.imageCount || 0), videos: acc.videos + (doc.videoCount || 0) }), { docs: 0, images: 0, videos: 0 });
+}
+
+
+const KNOWLEDGE_ROOT_IDS = [
+  "doc-KaEkwOp4hi9gbckzzlOc10EJnNb",
+  "doc-ZahNwxKLLiFMf4kdVNRcQxCvnZp",
+  "doc-B12Mw8QdDi9IgskpuH3c1y4xnFh",
+  "doc-USRpwcMOOind8gkrm8YcAhW9nk4",
+  "doc-V3LdwQNRbiK0NwkE7nFcfpt2nPA",
+  "doc-EJ5kwHf7aivUNAkp42pcPIYxnzb",
+  "doc-THldw2mPEipPnwkj6cYcYOy1nog"
+];
+const CASE_ROOT_ID = "doc-Dulewx6EmitLqZkdRXkcBM5XnWv";
+
+function areaRootIds(kind) {
+  return kind === "cases" ? [CASE_ROOT_ID] : KNOWLEDGE_ROOT_IDS;
+}
+
+function areaForDoc(id) {
+  if (!state.data) return "";
+  const roots = new Set([...KNOWLEDGE_ROOT_IDS, CASE_ROOT_ID]);
+  let current = state.data.documents.find((doc) => doc.id === id);
+  const seen = new Set();
+  while (current && !seen.has(current.id)) {
+    if (roots.has(current.id)) return current.id === CASE_ROOT_ID ? "cases" : "knowledge";
+    seen.add(current.id);
+    current = state.data.documents.find((doc) => doc.id === current.parentId);
+  }
+  return "";
+}
+
+function areaDocuments(rootIds) {
+  const roots = new Set(rootIds);
+  return docsInOrder().filter((doc) => {
+    if (/版权与使用说明/i.test(String(doc.title || ""))) return false;
+    let current = doc;
+    const seen = new Set();
+    while (current && !seen.has(current.id)) {
+      if (roots.has(current.id)) return true;
+      seen.add(current.id);
+      current = state.data.documents.find((item) => item.id === current.parentId);
+    }
+    return false;
+  });
+}
+
+function renderAreaNav(kind, docs, roots, activeId) {
+  const title = kind === "cases" ? "案例教学专区" : "知识库专区";
+  const links = docs.map((doc) => {
+    const depth = Math.min(Math.max(0, Number(doc.depth || 1) - 1), 5);
+    const active = doc.id === activeId ? " is-active" : "";
+    const label = doc.title || "未命名内容";
+    return '<a class="section-rail-link depth-' + depth + active + '" href="#' + kind + '&section=' + encodeURIComponent(sectionAnchor(doc.id)) + '"><span>' + escapeHtml(label) + '</span></a>';
+  }).join("");
+  return '<aside class="section-rail" aria-label="' + title + '导航"><div class="section-rail-title">' + title + '</div><nav class="section-rail-links">' + links + '</nav></aside>';
+}
+
+function renderAreaPage(kind, sectionId = "") {
+  if (!state.data) return renderHome();
+  const roots = areaRootIds(kind);
+  const docs = areaDocuments(roots);
+  const activeId = String(sectionId || "").replace(/^embedded-/, "") || roots[0];
+  const title = kind === "cases" ? "案例教学专区" : "知识库专区";
+  const kicker = kind === "cases" ? "07 / SELECTED CASES" : "00—06 / CREATION KNOWLEDGE";
+  const intro = kind === "cases" ? "把原有案例、拆解与资源内容整理成一条可连续阅读的教学路径。" : "从新手起步到视觉风格与画面语言，按学习难度递进浏览全部内容。";
+  const content = roots.map((rootId) => {
+    const doc = state.data.documents.find((item) => item.id === rootId);
+    return doc ? renderEmbeddedDoc(doc, 1, [], kind) : "";
+  }).join("");
+  state.active = activeId;
+  toggleStandaloneHomeStyles(false);
+  document.body.classList.remove("hero-mode", "home-mode", "gallery-mode", "detail-mode");
+  document.body.classList.add("section-mode");
+  setCrumbs(kind);
+  page.innerHTML = '<div class="section-layout section-layout-' + kind + '"><main class="section-main"><header class="section-intro"><p class="section-kicker">' + kicker + '</p><h1>' + title + '</h1><p>' + intro + '</p><div class="section-intro-meta"><span>' + roots.length + ' 个主章节</span><span>' + docs.length + ' 个关联内容</span></div></header><div class="section-content">' + content + '</div></main>' + renderAreaNav(kind, docs, roots, activeId) + '</div>';
+  hydrateChunkedVideos();
+  if (kind === "cases") hydrateSkillLibrary();
+  const target = sectionId ? document.getElementById(sectionId) : document.getElementById(sectionAnchor(roots[0]));
+  if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start", behavior: "smooth" }));
+  else window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderKnowledge(sectionId = "") {
+  renderAreaPage("knowledge", sectionId);
+}
+
+function renderCases(sectionId = "") {
+  renderAreaPage("cases", sectionId);
 }
 
 function renderNav() {
@@ -566,19 +659,8 @@ function homePathCard(doc, index) {
 }
 
 function renderHero() {
-  state.active = "hero";
-  state.query = "";
-  toggleStandaloneHomeStyles(false);
-  document.body.classList.remove("home-mode", "gallery-mode");
-  document.body.classList.add("hero-mode");
-  setCrumbs("home");
-  page.innerHTML = HERO_PAGE_HTML;
-  const menuButton = page.querySelector("[data-hero-menu]");
-  if (menuButton) menuButton.addEventListener("click", () => { location.hash = "home"; });
-  const video = page.querySelector(".wave-hero-video");
-  if (video) video.play().catch(() => {});
+  renderHome();
 }
-
 function renderSearchHome(docs, totalsValue) {
   document.body.classList.remove("hero-mode");
   toggleStandaloneHomeStyles(false);
@@ -626,23 +708,29 @@ function hydrateStandaloneHome() {
 }
 
 function renderHome() {
-  document.body.classList.remove("hero-mode");
   state.active = "home";
   const docs = filteredDocs();
   const totalsValue = totals();
   if (state.query) {
     toggleStandaloneHomeStyles(false);
-    document.body.classList.remove("home-mode");
+    document.body.classList.remove("home-mode", "gallery-mode", "section-mode", "hero-mode");
+    document.body.classList.add("detail-mode");
     setCrumbs("home", "搜索：" + cleanCopy(state.query));
     renderSearchHome(docs, totalsValue);
     return;
   }
+  state.query = "";
   setCrumbs("home");
   toggleStandaloneHomeStyles(true);
-  document.body.classList.add("home-mode");
-  page.innerHTML = STANDALONE_HOME_HTML;
+  document.body.classList.remove("gallery-mode", "section-mode", "detail-mode");
+  document.body.classList.add("hero-mode", "home-mode");
+  page.innerHTML = HERO_PAGE_HTML + STANDALONE_HOME_BELOW_HERO_HTML;
   hydrateStandaloneHome();
-  renderNav();
+  const menuButton = page.querySelector("[data-hero-menu]");
+  if (menuButton) menuButton.addEventListener("click", () => { location.hash = "knowledge"; });
+  const video = page.querySelector(".wave-hero-video");
+  if (video) video.play().catch(() => {});
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }
 function renderCard(doc, index) {
   const childCount = childrenOf(doc.id).length;
@@ -770,14 +858,17 @@ function hydrateSkillLibrary() {
 }
 
 function renderDoc(id, sectionId = "") {
-  document.body.classList.remove("hero-mode");
-  toggleStandaloneHomeStyles(false);
-  document.body.classList.remove("home-mode");
   const doc = state.data.documents.find((item) => item.id === id);
   if (!doc) return renderHome();
+  const area = areaForDoc(id);
+  const roots = area ? areaRootIds(area) : [];
+  const areaDocs = area ? areaDocuments(roots) : [];
+  document.body.classList.remove("hero-mode", "home-mode", "gallery-mode", "section-mode", "detail-mode");
+  document.body.classList.add(area ? "section-mode" : "detail-mode");
+  toggleStandaloneHomeStyles(false);
   state.active = id;
-  setCrumbs("doc", cleanCopy(doc.title));
-  const pathParts = [];
+  setCrumbs(area || "home", cleanCopy(doc.title));
+  let pathParts = [];
   let current = doc;
   const seen = new Set();
   while (current && !seen.has(current.id)) {
@@ -789,17 +880,21 @@ function renderDoc(id, sectionId = "") {
   const children = childrenOf(doc.id);
   const isRoot = doc.id === state.data.rootId;
   const isSkillChapter = doc.title.includes("第十八章") && doc.title.includes("Skill");
-  const chapterMap = renderChapterMap(children, doc.id, !isRoot);
-  const childContent = children.length && !isRoot ? `<section class="chapter-content"><div class="chapter-content-head"><p class="chapter-kicker">FULL CHAPTER CONTENT</p><h2>关联章节正文</h2><p>本页将子章节、图片、视频、表格和模板串联在一起，打开后可以连续阅读。</p></div>${children.map((child) => renderEmbeddedDoc(child, 1, [doc.id])).join("")}</section>` : "";
-  page.innerHTML = `<article><header class="article-head"><a class="back-link" href="#home">← 返回创作首页</a><p class="article-path">${escapeHtml(pathText)}</p><span class="tag">${escapeHtml(doc.category || "创作专题")}</span><h1>${escapeHtml(doc.title)}</h1><p class="article-deck">${escapeHtml(doc.summary || "")}</p><div class="article-stats"><span class="article-stat">${doc.imageCount || 0} 张图片</span><span class="article-stat">${doc.videoCount || 0} 个视频</span>${children.length ? `<span class="article-stat">${children.length} 个关联章节</span>` : ""}<span class="article-stat">更新版 ${escapeHtml(doc.revision)}</span></div></header>${isSkillChapter ? renderSkillManager() : ""}<div class="article-body">${renderMarkdown(doc.markdown, state.data.assets || {})}</div>${chapterMap}${childContent}</article>`;
+  const chapterMap = renderChapterMap(children, doc.id, !isRoot, area);
+  const childContent = children.length && !isRoot ? '<section class="chapter-content"><div class="chapter-content-head"><p class="chapter-kicker">FULL CHAPTER CONTENT</p><h2>关联章节正文</h2><p>本页将子章节、图片、视频、表格和模板串联在一起，打开后可以连续阅读。</p></div>' + children.map((child) => renderEmbeddedDoc(child, 1, [doc.id], area)).join("") + '</section>' : "";
+  const backLabel = area === "cases" ? "返回案例教学专区" : area === "knowledge" ? "返回知识库专区" : "返回首页";
+  const article = '<article><header class="article-head"><a class="back-link" href="#' + (area || "home") + '">← ' + backLabel + '</a><p class="article-path">' + escapeHtml(pathText) + '</p><span class="tag">' + escapeHtml(doc.category || "创作专题") + '</span><h1>' + escapeHtml(doc.title) + '</h1><p class="article-deck">' + escapeHtml(doc.summary || "") + '</p><div class="article-stats"><span class="article-stat">' + (doc.imageCount || 0) + ' 张图片</span><span class="article-stat">' + (doc.videoCount || 0) + ' 个视频</span>' + (children.length ? '<span class="article-stat">' + children.length + ' 个关联章节</span>' : "") + '<span class="article-stat">更新版 ' + escapeHtml(doc.revision) + '</span></div></header>' + (isSkillChapter ? renderSkillManager() : "") + '<div class="article-body">' + renderMarkdown(doc.markdown, state.data.assets || {}) + '</div>' + chapterMap + childContent + '</article>';
+  if (area) {
+    page.innerHTML = '<div class="section-layout section-layout-detail"><main class="section-main">' + article + '</main>' + renderAreaNav(area, areaDocs, roots, id) + '</div>';
+  } else {
+    page.innerHTML = article;
+  }
   hydrateChunkedVideos();
   if (isSkillChapter) hydrateSkillLibrary();
-  renderNav();
   const target = sectionId ? document.getElementById(sectionId) : null;
   if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start", behavior: "smooth" }));
   else window.scrollTo({ top: 0, behavior: "smooth" });
 }
-
 function hydrateChunkedVideos() {
   document.querySelectorAll("video[data-parts]").forEach((video) => {
     let loading = false;
@@ -830,22 +925,28 @@ function hydrateChunkedVideos() {
 function route() {
   const hash = location.hash.replace(/^#/, "");
   closeGalleryLightbox();
-  if (hash === "" || hash === "hero") {
-    renderHero();
-    return;
-  }
-  if (hash === "home") {
+  const [routeName, rawSection] = hash.split("&section=");
+  const sectionId = rawSection ? decodeURIComponent(rawSection) : "";
+  if (routeName === "" || routeName === "hero" || routeName === "home") {
     renderHome();
     return;
   }
-  if (hash === "gallery") {
+  if (routeName === "knowledge") {
+    renderKnowledge(sectionId);
+    return;
+  }
+  if (routeName === "cases") {
+    renderCases(sectionId);
+    return;
+  }
+  if (routeName === "gallery") {
     renderGallery();
     return;
   }
   const match = hash.match(/^doc=([^&]+)(?:&section=(.+))?$/);
-  if (match) renderDoc(decodeURIComponent(match[1]), match[2] ? decodeURIComponent(match[2]) : ""); else renderHome();
+  if (match) renderDoc(decodeURIComponent(match[1]), match[2] ? decodeURIComponent(match[2]) : "");
+  else renderHome();
 }
-
 function showToast(message) {
   toast.textContent = message;
   toast.classList.add("show");
@@ -874,5 +975,5 @@ if (galleryLightbox) {
   });
 }
 
-if (!location.hash) renderHero();
+if (!location.hash) renderHome();
 fetch("data.json").then((response) => response.json()).then((data) => { state.data = applyContentPlan(data); route(); }).catch(() => { page.innerHTML = `<div class="empty">创作内容加载失败，请稍后刷新。</div>`; showToast("内容加载失败"); });

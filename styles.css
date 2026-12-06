@@ -866,3 +866,207 @@ body.hero-mode #page {
     display: none;
   }
 }
+
+
+
+/* Unified site navigation and section layouts. */
+.site-section-links {
+  flex: 1 1 auto;
+  justify-content: center;
+  gap: clamp(10px, 2.2vw, 28px);
+}
+.site-section-links .crumb-link {
+  color: #7f7e86;
+  font-weight: 600;
+}
+.site-section-links .crumb-link.is-current {
+  color: #171923;
+}
+body.section-mode .sidebar,
+body.gallery-mode .sidebar,
+body.detail-mode .sidebar {
+  display: none !important;
+}
+body.section-mode .main-content,
+body.gallery-mode .main-content,
+body.detail-mode .main-content {
+  width: 100% !important;
+  margin-left: 0 !important;
+}
+body.section-mode .page,
+body.gallery-mode .page,
+body.detail-mode .page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+body.hero-mode {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+body.hero-mode .page,
+body.hero-mode #page {
+  min-height: 100vh;
+}
+.wave-hero-header {
+  grid-template-columns: 1fr auto 1fr;
+}
+.wave-hero-logo {
+  grid-column: 1;
+}
+.wave-hero-nav {
+  grid-column: 2;
+  justify-self: center;
+  text-transform: none;
+  letter-spacing: .06em;
+}
+.wave-hero-menu {
+  grid-column: 3;
+}
+.section-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+  align-items: start;
+  gap: clamp(28px, 5vw, 72px);
+  width: 100%;
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 54px clamp(24px, 5.5vw, 90px) 100px;
+}
+.section-main {
+  min-width: 0;
+}
+.section-intro {
+  padding: 24px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+.section-kicker {
+  margin: 0 0 14px;
+  color: #a47643;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.section-intro h1 {
+  max-width: 900px;
+  margin: 0;
+  color: #171923;
+  font-family: Georgia, "Songti SC", serif;
+  font-size: clamp(42px, 6vw, 82px);
+  font-weight: 500;
+  letter-spacing: -.045em;
+  line-height: 1.04;
+}
+.section-intro > p:not(.section-kicker) {
+  max-width: 700px;
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+.section-intro-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+.section-intro-meta span {
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: #77736d;
+  background: #fff;
+  font-size: 11px;
+}
+.section-content {
+  min-width: 0;
+}
+.section-content > .embedded-doc:first-child {
+  margin-top: 38px;
+}
+.section-rail {
+  position: sticky;
+  top: 94px;
+  align-self: start;
+  max-height: calc(100vh - 120px);
+  overflow: auto;
+  padding: 18px 0 18px 20px;
+  border-left: 1px solid #e4e0d8;
+}
+.section-rail-title {
+  margin: 0 0 14px;
+  color: #6c665f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.section-rail-links {
+  display: grid;
+  gap: 3px;
+}
+.section-rail-link {
+  display: block;
+  padding: 9px 12px;
+  padding-left: calc(12px + (var(--area-depth, 0) * 14px));
+  border-radius: 8px;
+  color: #8a857d;
+  font-size: 12px;
+  line-height: 1.45;
+  transition: color .2s ease, background .2s ease;
+}
+.section-rail-link:hover,
+.section-rail-link.is-active {
+  color: #3c352d;
+  background: #f3eee7;
+}
+.section-rail-link.depth-0 {
+  margin-top: 7px;
+  color: #8f6535;
+  font-weight: 800;
+}
+.section-layout-detail .section-main {
+  min-width: 0;
+}
+.section-layout-detail .article-head {
+  padding-top: 24px;
+}
+.section-layout-detail .article-body,
+.section-layout-detail .chapter-content,
+.section-layout-detail .chapter-map {
+  max-width: none;
+}
+
+@media (max-width: 900px) {
+  .site-section-links {
+    gap: 6px 12px;
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+  .section-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 30px 18px 72px;
+  }
+  .section-rail {
+    position: relative;
+    top: auto;
+    order: -1;
+    max-height: none;
+    padding: 14px 0 14px 14px;
+  }
+  .section-rail-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .section-rail-link {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 11px;
+  }
+  .section-intro {
+    padding-top: 8px;
+  }
+}
