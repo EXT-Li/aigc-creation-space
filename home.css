@@ -521,3 +521,26 @@ body.home-mode .combined-home-content .home-marquee-section {
     margin: 0 !important;
   }
 }
+
+
+
+/* Combined Hero homepage must keep the full viewport after the legacy homepage stylesheet is enabled. */
+body.hero-mode.home-mode .app-shell {
+  display: block !important;
+  width: 100vw !important;
+  min-height: 100vh !important;
+}
+body.hero-mode.home-mode .main-content {
+  width: 100vw !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+body.hero-mode.home-mode .page,
+body.hero-mode.home-mode #page {
+  width: 100vw !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
