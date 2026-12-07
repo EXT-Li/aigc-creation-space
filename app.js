@@ -10,7 +10,7 @@ function toggleStandaloneHomeStyles(enabled) {
   if (style) style.disabled = !enabled;
 }
 const HERO_MEDIA = {"video":"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4","poster":"media/hero-scene-01.webp"};
-const HERO_PAGE_HTML = "<div class=\"wave-hero\" id=\"wave-hero\">\n  <div class=\"wave-hero-media\" data-hero-media aria-label=\"Hero 轮播素材\">\n    <video class=\"wave-hero-media-item is-active\" data-hero-item data-hero-index=\"0\" autoplay muted playsinline preload=\"auto\" poster=\"media/hero/hero-01-16.webp\" aria-hidden=\"true\" src=\"media/hero/hero-01-16.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"1\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-02-07.webp\" aria-hidden=\"true\" src=\"media/hero/hero-02-07.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"2\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-03-03.webp\" aria-hidden=\"true\" src=\"media/hero/hero-03-03.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"3\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-04-05.webp\" aria-hidden=\"true\" src=\"media/hero/hero-04-05.mp4\"></video>\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"4\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-05-03.webp\" alt=\"Hero 轮播图片 03\" aria-hidden=\"true\" />\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"5\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-06-02-2.webp\" alt=\"Hero 轮播图片 02.2\" aria-hidden=\"true\" />\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"6\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-07-09.webp\" alt=\"Hero 轮播图片 09\" aria-hidden=\"true\" />\n  </div>\n  <div class=\"wave-hero-scrim\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-grain\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-shell\">\n    <header class=\"wave-hero-header\">\n      <a class=\"wave-hero-logo\" href=\"#home\" aria-label=\"AIGC 创作空间首页\">\n        <span class=\"wave-hero-mark\">L</span>\n        <span><strong>AIGC</strong><small>创作空间</small></span>\n      </a>\n      <nav class=\"wave-hero-nav\" aria-label=\"网站导航\"><a href=\"#home\">首页</a><a href=\"#knowledge\">知识库专区</a><a href=\"#cases\">案例教学专区</a><a href=\"#gallery\">画廊</a></nav>\n      <button class=\"wave-hero-menu\" type=\"button\" data-hero-menu aria-label=\"打开网站导航\">☰</button>\n    </header>\n    <main class=\"wave-hero-center\">\n      <p class=\"wave-hero-badge\">AIGC VISUAL CREATION / 2026</p>\n      <h1>让灵感<br /><em>成为画面</em></h1>\n      <p class=\"wave-hero-lede\">从工具、视觉、镜头到资源，把创作想法推进成可执行的视觉结果。</p>\n      <div class=\"wave-hero-actions\"><a class=\"wave-hero-primary\" href=\"#knowledge\">进入AIGC创作空间 <span>↗</span></a></div>\n    </main>\n    <footer class=\"wave-hero-footer\">\n      <span>视觉 · 视频 · 提示词 · 资源</span>\n      <span class=\"wave-hero-footer-line\"></span>\n      <span>SCROLL TO EXPLORE ↓</span>\n    </footer>\n  </div>\n</div>";
+const HERO_PAGE_HTML = "<div class=\"wave-hero\" id=\"wave-hero\">\n  <div class=\"wave-hero-media\" data-hero-media aria-label=\"Hero 轮播素材\">\n    <video class=\"wave-hero-media-item is-active\" data-hero-item data-hero-index=\"0\" autoplay muted playsinline preload=\"auto\" poster=\"media/hero/hero-01-16.webp\" aria-hidden=\"true\" src=\"media/hero/hero-01-16.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"1\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-03-03.webp\" aria-hidden=\"true\" src=\"media/hero/hero-03-03.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"2\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-04-05.webp\" aria-hidden=\"true\" src=\"media/hero/hero-04-05.mp4\"></video>\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"3\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-05-03.webp\" alt=\"Hero 轮播图片 03\" aria-hidden=\"true\" />\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"4\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-06-02-2.webp\" alt=\"Hero 轮播图片 02.2\" aria-hidden=\"true\" />\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"5\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-07-09.webp\" alt=\"Hero 轮播图片 09\" aria-hidden=\"true\" />\n  </div>\n  <div class=\"wave-hero-scrim\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-grain\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-shell\">\n    <header class=\"wave-hero-header\">\n      <a class=\"wave-hero-logo\" href=\"#home\" aria-label=\"AIGC 创作空间首页\">\n        <span class=\"wave-hero-mark\">L</span>\n        <span><strong>AIGC</strong><small>创作空间</small></span>\n      </a>\n      <nav class=\"wave-hero-nav\" aria-label=\"网站导航\"><a href=\"#home\">首页</a><a href=\"#knowledge\">知识库专区</a><a href=\"#cases\">案例教学专区</a><a href=\"#gallery\">画廊</a></nav>\n      <button class=\"wave-hero-menu\" type=\"button\" data-hero-menu aria-label=\"打开网站导航\">☰</button>\n    </header>\n    <main class=\"wave-hero-center\">\n      <p class=\"wave-hero-badge\">AIGC VISUAL CREATION / 2026</p>\n      <h1>让灵感<br /><em>成为画面</em></h1>\n      <p class=\"wave-hero-lede\">从工具、视觉、镜头到资源，把创作想法推进成可执行的视觉结果。</p>\n      <div class=\"wave-hero-actions\"><a class=\"wave-hero-primary\" href=\"#knowledge\">进入AIGC创作空间 <span>↗</span></a></div>\n    </main>\n    <footer class=\"wave-hero-footer\">\n      <span>视觉 · 视频 · 提示词 · 资源</span>\n      <span class=\"wave-hero-footer-line\"></span>\n      <span>SCROLL TO EXPLORE ↓</span>\n    </footer>\n  </div>\n</div>";
 const page = document.getElementById("page");
 const sideNav = document.getElementById("side-nav");
 const searchInput = document.getElementById("search-input");
@@ -42,7 +42,7 @@ function setCrumbs(mode, extraText = "") {
 
 function loadGalleryItems() {
   if (state.galleryItems) return Promise.resolve(state.galleryItems);
-  return fetch("gallery-data.json?v=20261205-local-gallery")
+  return fetch("gallery-data.json?v=20261208-gallery-fix")
     .then((response) => response.json())
     .then((data) => {
       state.galleryItems = Array.isArray(data.items) ? data.items : [];
@@ -69,16 +69,33 @@ function galleryImageCandidates(item) {
   const source = String(item?.image || "").trim();
   if (!source) return [];
   const normalized = normalizeGalleryImageUrl(source);
+  let absolute = normalized;
+  try {
+    absolute = new URL(normalized, window.location.href).href;
+  } catch {}
+  const withVersion = (value) => {
+    if (!value) return "";
+    try {
+      const url = new URL(value, window.location.href);
+      url.searchParams.set("v", "20261208-gallery");
+      return url.href;
+    } catch {
+      return value;
+    }
+  };
   let isTwitterImage = false;
   try {
-    isTwitterImage = /(^|\.)pbs\.twimg\.com$/i.test(new URL(normalized, window.location.href).hostname);
+    isTwitterImage = /(^|\.)pbs\.twimg\.com$/i.test(new URL(absolute, window.location.href).hostname);
   } catch {}
-  if (!isTwitterImage) return [source];
-  const encoded = encodeURIComponent(normalized);
+  if (!isTwitterImage) {
+    return [...new Set([withVersion(absolute), absolute, source])];
+  }
+  const encoded = encodeURIComponent(absolute);
   return [...new Set([
-    `https://wsrv.nl/?url=${encoded}`,
-    `https://images.weserv.nl/?url=${encoded}`,
-    normalized,
+    "https://wsrv.nl/?url=" + encoded + "&w=1600&q=85&output=webp",
+    "https://images.weserv.nl/?url=" + encoded + "&w=1600&q=85&output=webp",
+    withVersion(absolute),
+    absolute,
     source
   ])];
 }
@@ -88,34 +105,43 @@ function setGalleryImage(image, item, altText) {
   const candidates = galleryImageCandidates(item);
   let candidateIndex = 0;
   let retryCount = 0;
+  let retryTimer = 0;
   const card = image.closest(".gallery-card");
   const setCardState = (stateName) => {
     if (!card) return;
     card.classList.remove("is-image-loading", "is-image-ready", "is-image-unavailable");
     if (stateName) card.classList.add(stateName);
   };
-  const markUnavailable = () => {
-    image.removeAttribute("src");
-    image.classList.add("is-image-unavailable");
-    setCardState("is-image-unavailable");
+  const appendRetry = (value) => {
+    try {
+      const url = new URL(value, window.location.href);
+      url.searchParams.set("retry", String(retryCount));
+      return url.href;
+    } catch {
+      return value + (value.includes("?") ? "&" : "?") + "retry=" + retryCount;
+    }
+  };
+  const retryLater = () => {
+    if (!candidates.length || !image.isConnected) return;
+    candidateIndex = 0;
+    retryCount += 1;
+    const delay = Math.min(6000, 650 * Math.pow(1.45, Math.min(retryCount, 8)));
+    window.clearTimeout(retryTimer);
+    retryTimer = window.setTimeout(loadNext, delay);
   };
   const loadNext = () => {
+    if (!image.isConnected) return;
     if (candidateIndex >= candidates.length) {
-      if (candidates.length && retryCount < 2) {
-        retryCount += 1;
-        const base = candidates[0];
-        image.src = base + (base.includes("?") ? "&" : "?") + "retry=" + retryCount;
-        return;
-      }
-      markUnavailable();
+      retryLater();
       return;
     }
-    image.src = candidates[candidateIndex++];
+    image.src = appendRetry(candidates[candidateIndex++]);
   };
   image.alt = altText || "画廊作品";
   image.referrerPolicy = "no-referrer";
   image.decoding = "async";
   image.onload = () => {
+    window.clearTimeout(retryTimer);
     image.classList.remove("is-image-unavailable");
     setCardState("is-image-ready");
   };
@@ -123,8 +149,11 @@ function setGalleryImage(image, item, altText) {
   image.removeAttribute("src");
   image.classList.remove("is-image-unavailable");
   setCardState("is-image-loading");
-  if (candidates.length) loadNext();
-  else markUnavailable();
+  if (candidates.length) {
+    loadNext();
+  } else {
+    setCardState("is-image-ready");
+  }
 }
 
 function copyText(value, label) {
@@ -187,12 +216,45 @@ function renderGallery() {
     }
     grid.innerHTML = items.map((item, index) => `
       <button type="button" class="gallery-card" data-gallery-index="${index}" aria-label="查看作品 ${index + 1}">
-        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 12 ? "eager" : "lazy"}" fetchpriority="${index < 12 ? "high" : "auto"}" decoding="async" />
+        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 36 ? "eager" : "lazy"}" fetchpriority="${index < 12 ? "high" : "auto"}" decoding="async" />
       </button>`).join("");
-    grid.querySelectorAll("[data-gallery-image]").forEach((image) => {
+    const galleryImages = Array.from(grid.querySelectorAll("[data-gallery-image]"));
+    const loadGalleryImage = (image) => {
+      if (!image || image.dataset.galleryLoaded === "1") return;
+      image.dataset.galleryLoaded = "1";
       const index = Number(image.dataset.galleryImage);
-      setGalleryImage(image, items[index], `画廊作品 ${index + 1}`);
-    });
+      setGalleryImage(image, items[index], "画廊作品 " + (index + 1));
+    };
+    galleryImages.slice(0, 36).forEach(loadGalleryImage);
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            loadGalleryImage(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: "1800px 0px" });
+      galleryImages.slice(36).forEach((image) => observer.observe(image));
+    }
+
+    const deferredImages = galleryImages.slice(36);
+    const warmRemaining = () => {
+      if (state.active !== "gallery" || !deferredImages.length) return;
+      deferredImages.splice(0, 12).forEach(loadGalleryImage);
+      if (deferredImages.length) {
+        if (typeof window.requestIdleCallback === "function") {
+          window.requestIdleCallback(warmRemaining, { timeout: 700 });
+        } else {
+          window.setTimeout(warmRemaining, 140);
+        }
+      }
+    };
+    if (typeof window.requestIdleCallback === "function") {
+      window.requestIdleCallback(warmRemaining, { timeout: 900 });
+    } else {
+      window.setTimeout(warmRemaining, 140);
+    }
     grid.querySelectorAll("[data-gallery-index]").forEach((card) => {
       card.addEventListener("click", () => openGalleryLightbox(items[Number(card.dataset.galleryIndex)]));
     });

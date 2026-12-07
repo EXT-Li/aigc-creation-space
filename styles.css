@@ -1281,7 +1281,7 @@ body.directory-open {
   isolation: isolate;
 }
 .gallery-card::after {
-  content: "正在加载";
+  content: "";
   position: absolute;
   inset: 0;
   z-index: 1;
@@ -1297,7 +1297,7 @@ body.directory-open {
   opacity: 0;
 }
 .gallery-card.is-image-unavailable::after {
-  content: "图片暂时无法显示";
+  content: "";
   color: rgba(220, 226, 235, .86);
 }
 .gallery-card img {
