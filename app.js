@@ -42,7 +42,7 @@ function setCrumbs(mode, extraText = "") {
 
 function loadGalleryItems() {
   if (state.galleryItems) return Promise.resolve(state.galleryItems);
-  return fetch("gallery-data.json?v=20261208-gallery-integrity-fix")
+  return fetch("gallery-data.json?v=20261208-gallery-assets-v2-assets-v2")
     .then((response) => response.json())
     .then((data) => {
       state.galleryItems = Array.isArray(data.items) ? data.items : [];
@@ -77,7 +77,7 @@ function galleryImageCandidates(item) {
     if (!value) return "";
     try {
       const url = new URL(value, window.location.href);
-      url.searchParams.set("v", "20261208-gallery");
+      url.searchParams.set("v", "20261208-gallery-assets-v2");
       return url.href;
     } catch {
       return value;
