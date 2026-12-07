@@ -618,7 +618,7 @@ body.hero-mode #page {
   height: 100%;
   visibility: hidden;
   opacity: 0;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   background: #050508;
   filter: brightness(.48) saturate(.82) contrast(1.06);
@@ -633,7 +633,7 @@ body.hero-mode #page {
 @media (max-width: 680px) {
   .wave-hero-media-item {
     transform: none;
-    object-fit: contain;
+    object-fit: cover;
   }
 }
 
