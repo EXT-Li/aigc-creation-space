@@ -7,8 +7,8 @@
     <title>AIGC 创作空间</title>
     <link rel="preload" href="media/hero/hero-01-16.mp4" as="video" type="video/mp4" />
     <link rel="preload" href="media/hero/hero-01-16.webp" as="image" type="image/webp" />
-    <link rel="stylesheet" href="styles.css?v=20261208-gallery-assets-v2" />
-    <link id="standalone-home-style" rel="stylesheet" href="home.css?v=20261208-gallery-assets-v2" disabled />
+    <link rel="stylesheet" href="styles.css?v=20261208-gallery-bilingual-v1" />
+    <link id="standalone-home-style" rel="stylesheet" href="home.css?v=20261208-gallery-bilingual-v1" disabled />
   </head>
   <body>
     <div class="app-shell">
@@ -47,8 +47,12 @@
         <div class="gallery-lightbox-meta">
           <p class="gallery-kicker" id="gallery-dialog-title">作品详情</p>
           <div class="gallery-field">
-            <div class="gallery-field-head"><span>提示词</span><button type="button" class="gallery-copy" data-copy-field="prompt">复制</button></div>
-            <pre id="gallery-lb-prompt"></pre>
+            <div class="gallery-field-head"><span>中文提示词</span><button type="button" class="gallery-copy" data-copy-field="promptZh">复制中文</button></div>
+            <pre id="gallery-lb-prompt-zh"></pre>
+          </div>
+          <div class="gallery-field">
+            <div class="gallery-field-head"><span>英文提示词</span><button type="button" class="gallery-copy" data-copy-field="promptEn">复制英文</button></div>
+            <pre id="gallery-lb-prompt-en"></pre>
           </div>
           <div class="gallery-field">
             <div class="gallery-field-head"><span>风格码</span><button type="button" class="gallery-copy" data-copy-field="style">复制</button></div>
@@ -57,6 +61,6 @@
         </div>
       </div>
     </div>
-    <script src="app.js?v=20261208-gallery-assets-v2"></script>
+    <script src="app.js?v=20261208-gallery-bilingual-v1"></script>
   </body>
 </html>

@@ -42,7 +42,7 @@ function setCrumbs(mode, extraText = "") {
 
 function loadGalleryItems() {
   if (state.galleryItems) return Promise.resolve(state.galleryItems);
-  return fetch("gallery-data.json?v=20261208-gallery-assets-v2-assets-v2")
+  return fetch("gallery-data.json?v=20261208-gallery-bilingual-v1-assets-v2")
     .then((response) => response.json())
     .then((data) => {
       state.galleryItems = Array.isArray(data.items) ? data.items : [];
@@ -77,7 +77,7 @@ function galleryImageCandidates(item) {
     if (!value) return "";
     try {
       const url = new URL(value, window.location.href);
-      url.searchParams.set("v", "20261208-gallery-assets-v2");
+      url.searchParams.set("v", "20261208-gallery-bilingual-v1");
       return url.href;
     } catch {
       return value;
@@ -187,13 +187,17 @@ function closeGalleryLightbox() {
 function openGalleryLightbox(item) {
   if (!galleryLightbox || !item) return;
   const image = document.getElementById("gallery-lb-image");
-  const promptEl = document.getElementById("gallery-lb-prompt");
+  const promptZhEl = document.getElementById("gallery-lb-prompt-zh");
+  const promptEnEl = document.getElementById("gallery-lb-prompt-en");
   const styleEl = document.getElementById("gallery-lb-style");
   setGalleryImage(image, item, "画廊作品");
-  promptEl.textContent = item.prompt;
-  styleEl.textContent = item.styleCode;
-  galleryLightbox.dataset.prompt = item.prompt;
-  galleryLightbox.dataset.style = item.styleCode;
+  if (promptZhEl) promptZhEl.textContent = item.promptZh || item.prompt || "";
+  if (promptEnEl) promptEnEl.textContent = item.prompt || "";
+  styleEl.textContent = item.styleCode || "";
+  galleryLightbox.dataset.promptZh = item.promptZh || item.prompt || "";
+  galleryLightbox.dataset.promptEn = item.prompt || "";
+  galleryLightbox.dataset.prompt = item.prompt || "";
+  galleryLightbox.dataset.style = item.styleCode || "";
   galleryLightbox.hidden = false;
   document.body.classList.add("lightbox-open");
 }
@@ -1170,6 +1174,8 @@ if (galleryLightbox) {
     const button = target && target.closest ? target.closest("[data-copy-field]") : null;
     if (!button) return;
     const field = button.getAttribute("data-copy-field");
+    if (field === "promptZh") copyText(galleryLightbox.dataset.promptZh, "中文提示词");
+    if (field === "promptEn") copyText(galleryLightbox.dataset.promptEn, "英文提示词");
     if (field === "prompt") copyText(galleryLightbox.dataset.prompt, "提示词");
     if (field === "style") copyText(galleryLightbox.dataset.style, "风格码");
   });
