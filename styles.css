@@ -1280,25 +1280,10 @@ body.directory-open {
 .gallery-card {
   isolation: isolate;
 }
-.gallery-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  color: rgba(220, 226, 235, .72);
-  font-size: 12px;
-  letter-spacing: .08em;
-  pointer-events: none;
-  transition: opacity .2s ease;
-}
-.gallery-card.is-image-ready::after {
-  opacity: 0;
-}
+.gallery-card::after,
 .gallery-card.is-image-unavailable::after {
-  content: "";
-  color: rgba(220, 226, 235, .86);
+  content: none !important;
+  display: none !important;
 }
 .gallery-card img {
   position: relative;

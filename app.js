@@ -42,7 +42,7 @@ function setCrumbs(mode, extraText = "") {
 
 function loadGalleryItems() {
   if (state.galleryItems) return Promise.resolve(state.galleryItems);
-  return fetch("gallery-data.json?v=20261208-gallery-fix")
+  return fetch("gallery-data.json?v=20261208-gallery-integrity-fix")
     .then((response) => response.json())
     .then((data) => {
       state.galleryItems = Array.isArray(data.items) ? data.items : [];
@@ -216,7 +216,7 @@ function renderGallery() {
     }
     grid.innerHTML = items.map((item, index) => `
       <button type="button" class="gallery-card" data-gallery-index="${index}" aria-label="查看作品 ${index + 1}">
-        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="${index < 36 ? "eager" : "lazy"}" fetchpriority="${index < 12 ? "high" : "auto"}" decoding="async" />
+        <img data-gallery-image="${index}" alt="画廊作品 ${index + 1}" loading="eager" fetchpriority="${index < 12 ? "high" : "auto"}" decoding="async" />
       </button>`).join("");
     const galleryImages = Array.from(grid.querySelectorAll("[data-gallery-image]"));
     const loadGalleryImage = (image) => {
@@ -225,36 +225,7 @@ function renderGallery() {
       const index = Number(image.dataset.galleryImage);
       setGalleryImage(image, items[index], "画廊作品 " + (index + 1));
     };
-    galleryImages.slice(0, 36).forEach(loadGalleryImage);
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            loadGalleryImage(entry.target);
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { rootMargin: "1800px 0px" });
-      galleryImages.slice(36).forEach((image) => observer.observe(image));
-    }
-
-    const deferredImages = galleryImages.slice(36);
-    const warmRemaining = () => {
-      if (state.active !== "gallery" || !deferredImages.length) return;
-      deferredImages.splice(0, 12).forEach(loadGalleryImage);
-      if (deferredImages.length) {
-        if (typeof window.requestIdleCallback === "function") {
-          window.requestIdleCallback(warmRemaining, { timeout: 700 });
-        } else {
-          window.setTimeout(warmRemaining, 140);
-        }
-      }
-    };
-    if (typeof window.requestIdleCallback === "function") {
-      window.requestIdleCallback(warmRemaining, { timeout: 900 });
-    } else {
-      window.setTimeout(warmRemaining, 140);
-    }
+    galleryImages.forEach(loadGalleryImage);
     grid.querySelectorAll("[data-gallery-index]").forEach((card) => {
       card.addEventListener("click", () => openGalleryLightbox(items[Number(card.dataset.galleryIndex)]));
     });
