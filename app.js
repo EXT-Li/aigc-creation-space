@@ -10,7 +10,7 @@ function toggleStandaloneHomeStyles(enabled) {
   if (style) style.disabled = !enabled;
 }
 const HERO_MEDIA = {"video":"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4","poster":"media/hero-scene-01.webp"};
-const HERO_PAGE_HTML = "<div class=\"wave-hero\" id=\"wave-hero\">\n  <video class=\"wave-hero-video\" autoplay muted loop playsinline preload=\"metadata\" poster=\"media/hero-scene-01.webp\" aria-hidden=\"true\">\n    <source src=\"media/KvjjbM6IJo9VNvxcOm7c9mXanSc.mp4\" type=\"video/mp4\" />\n  </video>\n  <div class=\"wave-hero-scrim\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-grain\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-shell\">\n    <header class=\"wave-hero-header\">\n      <a class=\"wave-hero-logo\" href=\"#home\" aria-label=\"AIGC 创作空间首页\">\n        <span class=\"wave-hero-mark\">L</span>\n        <span><strong>AIGC</strong><small>创作空间</small></span>\n      </a>\n      <nav class=\"wave-hero-nav\" aria-label=\"网站导航\"><a href=\"#home\">首页</a><a href=\"#knowledge\">知识库专区</a><a href=\"#cases\">案例教学专区</a><a href=\"#gallery\">画廊</a></nav>\n      <button class=\"wave-hero-menu\" type=\"button\" data-hero-menu aria-label=\"打开网站导航\">☰</button>\n    </header>\n    <main class=\"wave-hero-center\">\n      <p class=\"wave-hero-badge\">AIGC VISUAL CREATION / 2026</p>\n      <h1>让灵感<br /><em>成为画面</em></h1>\n      <p class=\"wave-hero-lede\">从工具、视觉、镜头到资源，把创作想法推进成可执行的视觉结果。</p>\n      <div class=\"wave-hero-actions\"><a class=\"wave-hero-primary\" href=\"#knowledge\">进入AIGC创作空间 <span>↗</span></a></div>\n    </main>\n    <footer class=\"wave-hero-footer\">\n      <span>视觉 · 视频 · 提示词 · 资源</span>\n      <span class=\"wave-hero-footer-line\"></span>\n      <span>SCROLL TO EXPLORE ↓</span>\n    </footer>\n  </div>\n</div>";
+const HERO_PAGE_HTML = "<div class=\"wave-hero\" id=\"wave-hero\">\n  <div class=\"wave-hero-media\" data-hero-media aria-label=\"Hero 轮播素材\">\n    <video class=\"wave-hero-media-item is-active\" data-hero-item data-hero-index=\"0\" autoplay muted playsinline preload=\"auto\" poster=\"media/hero/hero-01-16.webp\" aria-hidden=\"true\" src=\"media/hero/hero-01-16.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"1\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-02-07.webp\" aria-hidden=\"true\" src=\"media/hero/hero-02-07.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"2\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-03-03.webp\" aria-hidden=\"true\" src=\"media/hero/hero-03-03.mp4\"></video>\n    <video class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"3\" muted playsinline preload=\"auto\" poster=\"media/hero/hero-04-05.webp\" aria-hidden=\"true\" src=\"media/hero/hero-04-05.mp4\"></video>\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"4\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-05-03.webp\" alt=\"Hero 轮播图片 03\" aria-hidden=\"true\" />\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"5\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-06-02-2.webp\" alt=\"Hero 轮播图片 02.2\" aria-hidden=\"true\" />\n    <img class=\"wave-hero-media-item\" data-hero-item data-hero-index=\"6\" loading=\"eager\" decoding=\"async\" src=\"media/hero/hero-07-09.webp\" alt=\"Hero 轮播图片 09\" aria-hidden=\"true\" />\n  </div>\n  <div class=\"wave-hero-scrim\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-grain\" aria-hidden=\"true\"></div>\n  <div class=\"wave-hero-shell\">\n    <header class=\"wave-hero-header\">\n      <a class=\"wave-hero-logo\" href=\"#home\" aria-label=\"AIGC 创作空间首页\">\n        <span class=\"wave-hero-mark\">L</span>\n        <span><strong>AIGC</strong><small>创作空间</small></span>\n      </a>\n      <nav class=\"wave-hero-nav\" aria-label=\"网站导航\"><a href=\"#home\">首页</a><a href=\"#knowledge\">知识库专区</a><a href=\"#cases\">案例教学专区</a><a href=\"#gallery\">画廊</a></nav>\n      <button class=\"wave-hero-menu\" type=\"button\" data-hero-menu aria-label=\"打开网站导航\">☰</button>\n    </header>\n    <main class=\"wave-hero-center\">\n      <p class=\"wave-hero-badge\">AIGC VISUAL CREATION / 2026</p>\n      <h1>让灵感<br /><em>成为画面</em></h1>\n      <p class=\"wave-hero-lede\">从工具、视觉、镜头到资源，把创作想法推进成可执行的视觉结果。</p>\n      <div class=\"wave-hero-actions\"><a class=\"wave-hero-primary\" href=\"#knowledge\">进入AIGC创作空间 <span>↗</span></a></div>\n    </main>\n    <footer class=\"wave-hero-footer\">\n      <span>视觉 · 视频 · 提示词 · 资源</span>\n      <span class=\"wave-hero-footer-line\"></span>\n      <span>SCROLL TO EXPLORE ↓</span>\n    </footer>\n  </div>\n</div>";
 const page = document.getElementById("page");
 const sideNav = document.getElementById("side-nav");
 const searchInput = document.getElementById("search-input");
@@ -769,6 +769,74 @@ function hydrateStandaloneHome() {
   });
 }
 
+function hydrateHeroMedia() {
+  const stage = page.querySelector("[data-hero-media]");
+  if (!stage) return;
+  const items = Array.from(stage.querySelectorAll("[data-hero-item]"));
+  if (!items.length) return;
+  let activeIndex = 0;
+  let imageTimer = 0;
+
+  const next = () => show((activeIndex + 1) % items.length);
+  function show(index) {
+    const previous = items[activeIndex];
+    if (previous) {
+      previous.classList.remove("is-active");
+      previous.onended = null;
+      previous.onerror = null;
+      previous.oncanplay = null;
+      if (previous.tagName === "VIDEO") {
+        previous.pause();
+        previous.currentTime = 0;
+      }
+    }
+    activeIndex = index;
+    const item = items[activeIndex];
+    if (!item) return;
+    item.classList.add("is-active");
+    if (item.tagName === "VIDEO") {
+      item.muted = true;
+      item.playsInline = true;
+      item.preload = "auto";
+      let retried = false;
+      item.onended = next;
+      item.onerror = () => {
+        if (!retried) {
+          retried = true;
+          const source = item.getAttribute("src") || "";
+          item.setAttribute("src", source + (source.includes("?") ? "&" : "?") + "retry=1");
+          item.load();
+          item.play().catch(() => {});
+        } else {
+          window.setTimeout(next, 800);
+        }
+      };
+      const play = () => item.play().catch(() => window.setTimeout(next, 8000));
+      if (item.readyState >= 2) play();
+      else {
+        item.oncanplay = play;
+        item.load();
+      }
+      return;
+    }
+    const advance = () => {
+      window.clearTimeout(imageTimer);
+      imageTimer = window.setTimeout(next, 5200);
+    };
+    item.onload = advance;
+    item.onerror = () => window.setTimeout(next, 800);
+    if (item.complete && item.naturalWidth > 0) advance();
+  }
+  items.forEach((item) => {
+    if (item.tagName === "VIDEO") {
+      item.muted = true;
+      item.playsInline = true;
+      item.preload = "auto";
+    }
+  });
+  show(0);
+}
+
 function mountHomePage() {
   state.query = "";
   setCrumbs("home");
@@ -779,8 +847,7 @@ function mountHomePage() {
   if (state.data) hydrateStandaloneHome();
   const menuButton = page.querySelector("[data-hero-menu]");
   if (menuButton) menuButton.addEventListener("click", () => { location.hash = "knowledge"; });
-  const video = page.querySelector(".wave-hero-video");
-  if (video) video.play().catch(() => {});
+  hydrateHeroMedia();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
